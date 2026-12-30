@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Cal Poly Pomona
+NAME:Merit Dates: Cal Poly Pomona
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5358@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application (priority)\, Cal Poly Pomona
+DESCRIPTION:All first-year students\nThe college's words: “Freshmen are (
+ or soon will be) high school graduates who have never attended a college o
+ r university. These students should apply in the Fall during the priority 
+ application filing period from August 1\, 2026 - November 30\, 2026.”\nR
+ ead it on the college's page: https://www.cpp.edu/admissions/#:~:text=Fres
+ hmen%20are%20(or%20soon%20will%20be)%20high%20school%20graduates%20who%20h
+ ave%20never%20attended%20a%20college%20or%20university.%20These%20students
+ %20should%20apply%20in%20the%20Fall%20during%20the%20priority%20applicatio
+ n%20filing%20period%20from%20August%201%2C%202026%20%2D%20November%2030%2C
+ %202026.\nChecked December 28\, 2026. Date 5358.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/cpp
+URL:https://www.cpp.edu/admissions/#:~:text=Freshmen%20are%20(or%20soon%20w
+ ill%20be)%20high%20school%20graduates%20who%20have%20never%20attended%20a%
+ 20college%20or%20university.%20These%20students%20should%20apply%20in%20th
+ e%20Fall%20during%20the%20priority%20application%20filing%20period%20from%
+ 20August%201%2C%202026%20%2D%20November%2030%2C%202026.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6085@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:EOP application (priority) (Educational Opportunity Program)\, Cal 
+ Poly Pomona
+DESCRIPTION:Low-income CA residents or AB 540\nFor: Educational Opportunity
+  Program\nThe college's words: “Complete the EOP application by the prio
+ rity deadline of Nov. 30\, 2026 via your CSU Application Portal.”\nRead 
+ it on the college's page: https://www.cpp.edu/ssep/eop/apply.shtml#:~:text
+ =Complete%20the%20EOP%20application%20by%20the%20priority%20deadline%20of%
+ 20Nov.%2030%2C%202026%20via%20your%20CSU%20Application%20Portal.\nChecked 
+ December 27\, 2026. Date 6085.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/cpp
+URL:https://www.cpp.edu/ssep/eop/apply.shtml#:~:text=Complete%20the%20EOP%2
+ 0application%20by%20the%20priority%20deadline%20of%20Nov.%2030%2C%202026%2
+ 0via%20your%20CSU%20Application%20Portal.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5366@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:EOP application (Educational Opportunity Program)\, Cal Poly Pomona
+DESCRIPTION:Low-income CA residents or AB 540\nFor: Educational Opportunity
+  Program\nNotice from the college: “Non-impacted majors has an extended 
+ deadline of March 1\, 2027.”\nThe college's words: “Note: Each year th
+ e deadline for the EOP application to Cal Poly Pomona is January 15th.”
+ \nRead it on the college's page: https://www.cpp.edu/ssep/eop/apply.shtml#
+ :~:text=Note%3A%20Each%20year%20the%20deadline%20for%20the%20EOP%20applica
+ tion%20to%20Cal%20Poly%20Pomona%20is%20January%2015th.\nChecked December 2
+ 7\, 2026. Date 5366.\nThis is a copy from Merit Dates and doesn't change b
+ y itself. Always confirm with the college.\nMerit Dates: https://meritdate
+ s.github.io/colleges/cpp
+URL:https://www.cpp.edu/ssep/eop/apply.shtml#:~:text=Note%3A%20Each%20year%
+ 20the%20deadline%20for%20the%20EOP%20application%20to%20Cal%20Poly%20Pomon
+ a%20is%20January%2015th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5367@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letters of recommendation (Educational Opportunity Program)\, Cal P
+ oly Pomona
+DESCRIPTION:Low-income CA residents or AB 540\nFor: Educational Opportunity
+  Program\nThe college's words: “The deadline for recommenders to submit 
+ electronic EOP recommendation forms is January 31st. It is your responsibi
+ lity to check the "Statuses" tab in the Cal State Apply portal to ensure t
+ hat both of your recommenders have "Completed" the form.”\nRead it on th
+ e college's page: https://www.cpp.edu/ssep/eop/apply.shtml#:~:text=The%20d
+ eadline%20for%20recommenders%20to%20submit%20electronic%20EOP%20recommenda
+ tion%20forms%20is%20January%2031st.%20It%20is%20your%20responsibility%20to
+ %20check%20the%20%22Statuses%22%20tab%20in%20the%20Cal%20State%20Apply%20p
+ ortal%20to%20ensure%20that%20both%20of%20your%20recommenders%20have%20%22C
+ ompleted%22%20the%20form.\nChecked December 27\, 2026. Date 5367.\nThis is
+  a copy from Merit Dates and doesn't change by itself. Always confirm with
+  the college.\nMerit Dates: https://meritdates.github.io/colleges/cpp
+URL:https://www.cpp.edu/ssep/eop/apply.shtml#:~:text=The%20deadline%20for%2
+ 0recommenders%20to%20submit%20electronic%20EOP%20recommendation%20forms%20
+ is%20January%2031st.%20It%20is%20your%20responsibility%20to%20check%20the%
+ 20%22Statuses%22%20tab%20in%20the%20Cal%20State%20Apply%20portal%20to%20en
+ sure%20that%20both%20of%20your%20recommenders%20have%20%22Completed%22%20t
+ he%20form.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5359@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Admission application (Non-impacted programs)\, Cal Poly Pomona
+DESCRIPTION:Non-impacted programs\nNotice from the college: “However\, in
+ dividual programs may close earlier if enrollment capacity is reached.”
+ \nThe college's words: “Applications to non-impacted programs will be ac
+ cepted through March 1\, 2027.”\nRead it on the college's page: https://
+ www.cpp.edu/admissions/freshmen/app-checklist.shtml#:~:text=Applications%2
+ 0to%20non%2Dimpacted%20programs%20will%20be%20accepted%20through%20March%2
+ 01%2C%202027.\nChecked December 28\, 2026. Date 5359.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/cpp
+URL:https://www.cpp.edu/admissions/freshmen/app-checklist.shtml#:~:text=App
+ lications%20to%20non%2Dimpacted%20programs%20will%20be%20accepted%20throug
+ h%20March%201%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5364@20270302-2200.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, Cal Poly Pomona\, until 10 pm west coast time
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you miss the March 2nd FAFSA Priority Deadline\, you will miss yo
+ ur opportunity to be considered for CA State and Cal Poly Pomona Instituti
+ onal financial aid for the year.”\nThe college's words: “The priority 
+ deadline is March 2\, 2027.”\nRead it on the college's page: https://www
+ .cpp.edu/financial-aid/#:~:text=The%20priority%20deadline%20is%20March%202
+ %2C%202027.\nChecked December 28\, 2026. Date 5364.\nThis is a copy from M
+ erit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/cpp
+URL:https://www.cpp.edu/financial-aid/#:~:text=The%20priority%20deadline%20
+ is%20March%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5361@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Poly Pomona Scholarships application and scholar
+ ship materials\, Cal Poly Pomona
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you miss the March 2nd deadline\, you’ll have to wait to apply 
+ for Cal Poly Pomona Scholarships in the next cycle\, which will start the 
+ following October 1st and will award scholarship for the following academi
+ c year.”\nThe college's words: “Application (October 1 - March 2) … 
+ Select scholarship(s)\, complete all required criteria and submit your app
+ lication by the deadline”\nRead it on the college's page: https://www.cp
+ p.edu/financial-aid/scholarships/cal-poly-pomona-scholarships.shtml#:~:tex
+ t=Select%20scholarship(s)%2C%20complete%20all%20required%20criteria%20and%
+ 20submit%20your%20application%20by%20the%20deadline\nChecked December 28\,
+  2026. Date 5361.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/cpp
+URL:https://www.cpp.edu/financial-aid/scholarships/cal-poly-pomona-scholars
+ hips.shtml#:~:text=Select%20scholarship(s)%2C%20complete%20all%20required%
+ 20criteria%20and%20submit%20your%20application%20by%20the%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5362@20270303.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Kellogg Honors College application and honors materials (round 1)\,
+  Cal Poly Pomona
+DESCRIPTION:Admitted students\nThe college's words: “Round 1: Open from D
+ ecember 20\, 2026\, to March 3\, 2027.”\nRead it on the college's page: 
+ https://cpp.az1.qualtrics.com/jfe/form/SV_9StIL3uwLjtZapo#:~:text=Round%20
+ 1%3A%20Open%20from%20December%2020%2C%202026%2C%20to%20March%203%2C%202027
+ .\nChecked December 27\, 2026. Date 5362.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/cpp
+URL:https://cpp.az1.qualtrics.com/jfe/form/SV_9StIL3uwLjtZapo#:~:text=Round
+ %201%3A%20Open%20from%20December%2020%2C%202026%2C%20to%20March%203%2C%202
+ 027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5365@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, Cal Poly Pomona
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Failure to submit your Intent to Enroll and pay your Enrollment Depo
+ sit (if applicable) by the stated deadlines may result in your application
+  being withdrawn.”\nThe college's words: “Freshmen are required to sub
+ mit their Intent to Enroll and pay a $150 Enrollment Deposit\, if applicab
+ le\, by May 1 to accept their offer of admission.”\nRead it on the colle
+ ge's page: https://www.cpp.edu/admissions/freshmen/admitted.shtml#:~:text=
+ Freshmen%20are%20required%20to%20submit%20their%20Intent%20to%20Enroll%20a
+ nd%20pay%20a%20%24150%20Enrollment%20Deposit%2C%20if%20applicable%2C%20by%
+ 20May%201%20to%20accept%20their%20offer%20of%20admission.\nChecked Decembe
+ r 28\, 2026. Date 5365.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/cpp
+URL:https://www.cpp.edu/admissions/freshmen/admitted.shtml#:~:text=Freshmen
+ %20are%20required%20to%20submit%20their%20Intent%20to%20Enroll%20and%20pay
+ %20a%20%24150%20Enrollment%20Deposit%2C%20if%20applicable%2C%20by%20May%20
+ 1%20to%20accept%20their%20offer%20of%20admission.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5363@20270510.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Kellogg Honors College application and honors materials (round 2)\,
+  Cal Poly Pomona
+DESCRIPTION:Admitted students\nThe college's words: “Round 2: Open from M
+ arch 21\, 2027\, to May 10\, 2027.”\nRead it on the college's page: http
+ s://cpp.az1.qualtrics.com/jfe/form/SV_9StIL3uwLjtZapo#:~:text=Round%202%3A
+ %20Open%20from%20March%2021%2C%202027%2C%20to%20May%2010%2C%202027.\nCheck
+ ed December 27\, 2026. Date 5363.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/cpp
+URL:https://cpp.az1.qualtrics.com/jfe/form/SV_9StIL3uwLjtZapo#:~:text=Round
+ %202%3A%20Open%20from%20March%2021%2C%202027%2C%20to%20May%2010%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Caltech
+NAME:Merit Dates: Caltech
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5854@20261230.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Test scores (regular decision)\, Caltech
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ ons | Before December 31\, 2026”\nRead it on the college's page: https:/
+ /www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests
+ #:~:text=Before%20December%2031%2C%202026\nChecked December 28\, 2026. Dat
+ e 5854.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/caltech
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/standard
+ ized-tests#:~:text=Before%20December%2031%2C%202026
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5855@20270104.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Admission application (regular decision)\, Caltech
+DESCRIPTION:All first-year students\nThe college's words: “January 4\, 20
+ 27 for Regular Decision with a notification date of mid-March.”\nRead it
+  on the college's page: https://www.admissions.caltech.edu/apply/first-yea
+ r-applicants/deadlines#:~:text=January%204%2C%202027%20for%20Regular%20Dec
+ ision%20with%20a%20notification%20date%20of%20mid%2DMarch.\nChecked Decemb
+ er 27\, 2026. Date 5855.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/caltech
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/deadline
+ s#:~:text=January%204%2C%202027%20for%20Regular%20Decision%20with%20a%20no
+ tification%20date%20of%20mid%2DMarch.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5856@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Admission materials (regular decision)\, Caltech
+DESCRIPTION:All first-year students\nThe college's words: “until January 
+ 10 to submit all required and supplemental materials”\nRead it on the co
+ llege's page: https://www.admissions.caltech.edu/apply/first-year-applican
+ ts/deadlines#:~:text=until%20January%2010%20to%20submit%20all%20required%2
+ 0and%20supplemental%20materials\nChecked December 28\, 2026. Date 5856.\nT
+ his is a copy from Merit Dates and doesn't change by itself. Always confir
+ m with the college.\nMerit Dates: https://meritdates.github.io/colleges/ca
+ ltech
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/deadline
+ s#:~:text=until%20January%2010%20to%20submit%20all%20required%20and%20supp
+ lemental%20materials
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5857@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Schoolhouse.world certification (regular decision) (students unable
+  to take required courses)\, Caltech
+DESCRIPTION:Students unable to take required courses\nThe college's words: 
+ “Regular Decision | Sunday\, January 10\, 2027”\nRead it on the colleg
+ e's page: https://www.admissions.caltech.edu/apply/first-year-applicants/a
+ cademic-requirements-for-first-year-applicants/free-resources-for-calculus
+ -chemistry-andor-physics#:~:text=Sunday%2C%20January%2010%2C%202027\nCheck
+ ed December 28\, 2026. Date 5857.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/caltech
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/academic
+ -requirements-for-first-year-applicants/free-resources-for-calculus-chemis
+ try-andor-physics#:~:text=Sunday%2C%20January%2010%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5866@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tax papers\, Caltech Supplemental Aid Application and Verification 
+ Worksheet for financial aid (restrictive early action\, priority) (US citi
+ zens and permanent residents)\, Caltech
+DESCRIPTION:US citizens and permanent residents\nNotice from the college: 
+ “Priority Document Submission Deadline Extended to January 15\, 2027”
+ \nWhy it matters\, in the college's words: “if your application is compl
+ eted by January 15\, you will receive your financial aid offer in our firs
+ t round. Offers will continue to go out weekly after that\, and missing th
+ is priority deadline entails no loss of financial aid eligibility.”\nThe
+  college's words: “Deadline: January 15\, 2027 (Submit to our Secure Doc
+ uments Submission Portal after admissions decision)”\nRead it on the col
+ lege's page: https://www.finaid.caltech.edu/applying/how/newdomesticea#:~:
+ text=Deadline%3A%20January%2015%2C%202027%20(Submit%20to%20our%20Secure%20
+ Documents%20Submission%20Portal%20after%20admissions%20decision)\nChecked 
+ December 28\, 2026. Date 5866.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/caltech
+URL:https://www.finaid.caltech.edu/applying/how/newdomesticea#:~:text=Deadl
+ ine%3A%20January%2015%2C%202027%20(Submit%20to%20our%20Secure%20Documents%
+ 20Submission%20Portal%20after%20admissions%20decision)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5869@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (regular decision
+ ) (California residents and AB 540 students)\, Caltech
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “Deadline: March 2\, 2027 … Cal Grant GPA Verification”\nRead it on 
+ the college's page: https://www.finaid.caltech.edu/applying/how/newdomesti
+ creg#:~:text=Cal%20Grant%20GPA%20Verification\nChecked December 28\, 2026.
+  Date 5869.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/caltech
+URL:https://www.finaid.caltech.edu/applying/how/newdomesticreg#:~:text=Cal%
+ 20Grant%20GPA%20Verification
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5868@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (restrictive earl
+ y action) (California residents and AB 540 students)\, Caltech
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “Deadline: March 2\, 2027 … Cal Grant GPA Verification”\nRead it on 
+ the college's page: https://www.finaid.caltech.edu/applying/how/newdomesti
+ creg#:~:text=Cal%20Grant%20GPA%20Verification\nChecked December 28\, 2026.
+  Date 5868.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/caltech
+URL:https://www.finaid.caltech.edu/applying/how/newdomesticreg#:~:text=Cal%
+ 20Grant%20GPA%20Verification
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5867@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA for financial aid (regular decision) (US citizens and permane
+ nt residents)\, Caltech
+DESCRIPTION:US citizens and permanent residents\nThe college's words: “De
+ adline: March 2\, 2027 … FAFSA”\nRead it on the college's page: https:
+ //www.finaid.caltech.edu/applying/how/newdomesticreg#:~:text=Deadline%3A%2
+ 0March%202%2C%202027\nChecked December 28\, 2026. Date 5867.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/caltech
+URL:https://www.finaid.caltech.edu/applying/how/newdomesticreg#:~:text=Dead
+ line%3A%20March%202%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5870@20270316.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:CSS Profile\, tax papers\, Caltech Supplemental Aid Application and
+  Verification Worksheet for financial aid (regular decision\, priority) (U
+ S citizens and permanent residents)\, Caltech
+DESCRIPTION:US citizens and permanent residents\nWhy it matters\, in the co
+ llege's words: “You will not receive less financial aid if you complete 
+ your financial aid application after the priority deadline\; however\, it 
+ will take longer to receive your financial aid decision.”\nThe college's
+  words: “Deadline: March 16\, 2027 (Submit after admissions decision)”
+ \nRead it on the college's page: https://www.finaid.caltech.edu/applying/h
+ ow/newdomesticreg#:~:text=Deadline%3A%20March%2016%2C%202027%20(Submit%20a
+ fter%20admissions%20decision)\nChecked December 28\, 2026. Date 5870.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/calt
+ ech
+URL:https://www.finaid.caltech.edu/applying/how/newdomesticreg#:~:text=Dead
+ line%3A%20March%2016%2C%202027%20(Submit%20after%20admissions%20decision)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5871@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, Caltech
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Places in the entering class will not be held after May 1.”\nThe c
+ ollege's words: “Admitted students will then have until May 1\, 2027 to 
+ decide if they will accept Caltech's offer of admission.”\nRead it on th
+ e college's page: https://www.admissions.caltech.edu/apply/first-year-appl
+ icants/deadlines#:~:text=Admitted%20students%20will%20then%20have%20until%
+ 20May%201%2C%202027%20to%20decide%20if%20they%20will%20accept%20Caltech's%
+ 20offer%20of%20admission.\nChecked December 28\, 2026. Date 5871.\nThis is
+  a copy from Merit Dates and doesn't change by itself. Always confirm with
+  the college.\nMerit Dates: https://meritdates.github.io/colleges/caltech
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/deadline
+ s#:~:text=Admitted%20students%20will%20then%20have%20until%20May%201%2C%20
+ 2027%20to%20decide%20if%20they%20will%20accept%20Caltech's%20offer%20of%20
+ admission.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

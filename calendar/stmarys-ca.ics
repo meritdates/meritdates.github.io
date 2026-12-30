@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Saint Mary's College of California
+NAME:Merit Dates: Saint Mary's College of California
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5462@20261101.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:No year given: Admission application for scholarships (early action
+ ) (Departmental Scholarships)\, Saint Mary's College of California
+DESCRIPTION:Some majors or minors\nFor: Departmental Scholarships\nThe coll
+ ege's words: “Apply for Early Admission through the Common App by Novemb
+ er 1.”\nRead it on the college's page: https://www.stmarys-ca.edu/financ
+ ial-aid/departmental-scholarships#:~:text=Apply%20for%20Early%20Admission%
+ 20through%20the%20Common%20App%20by%20November%201.\nChecked December 28\,
+  2026. Date 5462.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/stmarys-ca
+URL:https://www.stmarys-ca.edu/financial-aid/departmental-scholarships#:~:t
+ ext=Apply%20for%20Early%20Admission%20through%20the%20Common%20App%20by%20
+ November%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5463@20261201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Scholarship application and scholarship materials (Departmental Sch
+ olarships and 1 more)\, Saint Mary's College of California
+DESCRIPTION:Early Action\, some majors or minors\nFor: Departmental Scholar
+ ships\, Performing Arts Scholarships\nNotice from the college: “or until
+  all slots are filled”\nThe college's words: “We will accept applicati
+ ons through December 1\, 2026”\nRead it on the college's page: https://w
+ ww.stmarys-ca.edu/arts-sciences/performing-arts/scholarships#:~:text=We%20
+ will%20accept%20applications%20through%20December%201%2C%202026\nChecked D
+ ecember 28\, 2026. Date 5463.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/stmarys-ca
+URL:https://www.stmarys-ca.edu/arts-sciences/performing-arts/scholarships#:
+ ~:text=We%20will%20accept%20applications%20through%20December%201%2C%20202
+ 6
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5461@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application (regular decision)\, Saint Mar
+ y's College of California
+DESCRIPTION:All first-year students\nThe college's words: “JAN 15 FALL TE
+ RM REGULAR DECISION”\nRead it on the college's page: https://www.stmarys
+ -ca.edu/admissions-aid/undergraduate/first-year-admissions#:~:text=JAN%201
+ 5%20FALL%20TERM%20REGULAR%20DECISION\nChecked December 28\, 2026. Date 546
+ 1.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/stmarys-ca
+URL:https://www.stmarys-ca.edu/admissions-aid/undergraduate/first-year-admi
+ ssions#:~:text=JAN%2015%20FALL%20TERM%20REGULAR%20DECISION
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5466@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid\, Sain
+ t Mary's College of California
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “FAFSA Deadlines for full considerations”\nThe college's words: “
+ New Students: March 2\, 2027”\nRead it on the college's page: https://ww
+ w.stmarys-ca.edu/financial-aid/undergraduate-financial-aid#:~:text=New%20S
+ tudents%3A%20March%202%2C%202027\nChecked December 27\, 2026. Date 5466.\n
+ This is a copy from Merit Dates and doesn't change by itself. Always confi
+ rm with the college.\nMerit Dates: https://meritdates.github.io/colleges/s
+ tmarys-ca
+URL:https://www.stmarys-ca.edu/financial-aid/undergraduate-financial-aid#:~
+ :text=New%20Students%3A%20March%202%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5467@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Saint Mary's College of California
+DESCRIPTION:Admitted students\nNotice from the college: “or within two we
+ eks after the date of acceptance (whichever is later)”\nThe college's wo
+ rds: “Secure your spot among the incoming class by submitting your non-r
+ efundable enrollment deposit of $650 for tuition and housing by May 1”\n
+ Read it on the college's page: https://www.stmarys-ca.edu/admissions-aid/u
+ ndergraduate/admitted-students/checklist#:~:text=Secure%20your%20spot%20am
+ ong%20the%20incoming%20class%20by%20submitting%20your%20non%2Drefundable%2
+ 0enrollment%20deposit%20of%20%24650%20for%20tuition%20and%20housing%20by%2
+ 0May%201\nChecked December 28\, 2026. Date 5467.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/stmarys-ca
+URL:https://www.stmarys-ca.edu/admissions-aid/undergraduate/admitted-studen
+ ts/checklist#:~:text=Secure%20your%20spot%20among%20the%20incoming%20class
+ %20by%20submitting%20your%20non%2Drefundable%20enrollment%20deposit%20of%2
+ 0%24650%20for%20tuition%20and%20housing%20by%20May%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

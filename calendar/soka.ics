@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Soka University of America
+NAME:Merit Dates: Soka University of America
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5573@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application and scholarship materials for 
+ scholarships (priority) (RaiseMe micro-scholarships)\, Soka University of 
+ America
+DESCRIPTION:High school seniors using RaiseMe\nFor: RaiseMe micro-scholarsh
+ ips\nWhy it matters\, in the college's words: “To qualify\, submit your 
+ RaiseMe achievements alongside your application by the January 15 priority
+  deadline.”\nThe college's words: “Submit your application for admissi
+ on and your RaiseMe achievements by our January 15 deadline of your senior
+  year.”\nRead it on the college's page: https://www.soka.edu/financial-a
+ id-tuition/raiseme#:~:text=Submit%20your%20application%20for%20admission%2
+ 0and%20your%20RaiseMe%20achievements%20by%20our%20January%2015%20deadline%
+ 20of%20your%20senior%20year.\nChecked December 28\, 2026. Date 5573.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/soka
+URL:https://www.soka.edu/financial-aid-tuition/raiseme#:~:text=Submit%20you
+ r%20application%20for%20admission%20and%20your%20RaiseMe%20achievements%20
+ by%20our%20January%2015%20deadline%20of%20your%20senior%20year.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5572@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application and admission materials (regul
+ ar admission)\, Soka University of America
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Documents received after the deadline for the term the student has a
+ pplied to may not be considered as is at the discretion of the Office of A
+ dmission.”\nThe college's words: “REGULAR ADMISSION Jan 15”\nRead it
+  on the college's page: https://www.soka.edu/admissions-aid/how-apply#:~:t
+ ext=REGULAR%20ADMISSION%20Jan%2015\nChecked December 28\, 2026. Date 5572.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /soka
+URL:https://www.soka.edu/admissions-aid/how-apply#:~:text=REGULAR%20ADMISSI
+ ON%20Jan%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5576@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, Soka University of America
+DESCRIPTION:All first-year students\nNotice from the college: “February 1
+ 5 is Presidents’ Day and May 1 is a Saturday. Our office may be closed o
+ n those days\, so contact us early if you need help.”\nThe college's wor
+ ds: “PRIORITY DEADLINE — NEW APPLICANTS Feb 15\, 2027”\nRead it on t
+ he college's page: https://www.soka.edu/admissions-aid/how-apply-financial
+ -aid#:~:text=PRIORITY%20DEADLINE%20%E2%80%94%20NEW%20APPLICANTS%20Feb%2015
+ %2C%202027\nChecked December 28\, 2026. Date 5576.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=PRI
+ ORITY%20DEADLINE%20%E2%80%94%20NEW%20APPLICANTS%20Feb%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5578@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Soka Dream Financial Aid Application (priority) (Dreamers without A
+ B 540 eligibility)\, Soka University of America
+DESCRIPTION:Dreamers without AB 540 eligibility\nNotice from the college: 
+ “February 15 is Presidents’ Day and May 1 is a Saturday. Our office ma
+ y be closed on those days\, so contact us early if you need help.”\nWhy 
+ it matters\, in the college's words: “Late submission may reduce your gr
+ ants or scholarships.”\nThe college's words: “Deadlines: February 15\,
+  2027 is the priority deadline for new applicants.”\nRead it on the coll
+ ege's page: https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~
+ :text=Deadlines%3A%20February%2015%2C%202027%20is%20the%20priority%20deadl
+ ine%20for%20new%20applicants.\nChecked December 28\, 2026. Date 5578.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=Dea
+ dlines%3A%20February%2015%2C%202027%20is%20the%20priority%20deadline%20for
+ %20new%20applicants.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5577@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Cal G
+ rant A and B and 1 more)\, Soka University of America
+DESCRIPTION:All first-year students\nFor: Cal Grant A and B\, Federal Work-
+ Study\nWhy it matters\, in the college's words: “Apply by March 2 to be 
+ considered for most programs.”\nThe college's words: “FINANCIAL AID AP
+ PLICATION DEADLINE Mar 2\, 2027”\nRead it on the college's page: https:/
+ /www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=FINANCIAL%20A
+ ID%20APPLICATION%20DEADLINE%20Mar%202%2C%202027\nChecked December 28\, 202
+ 6. Date 5577.\nThis is a copy from Merit Dates and doesn't change by itsel
+ f. Always confirm with the college.\nMerit Dates: https://meritdates.githu
+ b.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=FIN
+ ANCIAL%20AID%20APPLICATION%20DEADLINE%20Mar%202%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5579@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Soka Dream Financial Aid Application (Dreamers without AB 540 eligi
+ bility)\, Soka University of America
+DESCRIPTION:Dreamers without AB 540 eligibility\nThe college's words: “Ma
+ rch 2\, 2027 is the application deadline for all students.”\nRead it on 
+ the college's page: https://www.soka.edu/admissions-aid/how-apply-financia
+ l-aid#:~:text=March%202%2C%202027%20is%20the%20application%20deadline%20fo
+ r%20all%20students.\nChecked December 28\, 2026. Date 5579.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=Mar
+ ch%202%2C%202027%20is%20the%20application%20deadline%20for%20all%20student
+ s.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5581@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Soka University of America
+DESCRIPTION:Admitted students\nThe college's words: “The Office of Admiss
+ ion must receive the enrollment deposit for the student by May 1 of the ye
+ ar the applicant applied to.”\nRead it on the college's page: https://ww
+ w.soka.edu/admissions-aid/admission-policies-and-faq#:~:text=The%20Office%
+ 20of%20Admission%20must%20receive%20the%20enrollment%20deposit%20for%20the
+ %20student%20by%20May%201%20of%20the%20year%20the%20applicant%20applied%20
+ to.\nChecked December 28\, 2026. Date 5581.\nThis is a copy from Merit Dat
+ es and doesn't change by itself. Always confirm with the college.\nMerit D
+ ates: https://meritdates.github.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/admission-policies-and-faq#:~:text=
+ The%20Office%20of%20Admission%20must%20receive%20the%20enrollment%20deposi
+ t%20for%20the%20student%20by%20May%201%20of%20the%20year%20the%20applicant
+ %20applied%20to.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5580@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Supporting documents\, Soka University of America
+DESCRIPTION:All first-year students\nNotice from the college: “February 1
+ 5 is Presidents’ Day and May 1 is a Saturday. Our office may be closed o
+ n those days\, so contact us early if you need help.”\nThe college's wor
+ ds: “SUPPORTING MATERIALS DUE May 1\, 2027”\nRead it on the college's 
+ page: https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=
+ SUPPORTING%20MATERIALS%20DUE%20May%201%2C%202027\nChecked December 28\, 20
+ 26. Date 5580.\nThis is a copy from Merit Dates and doesn't change by itse
+ lf. Always confirm with the college.\nMerit Dates: https://meritdates.gith
+ ub.io/colleges/soka
+URL:https://www.soka.edu/admissions-aid/how-apply-financial-aid#:~:text=SUP
+ PORTING%20MATERIALS%20DUE%20May%201%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

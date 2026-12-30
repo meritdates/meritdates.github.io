@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Cal Poly San Luis Obispo
+NAME:Merit Dates: Cal Poly San Luis Obispo
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5209@20261130-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, Cal Poly San Luis Obispo\, until 11:59 p.m.
+  Pacific time
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Late applications are not accepted.”\nThe college's words: “Cal 
+ Poly’s application is open from Oct. 1 – Nov. 30*. You must submit you
+ r application and fees (or fee waivers) through Cal State Apply by 11:59 p
+ .m. (PT).”\nRead it on the college's page: https://www.calpoly.edu/admis
+ sions/first-year-student/dates-and-deadlines#:~:text=Cal%20Poly%E2%80%99s%
+ 20application%20is%20open%20from%20Oct.%201%20%E2%80%93%20Nov.%2030*.%20Yo
+ u%20must%20submit%20your%20application%20and%20fees%20(or%20fee%20waivers)
+ %20through%20Cal%20State%20Apply%20by%2011%3A59%20p.m.%20(PT).\nChecked De
+ cember 28\, 2026. Date 5209.\nThis is a copy from Merit Dates and doesn't 
+ change by itself. Always confirm with the college.\nMerit Dates: https://m
+ eritdates.github.io/colleges/calpoly
+URL:https://www.calpoly.edu/admissions/first-year-student/dates-and-deadlin
+ es#:~:text=Cal%20Poly%E2%80%99s%20application%20is%20open%20from%20Oct.%20
+ 1%20%E2%80%93%20Nov.%2030*.%20You%20must%20submit%20your%20application%20a
+ nd%20fees%20(or%20fee%20waivers)%20through%20Cal%20State%20Apply%20by%2011
+ %3A59%20p.m.%20(PT).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5210@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Supplementary application and admission materials (Music and 1 more
+ )\, Cal Poly San Luis Obispo
+DESCRIPTION:Music and Art and Design applicants\nFor: Music\, Art and Desig
+ n\nWhy it matters\, in the college's words: “Lack of any required materi
+ als will affect consideration of an applicant’s acceptance.”\nThe coll
+ ege's words: “Music applicants are required to complete a supplementary 
+ application by Jan. 31\, 2027 (audition dates to be announced soon). Art a
+ nd Design applicants are required to submit a portfolio by Jan. 31\, 2027.
+ ”\nRead it on the college's page: https://www.calpoly.edu/admissions/fir
+ st-year-student/how-to-apply#:~:text=Music%20applicants%20are%20required%2
+ 0to%20complete%20a%20supplementary%20application%20by%20Jan.%2031%2C%20202
+ 7%20(audition%20dates%20to%20be%20announced%20soon).%20Art%20and%20Design%
+ 20applicants%20are%20required%20to%20submit%20a%20portfolio%20by%20Jan.%20
+ 31%2C%202027.\nChecked December 28\, 2026. Date 5210.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/calpoly
+URL:https://www.calpoly.edu/admissions/first-year-student/how-to-apply#:~:t
+ ext=Music%20applicants%20are%20required%20to%20complete%20a%20supplementar
+ y%20application%20by%20Jan.%2031%2C%202027%20(audition%20dates%20to%20be%2
+ 0announced%20soon).%20Art%20and%20Design%20applicants%20are%20required%20t
+ o%20submit%20a%20portfolio%20by%20Jan.%2031%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5217@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: Letters of recommendation (Educational Opportunity P
+ rogram)\, Cal Poly San Luis Obispo
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nWhy it matters\, in the college's words: “If we have al
+ ready completed our admissions process (April/May)\, we may not be able to
+  accept late recommendation letters.”\nThe college's words: “If you ar
+ e looking to change your recommender before the January 31st deadline\, yo
+ u can go into your EOP application in CSU Apply and change your recommende
+ r.”\nRead it on the college's page: https://eop.calpoly.edu/faq#:~:text=
+ If%20you%20are%20looking%20to%20change%20your%20recommender%20before%20the
+ %20January%2031st%20deadline%2C%20you%20can%20go%20into%20your%20EOP%20app
+ lication%20in%20CSU%20Apply%20and%20change%20your%20recommender.\nChecked 
+ December 27\, 2026. Date 5217.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/calpoly
+URL:https://eop.calpoly.edu/faq#:~:text=If%20you%20are%20looking%20to%20cha
+ nge%20your%20recommender%20before%20the%20January%2031st%20deadline%2C%20y
+ ou%20can%20go%20into%20your%20EOP%20application%20in%20CSU%20Apply%20and%2
+ 0change%20your%20recommender.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5212@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, Cal Poly San Luis Obispo
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “Students must apply by March 2 to be eligible for a
+  Cal Grant.”\nThe college's words: “California resident students: make
+  sure your GPA has been submitted to the California Student Aid Commission
+  by March 2.”\nRead it on the college's page: https://www.calpoly.edu/fi
+ nancial-aid/the-fafsa#:~:text=California%20resident%20students%3A%20make%2
+ 0sure%20your%20GPA%20has%20been%20submitted%20to%20the%20California%20Stud
+ ent%20Aid%20Commission%20by%20March%202.\nChecked December 28\, 2026. Date
+  5212.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/calpoly
+URL:https://www.calpoly.edu/financial-aid/the-fafsa#:~:text=California%20re
+ sident%20students%3A%20make%20sure%20your%20GPA%20has%20been%20submitted%2
+ 0to%20the%20California%20Student%20Aid%20Commission%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5211@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority)\, Cal Poly San Luis Obispo
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Students who apply by March 2 will receive priority consideration fo
+ r several types of federal and institutional financial aid. Students must 
+ apply by March 2 to be eligible for a Cal Grant.”\nThe college's words: 
+ “For 2027\, make sure you file by March 2 for priority consideration.”
+ \nRead it on the college's page: https://www.calpoly.edu/admissions/first-
+ year-student/accepted/checklist#:~:text=For%202027%2C%20make%20sure%20you%
+ 20file%20by%20March%202%20for%20priority%20consideration.\nChecked Decembe
+ r 28\, 2026. Date 5211.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/calpoly
+URL:https://www.calpoly.edu/admissions/first-year-student/accepted/checklis
+ t#:~:text=For%202027%2C%20make%20sure%20you%20file%20by%20March%202%20for%
+ 20priority%20consideration.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5213@20270501-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Accept or decline your offer of admission\, Cal Poly San Luis Obisp
+ o\, until 11:59 p.m. Pacific time
+DESCRIPTION:All first-year students\nThe college's words: “Accept or decl
+ ine Cal Poly’s offer of admission no later than 11:59 p.m. PT May 1 thro
+ ugh your Application Status Portal.”\nRead it on the college's page: htt
+ ps://www.calpoly.edu/admissions/first-year-student/accepted/checklist#:~:t
+ ext=Accept%20or%20decline%20Cal%20Poly%E2%80%99s%20offer%20of%20admission%
+ 20no%20later%20than%2011%3A59%20p.m.%20PT%20May%201%20through%20your%20App
+ lication%20Status%20Portal.\nChecked December 28\, 2026. Date 5213.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/calpol
+ y
+URL:https://www.calpoly.edu/admissions/first-year-student/accepted/checklis
+ t#:~:text=Accept%20or%20decline%20Cal%20Poly%E2%80%99s%20offer%20of%20admi
+ ssion%20no%20later%20than%2011%3A59%20p.m.%20PT%20May%201%20through%20your
+ %20Application%20Status%20Portal.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Claremont McKenna College
+NAME:Merit Dates: Claremont McKenna College
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5994@20261201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:No year given: Admission application for scholarships (priority) (m
+ erit scholarships and 3 more)\, Claremont McKenna College
+DESCRIPTION:All first-year students\nFor: merit scholarships\, Seaver Leade
+ rship Award\, McKenna Achievement Award\, Interdisciplinary Science Schola
+ rship\nWhy it matters\, in the college's words: “You will have to meet t
+ he December 1 deadline to be considered for all merit-based awards.”\nTh
+ e college's words: “For priority consideration for merit scholarships\, 
+ your application for admission must be submitted by December 1 and all sup
+ porting credentials must be submitted no later than January 10.”\nRead i
+ t on the college's page: https://www.cmc.edu/admission/first-year-applicat
+ ion-instructions#:~:text=For%20priority%20consideration%20for%20merit%20sc
+ holarships%2C%20your%20application%20for%20admission%20must%20be%20submitt
+ ed%20by%20December%201%20and%20all%20supporting%20credentials%20must%20be%
+ 20submitted%20no%20later%20than%20January%2010.\nChecked December 28\, 202
+ 6. Date 5994.\nThis is a copy from Merit Dates and doesn't change by itsel
+ f. Always confirm with the college.\nMerit Dates: https://meritdates.githu
+ b.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=For%20priority%20consideration%20for%20merit%20scholarships%2C%20your%2
+ 0application%20for%20admission%20must%20be%20submitted%20by%20December%201
+ %20and%20all%20supporting%20credentials%20must%20be%20submitted%20no%20lat
+ er%20than%20January%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6003@20270101.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:No year given: CSS Profile for financial aid (Interdisciplinary Sci
+ ence Scholarship)\, Claremont McKenna College
+DESCRIPTION:Lower-income Integrated Science majors\nFor: Interdisciplinary 
+ Science Scholarship\nThe college's words: “Please submit your CSS Profil
+ e no later than January 1.”\nRead it on the college's page: https://www.
+ cmc.edu/admission/scholarships/iss#:~:text=Please%20submit%20your%20CSS%20
+ Profile%20no%20later%20than%20January%201.\nChecked December 28\, 2026. Da
+ te 6003.\nThis is a copy from Merit Dates and doesn't change by itself. Al
+ ways confirm with the college.\nMerit Dates: https://meritdates.github.io/
+ colleges/cmc
+URL:https://www.cmc.edu/admission/scholarships/iss#:~:text=Please%20submit%
+ 20your%20CSS%20Profile%20no%20later%20than%20January%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5997@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application and admission materials for sc
+ holarships (early decision II) (Interdisciplinary Science Scholarship)\, C
+ laremont McKenna College
+DESCRIPTION:Lower-income Integrated Science majors\nFor: Interdisciplinary 
+ Science Scholarship\nWhy it matters\, in the college's words: “Students 
+ who wish to be considered for the Interdisciplinary Science Scholarship mu
+ st apply to CMC by submitting their application to CMC by their respective
+  round deadline.”\nThe college's words: “Application due Jan. 10”\nR
+ ead it on the college's page: https://www.cmc.edu/admission/first-year-app
+ lication-instructions#:~:text=Application%20due%20Jan.%2010\nChecked Decem
+ ber 28\, 2026. Date 5997.\nThis is a copy from Merit Dates and doesn't cha
+ nge by itself. Always confirm with the college.\nMerit Dates: https://meri
+ tdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=Application%20due%20Jan.%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5998@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application and admission materials for sc
+ holarships (regular decision) (Interdisciplinary Science Scholarship)\, Cl
+ aremont McKenna College
+DESCRIPTION:Lower-income Integrated Science majors\nFor: Interdisciplinary 
+ Science Scholarship\nWhy it matters\, in the college's words: “Students 
+ who wish to be considered for the Interdisciplinary Science Scholarship mu
+ st apply to CMC by submitting their application to CMC by their respective
+  round deadline.”\nThe college's words: “Application due Jan. 10”\nR
+ ead it on the college's page: https://www.cmc.edu/admission/first-year-app
+ lication-instructions#:~:text=Application%20due%20Jan.%2010\nChecked Decem
+ ber 28\, 2026. Date 5998.\nThis is a copy from Merit Dates and doesn't cha
+ nge by itself. Always confirm with the college.\nMerit Dates: https://meri
+ tdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=Application%20due%20Jan.%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5995@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission materials for scholarships (priority) (mer
+ it scholarships)\, Claremont McKenna College
+DESCRIPTION:All first-year students\nFor: merit scholarships\nWhy it matter
+ s\, in the college's words: “For priority consideration for merit schola
+ rships”\nThe college's words: “For priority consideration for merit sc
+ holarships\, your application for admission must be submitted by December 
+ 1 and all supporting credentials must be submitted no later than January 1
+ 0.”\nRead it on the college's page: https://www.cmc.edu/admission/first-
+ year-application-instructions#:~:text=For%20priority%20consideration%20for
+ %20merit%20scholarships%2C%20your%20application%20for%20admission%20must%2
+ 0be%20submitted%20by%20December%201%20and%20all%20supporting%20credentials
+ %20must%20be%20submitted%20no%20later%20than%20January%2010.\nChecked Dece
+ mber 28\, 2026. Date 5995.\nThis is a copy from Merit Dates and doesn't ch
+ ange by itself. Always confirm with the college.\nMerit Dates: https://mer
+ itdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=For%20priority%20consideration%20for%20merit%20scholarships%2C%20your%2
+ 0application%20for%20admission%20must%20be%20submitted%20by%20December%201
+ %20and%20all%20supporting%20credentials%20must%20be%20submitted%20no%20lat
+ er%20than%20January%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5991@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application and admission materials (early
+  decision II)\, Claremont McKenna College
+DESCRIPTION:All first-year students\nThe college's words: “Application du
+ e Jan. 10”\nRead it on the college's page: https://www.cmc.edu/admission
+ /first-year-application-instructions#:~:text=Application%20due%20Jan.%2010
+ \nChecked December 28\, 2026. Date 5991.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=Application%20due%20Jan.%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5992@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application and admission materials (regul
+ ar decision)\, Claremont McKenna College
+DESCRIPTION:All first-year students\nThe college's words: “Application du
+ e Jan. 10”\nRead it on the college's page: https://www.cmc.edu/admission
+ /first-year-application-instructions#:~:text=Application%20due%20Jan.%2010
+ \nChecked December 28\, 2026. Date 5992.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=Application%20due%20Jan.%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6241@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission materials and CMC QuestBridge Supplement (
+ early decision II) (Unmatched QuestBridge finalists)\, Claremont McKenna C
+ ollege
+DESCRIPTION:Unmatched QuestBridge finalists\nThe college's words: “To app
+ ly for either round\, your part of the application must be complete by Jan
+ uary 10.”\nRead it on the college's page: https://www.cmc.edu/admission/
+ questbridge-applicants#:~:text=To%20apply%20for%20either%20round%2C%20your
+ %20part%20of%20the%20application%20must%20be%20complete%20by%20January%201
+ 0.\nChecked December 27\, 2026. Date 6241.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/questbridge-applicants#:~:text=To%20apply
+ %20for%20either%20round%2C%20your%20part%20of%20the%20application%20must%2
+ 0be%20complete%20by%20January%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6242@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission materials and CMC QuestBridge Supplement (
+ regular decision) (Unmatched QuestBridge finalists)\, Claremont McKenna Co
+ llege
+DESCRIPTION:Unmatched QuestBridge finalists\nThe college's words: “To app
+ ly for either round\, your part of the application must be complete by Jan
+ uary 10.”\nRead it on the college's page: https://www.cmc.edu/admission/
+ questbridge-applicants#:~:text=To%20apply%20for%20either%20round%2C%20your
+ %20part%20of%20the%20application%20must%20be%20complete%20by%20January%201
+ 0.\nChecked December 27\, 2026. Date 6242.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/questbridge-applicants#:~:text=To%20apply
+ %20for%20either%20round%2C%20your%20part%20of%20the%20application%20must%2
+ 0be%20complete%20by%20January%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6240@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: QuestBridge Application Update form and Early Decisi
+ on agreement (early decision II) (QuestBridge: ranked CMC\, no match)\, Cl
+ aremont McKenna College
+DESCRIPTION:QuestBridge: ranked CMC\, no match\nThe college's words: “The
+  form and ED agreement are due by January 10.”\nRead it on the college's
+  page: https://www.cmc.edu/admission/questbridge-applicants#:~:text=The%20
+ form%20and%20ED%20agreement%20are%20due%20by%20January%2010.\nChecked Dece
+ mber 27\, 2026. Date 6240.\nThis is a copy from Merit Dates and doesn't ch
+ ange by itself. Always confirm with the college.\nMerit Dates: https://mer
+ itdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/questbridge-applicants#:~:text=The%20form
+ %20and%20ED%20agreement%20are%20due%20by%20January%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6231@20270117.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:No year given: FAFSA\, California Dream Act Application and CSS Pro
+ file for financial aid (early decision II) (all except international stude
+ nts)\, Claremont McKenna College
+DESCRIPTION:All except international students\nWhy it matters\, in the coll
+ ege's words: “You are not guaranteed financial aid if you miss any deadl
+ ines.”\nThe college's words: “Early Decision II | CSS Profile & FAFSA 
+ due Jan. 17.”\nRead it on the college's page: https://www.cmc.edu/admiss
+ ion/first-year-application-instructions#:~:text=CSS%20Profile%20%26%20FAFS
+ A%20due%20Jan.%2017.\nChecked December 28\, 2026. Date 6231.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=CSS%20Profile%20%26%20FAFSA%20due%20Jan.%2017.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6232@20270117.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:No year given: FAFSA\, California Dream Act Application and CSS Pro
+ file for financial aid (regular decision) (all except international studen
+ ts)\, Claremont McKenna College
+DESCRIPTION:All except international students\nThe college's words: “Regu
+ lar Decision | CSS Profile & FAFSA due Jan. 17.”\nRead it on the college
+ 's page: https://www.cmc.edu/admission/first-year-application-instructions
+ #:~:text=CSS%20Profile%20%26%20FAFSA%20due%20Jan.%2017.\nChecked December 
+ 28\, 2026. Date 6232.\nThis is a copy from Merit Dates and doesn't change 
+ by itself. Always confirm with the college.\nMerit Dates: https://meritdat
+ es.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=CSS%20Profile%20%26%20FAFSA%20due%20Jan.%2017.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6007@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision)\, Claremont McKenna Colle
+ ge
+DESCRIPTION:All first-year students\nThe college's words: “Candidate's re
+ ply is due May 1”\nRead it on the college's page: https://www.cmc.edu/ad
+ mission/first-year-application-instructions#:~:text=Candidate's%20reply%20
+ is%20due%20May%201\nChecked December 28\, 2026. Date 6007.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/cmc
+URL:https://www.cmc.edu/admission/first-year-application-instructions#:~:te
+ xt=Candidate's%20reply%20is%20due%20May%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

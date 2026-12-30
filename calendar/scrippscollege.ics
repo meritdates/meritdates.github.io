@@ -1,0 +1,332 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Scripps College
+NAME:Merit Dates: Scripps College
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6100@20261115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:FAFSA\, CSS Profile\, tax papers and California Dream Act Applicati
+ on for financial aid (early decision I)\, Scripps College
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you do not submit a complete financial aid application by the pub
+ lished deadline\, you may not qualify for financial aid.”\nThe college's
+  words: “All applications and supporting documents must be submitted to 
+ IDOC by November 15\, 2026”\nRead it on the college's page: https://www.
+ scrippscollege.edu/financialaid/information-for-prospective-students#:~:te
+ xt=All%20applications%20and%20supporting%20documents%20must%20be%20submitt
+ ed%20to%20IDOC%20by%20November%2015%2C%202026\nChecked December 27\, 2026.
+  Date 6100.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/financialaid/information-for-prospective
+ -students#:~:text=All%20applications%20and%20supporting%20documents%20must
+ %20be%20submitted%20to%20IDOC%20by%20November%2015%2C%202026
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6089@20261115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Admission application (early decision I)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Apply / Deadli
+ ne | November 15”\nRead it on the college's page: https://www.scrippscol
+ lege.edu/admission/apply/admission-deadlines#:~:text=November%2015\nChecke
+ d December 27\, 2026. Date 6089.\nThis is a copy from Merit Dates and does
+ n't change by itself. Always confirm with the college.\nMerit Dates: https
+ ://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=November%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6092@20261115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Admission application and transcripts (early decision I) (QuestBrid
+ ge: all but Non-Match Finalists)\, Scripps College
+DESCRIPTION:QuestBridge: all but Non-Match Finalists\nThe college's words: 
+ “Early Decision I / Application materials due November 15”\nRead it on
+  the college's page: https://www.scrippscollege.edu/admission/apply/questb
+ ridge-applicants#:~:text=Application%20materials%20due%20November%2015\nCh
+ ecked December 27\, 2026. Date 6092.\nThis is a copy from Merit Dates and 
+ doesn't change by itself. Always confirm with the college.\nMerit Dates: h
+ ttps://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/questbridge-applicants#:
+ ~:text=Application%20materials%20due%20November%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6095@20261116.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:No year given: Optional portfolio (early decision I)\, Scripps Coll
+ ege
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  I: November 16”\nRead it on the college's page: https://www.scrippscoll
+ ege.edu/admission/apply/first-year-applicants#:~:text=Early%20Decision%20I
+ %3A%20November%2016\nChecked December 27\, 2026. Date 6095.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/first-year-applicants#:~
+ :text=Early%20Decision%20I%3A%20November%2016
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6090@20270108.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Admission application (early decision II)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Apply / Deadli
+ ne | November 15 | January 8 | January 8 | November 15 | March 15”\nRead
+  it on the college's page: https://www.scrippscollege.edu/admission/apply/
+ admission-deadlines#:~:text=November%2015\nChecked December 27\, 2026. Dat
+ e 6090.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=November%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6091@20270108.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Admission application (regular decision)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Apply / Deadli
+ ne | November 15 | January 8 | January 8 | November 15 | March 15”\nRead
+  it on the college's page: https://www.scrippscollege.edu/admission/apply/
+ admission-deadlines#:~:text=November%2015\nChecked December 27\, 2026. Dat
+ e 6091.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=November%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6093@20270108.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Admission application and transcripts (early decision II) (QuestBri
+ dge applicants without a match)\, Scripps College
+DESCRIPTION:QuestBridge applicants without a match\nThe college's words: 
+ “Early Decision II / Application materials due January 8”\nRead it on 
+ the college's page: https://www.scrippscollege.edu/admission/apply/questbr
+ idge-applicants#:~:text=Application%20materials%20due%20January%208\nCheck
+ ed December 27\, 2026. Date 6093.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/questbridge-applicants#:
+ ~:text=Application%20materials%20due%20January%208
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6094@20270108.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Admission application and transcripts (regular decision) (QuestBrid
+ ge applicants without a match)\, Scripps College
+DESCRIPTION:QuestBridge applicants without a match\nThe college's words: 
+ “Regular Decision / Application materials due January 8”\nRead it on t
+ he college's page: https://www.scrippscollege.edu/admission/apply/questbri
+ dge-applicants#:~:text=Application%20materials%20due%20January%208\nChecke
+ d December 27\, 2026. Date 6094.\nThis is a copy from Merit Dates and does
+ n't change by itself. Always confirm with the college.\nMerit Dates: https
+ ://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/questbridge-applicants#:
+ ~:text=Application%20materials%20due%20January%208
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6096@20270114.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:No year given: Optional portfolio (early decision II)\, Scripps Col
+ lege
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  II: January 14”\nRead it on the college's page: https://www.scrippscoll
+ ege.edu/admission/apply/first-year-applicants#:~:text=Early%20Decision%20I
+ I%3A%20January%2014\nChecked December 27\, 2026. Date 6096.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/first-year-applicants#:~
+ :text=Early%20Decision%20II%3A%20January%2014
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6097@20270114.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:No year given: Optional portfolio (regular decision)\, Scripps Coll
+ ege
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ on: January 14”\nRead it on the college's page: https://www.scrippscolle
+ ge.edu/admission/apply/first-year-applicants#:~:text=Regular%20Decision%3A
+ %20January%2014\nChecked December 27\, 2026. Date 6097.\nThis is a copy fr
+ om Merit Dates and doesn't change by itself. Always confirm with the colle
+ ge.\nMerit Dates: https://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/first-year-applicants#:~
+ :text=Regular%20Decision%3A%20January%2014
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6104@20270115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Deposit (early decision I)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Candidate’s 
+ Reply | January 15”\nRead it on the college's page: https://www.scrippsc
+ ollege.edu/admission/apply/admission-deadlines#:~:text=Candidate%E2%80%99s
+ %20Reply\nChecked December 27\, 2026. Date 6104.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=Candidate%E2%80%99s%20Reply
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6101@20270205.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:FAFSA\, CSS Profile\, tax papers and California Dream Act Applicati
+ on for financial aid (early decision II)\, Scripps College
+DESCRIPTION:All first-year students\nNotice from the college: “Due to ong
+ oing technical issues with the College Board’s CSS Profile\, Scripps Col
+ lege has extended its financial aid application deadline to February 5\, 2
+ 027. The College Board expects to launch a new CSS Profile application on 
+ January 15\, 2027.”\nWhy it matters\, in the college's words: “If you 
+ do not submit a complete financial aid application by the published deadli
+ ne\, you may not qualify for financial aid.”\nThe college's words: “Al
+ l applications and supporting documents must be submitted to IDOC by Febru
+ ary 5\, 2027”\nRead it on the college's page: https://www.scrippscollege
+ .edu/financialaid/information-for-prospective-students#:~:text=All%20appli
+ cations%20and%20supporting%20documents%20must%20be%20submitted%20to%20IDOC
+ %20by%20February%205%2C%202027\nChecked December 27\, 2026. Date 6101.\nTh
+ is is a copy from Merit Dates and doesn't change by itself. Always confirm
+  with the college.\nMerit Dates: https://meritdates.github.io/colleges/scr
+ ippscollege
+URL:https://www.scrippscollege.edu/financialaid/information-for-prospective
+ -students#:~:text=All%20applications%20and%20supporting%20documents%20must
+ %20be%20submitted%20to%20IDOC%20by%20February%205%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6102@20270205.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:FAFSA\, CSS Profile\, tax papers and California Dream Act Applicati
+ on for financial aid (regular decision)\, Scripps College
+DESCRIPTION:All first-year students\nNotice from the college: “Due to ong
+ oing technical issues with the College Board’s CSS Profile\, Scripps Col
+ lege has extended its financial aid application deadline to February 5\, 2
+ 027. The College Board expects to launch a new CSS Profile application on 
+ January 15\, 2027.”\nWhy it matters\, in the college's words: “If you 
+ do not submit a complete financial aid application by the published deadli
+ ne\, you may not qualify for financial aid.”\nThe college's words: “Al
+ l applications and supporting documents must be submitted to IDOC by Febru
+ ary 5\, 2027”\nRead it on the college's page: https://www.scrippscollege
+ .edu/financialaid/information-for-prospective-students#:~:text=All%20appli
+ cations%20and%20supporting%20documents%20must%20be%20submitted%20to%20IDOC
+ %20by%20February%205%2C%202027\nChecked December 27\, 2026. Date 6102.\nTh
+ is is a copy from Merit Dates and doesn't change by itself. Always confirm
+  with the college.\nMerit Dates: https://meritdates.github.io/colleges/scr
+ ippscollege
+URL:https://www.scrippscollege.edu/financialaid/information-for-prospective
+ -students#:~:text=All%20applications%20and%20supporting%20documents%20must
+ %20be%20submitted%20to%20IDOC%20by%20February%205%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6105@20270223.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:No year given: Deposit (early decision II)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Candidate’s 
+ Reply | January 15 | February 23 | May 1 | Rolling basis | Rolling basis
+ ”\nRead it on the college's page: https://www.scrippscollege.edu/admissi
+ on/apply/admission-deadlines#:~:text=Candidate%E2%80%99s%20Reply\nChecked 
+ December 27\, 2026. Date 6105.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=Candidate%E2%80%99s%20Reply
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6103@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Calif
+ ornia residents and AB 540 students)\, Scripps College
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “to be considered for state aid”\nThe college's wo
+ rds: “California residents must file a FAFSA by March 2\, 2027 to be con
+ sidered for state aid.”\nRead it on the college's page: https://www.scri
+ ppscollege.edu/financialaid/information-for-prospective-students#:~:text=C
+ alifornia%20residents%20must%20file%20a%20FAFSA%20by%20March%202%2C%202027
+ %20to%20be%20considered%20for%20state%20aid.\nChecked December 27\, 2026. 
+ Date 6103.\nThis is a copy from Merit Dates and doesn't change by itself. 
+ Always confirm with the college.\nMerit Dates: https://meritdates.github.i
+ o/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/financialaid/information-for-prospective
+ -students#:~:text=California%20residents%20must%20file%20a%20FAFSA%20by%20
+ March%202%2C%202027%20to%20be%20considered%20for%20state%20aid.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6106@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision)\, Scripps College
+DESCRIPTION:All first-year students\nThe college's words: “Candidate’s 
+ Reply | January 15 | February 23 | May 1 | Rolling basis | Rolling basis
+ ”\nRead it on the college's page: https://www.scrippscollege.edu/admissi
+ on/apply/admission-deadlines#:~:text=Candidate%E2%80%99s%20Reply\nChecked 
+ December 27\, 2026. Date 6106.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/scrippscollege
+URL:https://www.scrippscollege.edu/admission/apply/admission-deadlines#:~:t
+ ext=Candidate%E2%80%99s%20Reply
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

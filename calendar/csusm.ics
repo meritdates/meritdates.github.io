@@ -1,0 +1,343 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, San Marcos
+NAME:Merit Dates: California State University\, San Marcos
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5247@20261016-2359.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Admission application (On-The-Spot Admission)\, California State Un
+ iversity\, San Marcos\, until 11:59 p.m. Pacific time
+DESCRIPTION:Except Nursing and international\nFor: On-The-Spot Admission\nW
+ hy it matters\, in the college's words: “If you miss the deadline\, we s
+ till encourage you to attend Discover Day and submit your application as s
+ oon as possible to receive an early decision after Discover.”\nThe colle
+ ge's words: “Incoming first-year students who submit a Cal State Apply a
+ pplication to CSUSM by October 16\, 2026 by 11:59 p.m. PT may be eligible 
+ to receive a pre-admission certificate at Discover CSUSM.”\nRead it on t
+ he college's page: https://www.csusm.edu/discovercsusm/admit-on-spot.html#
+ :~:text=Incoming%20first%2Dyear%20students%20who%20submit%20a%20Cal%20Stat
+ e%20Apply%20application%20to%20CSUSM%20by%20October%2016%2C%202026%20by%20
+ 11%3A59%20p.m.%20PT%20may%20be%20eligible%20to%20receive%20a%20pre%2Dadmis
+ sion%20certificate%20at%20Discover%20CSUSM.\nChecked December 27\, 2026. D
+ ate 5247.\nThis is a copy from Merit Dates and doesn't change by itself. A
+ lways confirm with the college.\nMerit Dates: https://meritdates.github.io
+ /colleges/csusm
+URL:https://www.csusm.edu/discovercsusm/admit-on-spot.html#:~:text=Incoming
+ %20first%2Dyear%20students%20who%20submit%20a%20Cal%20State%20Apply%20appl
+ ication%20to%20CSUSM%20by%20October%2016%2C%202026%20by%2011%3A59%20p.m.%2
+ 0PT%20may%20be%20eligible%20to%20receive%20a%20pre%2Dadmission%20certifica
+ te%20at%20Discover%20CSUSM.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5248@20261201.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Admission application (Biological Sciences and 2 more)\, California
+  State University\, San Marcos
+DESCRIPTION:Biology\, Electrical Engineering\, Nursing\nFor: Biological Sci
+ ences\, Electrical Engineering\, Nursing\nThe college's words: “Biology 
+ Program\, Electrical Engineering Program\, and Nursing Program close on De
+ cember 1.”\nRead it on the college's page: https://www.csusm.edu/admissi
+ ons/important-deadlines.html#:~:text=Biology%20Program%2C%20Electrical%20E
+ ngineering%20Program%2C%20and%20Nursing%20Program%20close%20on%20December%
+ 201.\nChecked December 27\, 2026. Date 5248.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/important-deadlines.html#:~:text=Biolo
+ gy%20Program%2C%20Electrical%20Engineering%20Program%2C%20and%20Nursing%20
+ Program%20close%20on%20December%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5249@20261231.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Admission application (priority) (Except Biology\, Electrical Eng.
+ \, Nursing)\, California State University\, San Marcos
+DESCRIPTION:Except Biology\, Electrical Eng.\, Nursing\nThe college's words
+ : “October 1 - December 31: Apply to CSUSM at Cal State Apply”\nRead i
+ t on the college's page: https://www.csusm.edu/admissions/important-deadli
+ nes.html#:~:text=October%201%20%2D%20December%2031%3A%20Apply%20to%20CSUSM
+ %20at%20Cal%20State%20Apply\nChecked December 27\, 2026. Date 5249.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/important-deadlines.html#:~:text=Octob
+ er%201%20%2D%20December%2031%3A%20Apply%20to%20CSUSM%20at%20Cal%20State%20
+ Apply
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5261@20270115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: EOP application (Educational Opportunity Program)\, 
+ California State University\, San Marcos
+DESCRIPTION:Low-income CA residents or AB 540\nFor: Educational Opportunity
+  Program\nNotice from the college: “Applicants who did not apply to EOP 
+ during the October 1 - December 15 CSU application period may contact the 
+ Cal State Apply Applicant Help Center. EOP application access requests are
+  granted through January 15.”\nThe college's words: “January 15th | Of
+ ficial EOP Application deadline. / Applicants who did not apply to EOP dur
+ ing the October 1 - December 15 CSU application period may contact the Cal
+  State Apply Applicant Help Center. EOP application access requests are gr
+ anted through January 15.”\nRead it on the college's page: https://www.c
+ susm.edu/eop/prospective/deadlines.html#:~:text=Applicants%20who%20did%20n
+ ot%20apply%20to%20EOP%20during%20the%20October%201%20%2D%20December%2015%2
+ 0CSU%20application%20period%20may%20contact%20the%20Cal%20State%20Apply%20
+ Applicant%20Help%20Center.%20EOP%20application%20access%20requests%20are%2
+ 0granted%20through%20January%2015.\nChecked December 27\, 2026. Date 5261.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /csusm
+URL:https://www.csusm.edu/eop/prospective/deadlines.html#:~:text=Applicants
+ %20who%20did%20not%20apply%20to%20EOP%20during%20the%20October%201%20%2D%2
+ 0December%2015%20CSU%20application%20period%20may%20contact%20the%20Cal%20
+ State%20Apply%20Applicant%20Help%20Center.%20EOP%20application%20access%20
+ requests%20are%20granted%20through%20January%2015.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5262@20270131.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: Letters of recommendation (Educational Opportunity P
+ rogram)\, California State University\, San Marcos
+DESCRIPTION:Low-income CA residents or AB 540\nFor: Educational Opportunity
+  Program\nWhy it matters\, in the college's words: “Applications submitt
+ ed after the priority deadline may experience processing delays.”\nThe c
+ ollege's words: “The priority deadline for submitting Letters of Recomme
+ ndation is January 31st.”\nRead it on the college's page: https://www.cs
+ usm.edu/eop/prospective/index.html#:~:text=The%20priority%20deadline%20for
+ %20submitting%20Letters%20of%20Recommendation%20is%20January%2031st.\nChec
+ ked December 27\, 2026. Date 5262.\nThis is a copy from Merit Dates and do
+ esn't change by itself. Always confirm with the college.\nMerit Dates: htt
+ ps://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/eop/prospective/index.html#:~:text=The%20priority
+ %20deadline%20for%20submitting%20Letters%20of%20Recommendation%20is%20Janu
+ ary%2031st.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5255@20270201.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Scholarship application (priority)\, California Stat
+ e University\, San Marcos
+DESCRIPTION:All first-year students\nThe college's words: “Application Pe
+ riod: October 1st – February 1st”\nRead it on the college's page: http
+ s://www.csusm.edu/finaid/apply_for_finaid/index.html#:~:text=Application%2
+ 0Period%3A%20October%201st%20%E2%80%93%20February%201st\nChecked December 
+ 27\, 2026. Date 5255.\nThis is a copy from Merit Dates and doesn't change 
+ by itself. Always confirm with the college.\nMerit Dates: https://meritdat
+ es.github.io/colleges/csusm
+URL:https://www.csusm.edu/finaid/apply_for_finaid/index.html#:~:text=Applic
+ ation%20Period%3A%20October%201st%20%E2%80%93%20February%201st
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5250@20270215.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Admission materials (priority)\, California State University\, San 
+ Marcos
+DESCRIPTION:All first-year students\nThe college's words: “February 15: I
+ nitial document deadline - submit all official documents (transcripts\, te
+ st scores\, letters of non-attendance).”\nRead it on the college's page:
+  https://www.csusm.edu/admissions/important-deadlines.html#:~:text=Februar
+ y%2015%3A%20Initial%20document%20deadline%20%2D%20submit%20all%20official%
+ 20documents%20(transcripts%2C%20test%20scores%2C%20letters%20of%20non%2Dat
+ tendance).\nChecked December 27\, 2026. Date 5250.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/important-deadlines.html#:~:text=Febru
+ ary%2015%3A%20Initial%20document%20deadline%20%2D%20submit%20all%20officia
+ l%20documents%20(transcripts%2C%20test%20scores%2C%20letters%20of%20non%2D
+ attendance).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5251@20270228.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Admission application (general) (Except Biology\, Electrical Eng.\,
+  Nursing)\, California State University\, San Marcos
+DESCRIPTION:Except Biology\, Electrical Eng.\, Nursing\nThe college's words
+ : “General | Jan 1 - Feb 28\, 2027 | Submit official transcript(s) by Ma
+ r 15\, 2027.”\nRead it on the college's page: https://www.csusm.edu/admi
+ ssions/how-to-apply/index.html#:~:text=Submit%20official%20transcript(s)%2
+ 0by%20Mar%2015%2C%202027.\nChecked December 27\, 2026. Date 5251.\nThis is
+  a copy from Merit Dates and doesn't change by itself. Always confirm with
+  the college.\nMerit Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/how-to-apply/index.html#:~:text=Submit
+ %20official%20transcript(s)%20by%20Mar%2015%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5259@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, California State University\, S
+ an Marcos
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “Complete the Cal Grant GPA Verification (the School Certified GPA must 
+ be received by CSAC no later than March 2).”\nRead it on the college's p
+ age: https://www.csusm.edu/finaid/apply_for_finaid/apply_dream/dream.html#
+ :~:text=Complete%20the%20Cal%20Grant%20GPA%20Verification%20(the%20School%
+ 20Certified%20GPA%20must%20be%20received%20by%20CSAC%20no%20later%20than%2
+ 0March%202).\nChecked December 27\, 2026. Date 5259.\nThis is a copy from 
+ Merit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/finaid/apply_for_finaid/apply_dream/dream.html#:~
+ :text=Complete%20the%20Cal%20Grant%20GPA%20Verification%20(the%20School%20
+ Certified%20GPA%20must%20be%20received%20by%20CSAC%20no%20later%20than%20M
+ arch%202).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5258@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority)\, California State University\, San Marcos
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Those who file a FAFSA during the priority filing period\, October 1
+  - March 2\, receive priority consideration for federal grants and loans a
+ nd are processed first by CSUSM.”\nThe college's words: “October 1 - M
+ arch 2: File your FAFSA”\nRead it on the college's page: https://www.csu
+ sm.edu/admissions/important-deadlines.html#:~:text=October%201%20%2D%20Mar
+ ch%202%3A%20File%20your%20FAFSA\nChecked December 27\, 2026. Date 5258.\nT
+ his is a copy from Merit Dates and doesn't change by itself. Always confir
+ m with the college.\nMerit Dates: https://meritdates.github.io/colleges/cs
+ usm
+URL:https://www.csusm.edu/admissions/important-deadlines.html#:~:text=Octob
+ er%201%20%2D%20March%202%3A%20File%20your%20FAFSA
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5252@20270315.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Transcripts (general) (freshmen who graduated high school)\, Califo
+ rnia State University\, San Marcos
+DESCRIPTION:Freshmen who graduated high school\nThe college's words: “Sub
+ mit official transcript(s) by Mar 15\, 2027.”\nRead it on the college's 
+ page: https://www.csusm.edu/admissions/how-to-apply/index.html#:~:text=Sub
+ mit%20official%20transcript(s)%20by%20Mar%2015%2C%202027.\nChecked Decembe
+ r 27\, 2026. Date 5252.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/how-to-apply/index.html#:~:text=Submit
+ %20official%20transcript(s)%20by%20Mar%2015%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5253@20270430.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Admission application (extended) (Except Biology\, Electrical Eng.
+ \, Nursing)\, California State University\, San Marcos
+DESCRIPTION:Except Biology\, Electrical Eng.\, Nursing\nThe college's words
+ : “Extended | Mar 1 - April 30\, 2027 | Submit official transcript(s) by
+  April 30\, 2027 or ASAP”\nRead it on the college's page: https://www.cs
+ usm.edu/admissions/how-to-apply/index.html#:~:text=Submit%20official%20tra
+ nscript(s)%20by%20April%2030%2C%202027%20or%20ASAP\nChecked December 27\, 
+ 2026. Date 5253.\nThis is a copy from Merit Dates and doesn't change by it
+ self. Always confirm with the college.\nMerit Dates: https://meritdates.gi
+ thub.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/how-to-apply/index.html#:~:text=Submit
+ %20official%20transcript(s)%20by%20April%2030%2C%202027%20or%20ASAP
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5254@20270430.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Transcripts (extended) (freshmen who graduated high school)\, Calif
+ ornia State University\, San Marcos
+DESCRIPTION:Freshmen who graduated high school\nThe college's words: “Sub
+ mit official transcript(s) by April 30\, 2027 or ASAP”\nRead it on the c
+ ollege's page: https://www.csusm.edu/admissions/how-to-apply/index.html#:~
+ :text=Submit%20official%20transcript(s)%20by%20April%2030%2C%202027%20or%2
+ 0ASAP\nChecked December 27\, 2026. Date 5254.\nThis is a copy from Merit D
+ ates and doesn't change by itself. Always confirm with the college.\nMerit
+  Dates: https://meritdates.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/how-to-apply/index.html#:~:text=Submit
+ %20official%20transcript(s)%20by%20April%2030%2C%202027%20or%20ASAP
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5260@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, San Marcos
+DESCRIPTION:All first-year students\nThe college's words: “May 1: Deadlin
+ e to submit your Intent to Enroll and non-refundable $150 deposit.”\nRea
+ d it on the college's page: https://www.csusm.edu/admissions/important-dea
+ dlines.html#:~:text=May%201%3A%20Deadline%20to%20submit%20your%20Intent%20
+ to%20Enroll%20and%20non%2Drefundable%20%24150%20deposit.\nChecked December
+  27\, 2026. Date 5260.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/csusm
+URL:https://www.csusm.edu/admissions/important-deadlines.html#:~:text=May%2
+ 01%3A%20Deadline%20to%20submit%20your%20Intent%20to%20Enroll%20and%20non%2
+ Drefundable%20%24150%20deposit.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5256@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Scholarship application\, California State Universit
+ y\, San Marcos
+DESCRIPTION:All first-year students\nThe college's words: “Applications a
+ re accepted through May 1st.”\nRead it on the college's page: https://ww
+ w.csusm.edu/finaid/scholarships/index.html#:~:text=Applications%20are%20ac
+ cepted%20through%20May%201st.\nChecked December 27\, 2026. Date 5256.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/csus
+ m
+URL:https://www.csusm.edu/finaid/scholarships/index.html#:~:text=Applicatio
+ ns%20are%20accepted%20through%20May%201st.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

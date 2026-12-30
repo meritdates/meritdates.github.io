@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Pitzer College
+NAME:Merit Dates: Pitzer College
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6112@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:No year given: Tuition Exchange (TE) application and admission appl
+ ication (early decision 2) (dependents of member school employees)\, Pitze
+ r College
+DESCRIPTION:Dependents of member school employees\nWhy it matters\, in the 
+ college's words: “Late applications will not be considered.”\nThe coll
+ ege's words: “Early Decision 2: January 5”\nRead it on the college's p
+ age: https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text
+ =Early%20Decision%202%3A%20January%205\nChecked December 28\, 2026. Date 6
+ 112.\nThis is a copy from Merit Dates and doesn't change by itself. Always
+  confirm with the college.\nMerit Dates: https://meritdates.github.io/coll
+ eges/pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text=E
+ arly%20Decision%202%3A%20January%205
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6113@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:No year given: Tuition Exchange (TE) application and admission appl
+ ication (regular decision) (dependents of member school employees)\, Pitze
+ r College
+DESCRIPTION:Dependents of member school employees\nWhy it matters\, in the 
+ college's words: “Late applications will not be considered.”\nThe coll
+ ege's words: “Regular Decision: January 5”\nRead it on the college's p
+ age: https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text
+ =Regular%20Decision%3A%20January%205\nChecked December 28\, 2026. Date 611
+ 3.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text=R
+ egular%20Decision%3A%20January%205
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6117@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: FAFSA\, California Dream Act Application\, CSS Profi
+ le and tax papers for financial aid (early decision II) (Need-based aid an
+ d 1 more)\, Pitzer College
+DESCRIPTION:Domestic and undocumented applicants\nFor: Need-based aid\, Pit
+ zer Opportunity Grant\nNotice from the college: “Important Financial Aid
+  Update: College Board's CSS Profile and IDOC systems are currently unavai
+ lable and expected to be restored by the end of December.”\nWhy it matte
+ rs\, in the college's words: “you must submit all required financial aid
+  materials by our priority deadlines to be considered for need-based aid.
+ ”\nThe college's words: “Early Decision II | January 10”\nRead it on
+  the college's page: https://www.pitzer.edu/offices/financial-aid/dates-de
+ adlines#:~:text=Early%20Decision%20II\nChecked December 28\, 2026. Date 61
+ 17.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/dates-deadlines#:~:text=Ea
+ rly%20Decision%20II
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6118@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: FAFSA\, California Dream Act Application\, CSS Profi
+ le and tax papers for financial aid (regular decision) (Need-based aid and
+  1 more)\, Pitzer College
+DESCRIPTION:Domestic and undocumented applicants\nFor: Need-based aid\, Pit
+ zer Opportunity Grant\nNotice from the college: “Important Financial Aid
+  Update: College Board's CSS Profile and IDOC systems are currently unavai
+ lable and expected to be restored by the end of December.”\nWhy it matte
+ rs\, in the college's words: “you must submit all required financial aid
+  materials by our priority deadlines to be considered for need-based aid.
+ ”\nThe college's words: “Regular Decision | January 10”\nRead it on 
+ the college's page: https://www.pitzer.edu/offices/financial-aid/dates-dea
+ dlines#:~:text=Regular%20Decision\nChecked December 28\, 2026. Date 6118.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/dates-deadlines#:~:text=Re
+ gular%20Decision
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6109@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application (early decision II)\, Pitzer C
+ ollege
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  II | January 10”\nRead it on the college's page: https://www.pitzer.edu
+ /admission-aid/how-apply/first-year-applicants#:~:text=Early%20Decision%20
+ II\nChecked December 28\, 2026. Date 6109.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/pitzer
+URL:https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants#:~
+ :text=Early%20Decision%20II
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6110@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application (regular decision)\, Pitzer Co
+ llege
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ on | January 10”\nRead it on the college's page: https://www.pitzer.edu/
+ admission-aid/how-apply/first-year-applicants#:~:text=Regular%20Decision\n
+ Checked December 28\, 2026. Date 6110.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/pitzer
+URL:https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants#:~
+ :text=Regular%20Decision
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6121@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Deposit (early decision I)\, Pitzer College
+DESCRIPTION:Admitted students\nThe college's words: “Early Decision I | N
+ ovember 15 | November 15 | By December 18 | January 15”\nRead it on the 
+ college's page: https://www.pitzer.edu/admission-aid/how-apply/first-year-
+ applicants#:~:text=Early%20Decision%20I\nChecked December 28\, 2026. Date 
+ 6121.\nThis is a copy from Merit Dates and doesn't change by itself. Alway
+ s confirm with the college.\nMerit Dates: https://meritdates.github.io/col
+ leges/pitzer
+URL:https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants#:~
+ :text=Early%20Decision%20I
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6122@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:No year given: Deposit (early decision II)\, Pitzer College
+DESCRIPTION:Admitted students\nThe college's words: “Early Decision II | 
+ January 10 | December 18 | By February 15 | March 1”\nRead it on the col
+ lege's page: https://www.pitzer.edu/admission-aid/how-apply/first-year-app
+ licants#:~:text=Early%20Decision%20II\nChecked December 28\, 2026. Date 61
+ 22.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/pitzer
+URL:https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants#:~
+ :text=Early%20Decision%20II
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6120@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, Pitzer College
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “First-Year Applicants: Submit a FAFSA or Dream Act as well as a GPA Ver
+ ification form to CSAC by March 2.”\nRead it on the college's page: http
+ s://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text=First%2D
+ Year%20Applicants%3A%20Submit%20a%20FAFSA%20or%20Dream%20Act%20as%20well%2
+ 0as%20a%20GPA%20Verification%20form%20to%20CSAC%20by%20March%202.\nChecked
+  December 28\, 2026. Date 6120.\nThis is a copy from Merit Dates and doesn
+ 't change by itself. Always confirm with the college.\nMerit Dates: https:
+ //meritdates.github.io/colleges/pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text=F
+ irst%2DYear%20Applicants%3A%20Submit%20a%20FAFSA%20or%20Dream%20Act%20as%2
+ 0well%20as%20a%20GPA%20Verification%20form%20to%20CSAC%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6119@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (Cal Grant)\, Pitzer College
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grant\nThe c
+ ollege's words: “First-Year Applicants: Submit a FAFSA or Dream Act as w
+ ell as a GPA Verification form to CSAC by March 2.”\nRead it on the coll
+ ege's page: https://www.pitzer.edu/offices/financial-aid/types-aid/grants#
+ :~:text=First%2DYear%20Applicants%3A%20Submit%20a%20FAFSA%20or%20Dream%20A
+ ct%20as%20well%20as%20a%20GPA%20Verification%20form%20to%20CSAC%20by%20Mar
+ ch%202.\nChecked December 28\, 2026. Date 6119.\nThis is a copy from Merit
+  Dates and doesn't change by itself. Always confirm with the college.\nMer
+ it Dates: https://meritdates.github.io/colleges/pitzer
+URL:https://www.pitzer.edu/offices/financial-aid/types-aid/grants#:~:text=F
+ irst%2DYear%20Applicants%3A%20Submit%20a%20FAFSA%20or%20Dream%20Act%20as%2
+ 0well%20as%20a%20GPA%20Verification%20form%20to%20CSAC%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6123@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision)\, Pitzer College
+DESCRIPTION:Admitted students\nThe college's words: “Regular Decision | J
+ anuary 10 | December 18 | By April 1 | May 1”\nRead it on the college's 
+ page: https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants
+ #:~:text=Regular%20Decision\nChecked December 28\, 2026. Date 6123.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/pitzer
+URL:https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants#:~
+ :text=Regular%20Decision
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

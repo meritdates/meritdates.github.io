@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: San Francisco State University
+NAME:Merit Dates: San Francisco State University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5237@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: EOP application and letters of recommendation (Educa
+ tional Opportunity Program)\, San Francisco State University
+DESCRIPTION:Low-income\, first-gen\, CA or AB 540\nFor: Educational Opportu
+ nity Program\nThe college's words: “Important: The deadline to submit th
+ e EOP supplemental questions and both letters of recommendation is January
+  31.”\nRead it on the college's page: https://www.sfsu.edu/departments/e
+ ducational-opportunity-program/how-apply-eop#:~:text=Important%3A%20The%20
+ deadline%20to%20submit%20the%20EOP%20supplemental%20questions%20and%20both
+ %20letters%20of%20recommendation%20is%20January%2031.\nChecked December 27
+ \, 2026. Date 5237.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/sfsu
+URL:https://www.sfsu.edu/departments/educational-opportunity-program/how-ap
+ ply-eop#:~:text=Important%3A%20The%20deadline%20to%20submit%20the%20EOP%20
+ supplemental%20questions%20and%20both%20letters%20of%20recommendation%20is
+ %20January%2031.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5235@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority) (California state aid)\, San Francisco State Universit
+ y
+DESCRIPTION:All first-year students\nFor: California state aid\nWhy it matt
+ ers\, in the college's words: “Applications submitted after the state pr
+ iority deadline may not be considered for California state aid programs.
+ ”\nThe college's words: “The priority deadline is typically March 2 ea
+ ch year.”\nRead it on the college's page: https://www.sfsu.edu/departmen
+ ts/financial-aid/office-student-financial-aid-apply-aid#:~:text=The%20prio
+ rity%20deadline%20is%20typically%20March%202%20each%20year.\nChecked Decem
+ ber 27\, 2026. Date 5235.\nThis is a copy from Merit Dates and doesn't cha
+ nge by itself. Always confirm with the college.\nMerit Dates: https://meri
+ tdates.github.io/colleges/sfsu
+URL:https://www.sfsu.edu/departments/financial-aid/office-student-financial
+ -aid-apply-aid#:~:text=The%20priority%20deadline%20is%20typically%20March%
+ 202%20each%20year.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5232@20270315.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Scholarship application\, San Francisco State University
+DESCRIPTION:All first-year students\nThe college's words: “Applications c
+ lose: March 15\, 2027”\nRead it on the college's page: https://www.sfsu.
+ edu/departments/financial-aid/types-financial-aid/scholarships#:~:text=App
+ lications%20close%3A%20March%2015%2C%202027\nChecked December 28\, 2026. D
+ ate 5232.\nThis is a copy from Merit Dates and doesn't change by itself. A
+ lways confirm with the college.\nMerit Dates: https://meritdates.github.io
+ /colleges/sfsu
+URL:https://www.sfsu.edu/departments/financial-aid/types-financial-aid/scho
+ larships#:~:text=Applications%20close%3A%20March%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5230@20270415.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Admission application\, San Francisco State University
+DESCRIPTION:All first-year students\nThe college's words: “Application Cl
+ oses | April 15\, 2027”\nRead it on the college's page: https://www.sfsu
+ .edu/departments/undergraduate-admissions-and-recruitment/dates-and-deadli
+ nes#:~:text=Application%20Closes\nChecked December 28\, 2026. Date 5230.\n
+ This is a copy from Merit Dates and doesn't change by itself. Always confi
+ rm with the college.\nMerit Dates: https://meritdates.github.io/colleges/s
+ fsu
+URL:https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitme
+ nt/dates-and-deadlines#:~:text=Application%20Closes
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5236@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, San Francisco State University
+DESCRIPTION:All first-year students\nThe college's words: “Deadline to Ac
+ cept Admission Offer and Pay Enrollment Confirmation Deposit | May 1\, 202
+ 7”\nRead it on the college's page: https://www.sfsu.edu/departments/unde
+ rgraduate-admissions-and-recruitment/dates-and-deadlines#:~:text=Deadline%
+ 20to%20Accept%20Admission%20Offer%20and%20Pay%20Enrollment%20Confirmation%
+ 20Deposit\nChecked December 28\, 2026. Date 5236.\nThis is a copy from Mer
+ it Dates and doesn't change by itself. Always confirm with the college.\nM
+ erit Dates: https://meritdates.github.io/colleges/sfsu
+URL:https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitme
+ nt/dates-and-deadlines#:~:text=Deadline%20to%20Accept%20Admission%20Offer%
+ 20and%20Pay%20Enrollment%20Confirmation%20Deposit
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

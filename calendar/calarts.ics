@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California Institute of the Arts
+NAME:Merit Dates: California Institute of the Arts
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5769@20270105-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Admission application and admission materials (regular)\, Californi
+ a Institute of the Arts\, until 11:59 PM Pacific time
+DESCRIPTION:All first-year students\nNotice from the college: “Programs m
+ ay close to new applications at any time and without advance notice.”\nW
+ hy it matters\, in the college's words: “After the deadline\, we will co
+ ntinue to receive applications on a rolling basis until each program close
+ s.”\nThe college's words: “Tuesday\, January 5\, 2027 11:59 PM PST –
+  Regular Deadline”\nRead it on the college's page: https://calarts.edu/a
+ dmissions-aid/admissions/application-process/application-deadlines-and-fee
+ s#:~:text=Tuesday%2C%20January%205%2C%202027%2011%3A59%20PM%20PST%20%E2%80
+ %93%20Regular%20Deadline\nChecked December 28\, 2026. Date 5769.\nThis is 
+ a copy from Merit Dates and doesn't change by itself. Always confirm with 
+ the college.\nMerit Dates: https://meritdates.github.io/colleges/calarts
+URL:https://calarts.edu/admissions-aid/admissions/application-process/appli
+ cation-deadlines-and-fees#:~:text=Tuesday%2C%20January%205%2C%202027%2011%
+ 3A59%20PM%20PST%20%E2%80%93%20Regular%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5777@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, California Institute of the Arts
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “Submit the FAFSA or CADAA application and your verified Cal Grant GPA b
+ y March 2\, 2027.”\nRead it on the college's page: https://calarts.edu/f
+ inancial-aid/aid-undergraduate-students/scholarships-and-grants-undergradu
+ ate-students#:~:text=Submit%20the%20FAFSA%20or%20CADAA%20application%20and
+ %20your%20verified%20Cal%20Grant%20GPA%20by%20March%202%2C%202027.\nChecke
+ d December 28\, 2026. Date 5777.\nThis is a copy from Merit Dates and does
+ n't change by itself. Always confirm with the college.\nMerit Dates: https
+ ://meritdates.github.io/colleges/calarts
+URL:https://calarts.edu/financial-aid/aid-undergraduate-students/scholarshi
+ ps-and-grants-undergraduate-students#:~:text=Submit%20the%20FAFSA%20or%20C
+ ADAA%20application%20and%20your%20verified%20Cal%20Grant%20GPA%20by%20Marc
+ h%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5776@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Cal G
+ rant)\, California Institute of the Arts
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grant\nWhy i
+ t matters\, in the college's words: “To be considered\, you must complet
+ e the Free Application for Federal Student Aid (FAFSA) or California Dream
+  Act Application (CADAA) by the March 2\, 2027 deadline”\nThe college's 
+ words: “To be considered\, you must complete the Free Application for Fe
+ deral Student Aid (FAFSA) or California Dream Act Application (CADAA) by t
+ he March 2\, 2027 deadline and meet all financial criteria and eligibility
+  requirements discussed below\, which includes a minimum GPA requirement.
+ ”\nRead it on the college's page: https://calarts.edu/financial-aid/aid-
+ undergraduate-students/scholarships-and-grants-undergraduate-students#:~:t
+ ext=To%20be%20considered%2C%20you%20must%20complete%20the%20Free%20Applica
+ tion%20for%20Federal%20Student%20Aid%20(FAFSA)%20or%20California%20Dream%2
+ 0Act%20Application%20(CADAA)%20by%20the%20March%202%2C%202027%20deadline%2
+ 0and%20meet%20all%20financial%20criteria%20and%20eligibility%20requirement
+ s%20discussed%20below%2C%20which%20includes%20a%20minimum%20GPA%20requirem
+ ent.\nChecked December 28\, 2026. Date 5776.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/calarts
+URL:https://calarts.edu/financial-aid/aid-undergraduate-students/scholarshi
+ ps-and-grants-undergraduate-students#:~:text=To%20be%20considered%2C%20you
+ %20must%20complete%20the%20Free%20Application%20for%20Federal%20Student%20
+ Aid%20(FAFSA)%20or%20California%20Dream%20Act%20Application%20(CADAA)%20by
+ %20the%20March%202%2C%202027%20deadline%20and%20meet%20all%20financial%20c
+ riteria%20and%20eligibility%20requirements%20discussed%20below%2C%20which%
+ 20includes%20a%20minimum%20GPA%20requirement.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5773@20270401.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:FAFSA for scholarships (priority) (Equity grants)\, California Inst
+ itute of the Arts
+DESCRIPTION:Domestic students with financial need\nFor: Equity grants\nWhy 
+ it matters\, in the college's words: “will be reviewed for eligibility t
+ o receive equity grants”\nThe college's words: “The Institute's priori
+ ty deadline for completing the FAFSA is April 1”\nRead it on the college
+ 's page: https://calarts.edu/financial-aid/financial-aid-basics/how-apply-
+ financial-aid#:~:text=The%20Institute's%20priority%20deadline%20for%20comp
+ leting%20the%20FAFSA%20is%20April%201\nChecked December 28\, 2026. Date 57
+ 73.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/calarts
+URL:https://calarts.edu/financial-aid/financial-aid-basics/how-apply-financ
+ ial-aid#:~:text=The%20Institute's%20priority%20deadline%20for%20completing
+ %20the%20FAFSA%20is%20April%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5775@20270401.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:FAFSA for financial aid (priority) (domestic students)\, California
+  Institute of the Arts
+DESCRIPTION:Domestic students\nWhy it matters\, in the college's words: “
+ to be considered for both federal funds and CalArts grants”\nThe college
+ 's words: “The Institute's priority deadline for completing the FAFSA is
+  April 1”\nRead it on the college's page: https://calarts.edu/financial-
+ aid/financial-aid-basics/how-apply-financial-aid#:~:text=The%20Institute's
+ %20priority%20deadline%20for%20completing%20the%20FAFSA%20is%20April%201\n
+ Checked December 28\, 2026. Date 5775.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/calarts
+URL:https://calarts.edu/financial-aid/financial-aid-basics/how-apply-financ
+ ial-aid#:~:text=The%20Institute's%20priority%20deadline%20for%20completing
+ %20the%20FAFSA%20is%20April%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

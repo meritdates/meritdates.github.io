@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Dominican University of California
+NAME:Merit Dates: Dominican University of California
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5470@20261101.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:No year given: Admission application (early decision) (nursing majo
+ rs)\, Dominican University of California
+DESCRIPTION:Nursing majors\nThe college's words: “Application Deadline | 
+ November 1”\nRead it on the college's page: https://www.dominican.edu/ad
+ missions/undergraduate-first-year-admissions#:~:text=Application%20Deadlin
+ e\nChecked December 27\, 2026. Date 5470.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s#:~:text=Application%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5474@20270201.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Tuition Exchange Scholarships application and admiss
+ ion application (dependents of member-college employees)\, Dominican Unive
+ rsity of California
+DESCRIPTION:Dependents of member-college employees\nWhy it matters\, in the
+  college's words: “Applications submitted and/or completed after that da
+ te will only be considered only if space is available.”\nThe college's w
+ ords: “To be considered for a Tuition Exchange Scholarship\, both the Tu
+ ition Exchange Application and the Application for Admission to Dominican 
+ must be submitted and completed by February 1 for consideration.”\nRead 
+ it on the college's page: https://www.dominican.edu/admissions/tuition-and
+ -financial-aid/scholarships-and-grants/undergraduate-scholarships-and-gran
+ ts#:~:text=To%20be%20considered%20for%20a%20Tuition%20Exchange%20Scholarsh
+ ip%2C%20both%20the%20Tuition%20Exchange%20Application%20and%20the%20Applic
+ ation%20for%20Admission%20to%20Dominican%20must%20be%20submitted%20and%20c
+ ompleted%20by%20February%201%20for%20consideration.\nChecked December 27\,
+  2026. Date 5474.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/tuition-and-financial-aid/scholars
+ hips-and-grants/undergraduate-scholarships-and-grants#:~:text=To%20be%20co
+ nsidered%20for%20a%20Tuition%20Exchange%20Scholarship%2C%20both%20the%20Tu
+ ition%20Exchange%20Application%20and%20the%20Application%20for%20Admission
+ %20to%20Dominican%20must%20be%20submitted%20and%20completed%20by%20Februar
+ y%201%20for%20consideration.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5472@20270201.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Admission application (priority) (all majors except 
+ nursing)\, Dominican University of California
+DESCRIPTION:All majors except nursing\nThe college's words: “Fall Priorit
+ y | February 1”\nRead it on the college's page: https://www.dominican.ed
+ u/admissions/undergraduate-first-year-admissions#:~:text=Fall%20Priority\n
+ Checked December 27\, 2026. Date 5472.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s#:~:text=Fall%20Priority
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5471@20270201.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Admission application (regular decision) (nursing ma
+ jors)\, Dominican University of California
+DESCRIPTION:Nursing majors\nThe college's words: “Application Deadline | 
+ February 1”\nRead it on the college's page: https://www.dominican.edu/ad
+ missions/undergraduate-first-year-admissions#:~:text=Application%20Deadlin
+ e\nChecked December 27\, 2026. Date 5471.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s#:~:text=Application%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5479@20270215.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: Deposit (early decision) (nursing majors)\, Dominica
+ n University of California
+DESCRIPTION:Nursing majors\nNotice from the college: “If a deadline falls
+  on a weekend or holiday\, we will accept submissions through the next bus
+ iness day.”\nWhy it matters\, in the college's words: “Deposits are no
+ n-refundable after the deposit deadlines.”\nThe college's words: “Earl
+ y Decision Nursing due February 15.”\nRead it on the college's page: htt
+ ps://www.dominican.edu/admissions/undergraduate-first-year-admissions/admi
+ tted-first-year-students#:~:text=Early%20Decision%20Nursing%20due%20Februa
+ ry%2015.\nChecked December 27\, 2026. Date 5479.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s/admitted-first-year-students#:~:text=Early%20Decision%20Nursing%20due%20
+ February%2015.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5481@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for schol
+ arships (Pell Cal Promise)\, Dominican University of California
+DESCRIPTION:Cal Grant A and full Pell\, not nursing\nFor: Pell Cal Promise
+ \nThe college's words: “To qualify for a Cal Grant\, the FAFSA must be s
+ ubmitted by March 2.”\nRead it on the college's page: https://www.domini
+ can.edu/admissions/undergraduate-first-year-admissions#:~:text=To%20qualif
+ y%20for%20a%20Cal%20Grant%2C%20the%20FAFSA%20must%20be%20submitted%20by%20
+ March%202.\nChecked December 27\, 2026. Date 5481.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s#:~:text=To%20qualify%20for%20a%20Cal%20Grant%2C%20the%20FAFSA%20must%20b
+ e%20submitted%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5478@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority) (Cal Grant)\, Dominican University of California
+DESCRIPTION:All first-year students\nFor: Cal Grant\nWhy it matters\, in th
+ e college's words: “To qualify for a Cal Grant\, the FAFSA must be submi
+ tted by March 2.”\nThe college's words: “To qualify for a Cal Grant\, 
+ the FAFSA must be submitted by March 2.”\nRead it on the college's page:
+  https://www.dominican.edu/admissions/undergraduate-first-year-admissions#
+ :~:text=To%20qualify%20for%20a%20Cal%20Grant%2C%20the%20FAFSA%20must%20be%
+ 20submitted%20by%20March%202.\nChecked December 27\, 2026. Date 5478.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/domi
+ nican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s#:~:text=To%20qualify%20for%20a%20Cal%20Grant%2C%20the%20FAFSA%20must%20b
+ e%20submitted%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5480@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (All except Early Decision nursing)\, Domini
+ can University of California
+DESCRIPTION:All except Early Decision nursing\nNotice from the college: “
+ If a deadline falls on a weekend or holiday\, we will accept submissions t
+ hrough the next business day.”\nWhy it matters\, in the college's words:
+  “Deposits are non-refundable after the deposit deadlines.”\nThe colle
+ ge's words: “All other majors due May 1.”\nRead it on the college's pa
+ ge: https://www.dominican.edu/admissions/undergraduate-first-year-admissio
+ ns/admitted-first-year-students#:~:text=All%20other%20majors%20due%20May%2
+ 01.\nChecked December 27\, 2026. Date 5480.\nThis is a copy from Merit Dat
+ es and doesn't change by itself. Always confirm with the college.\nMerit D
+ ates: https://meritdates.github.io/colleges/dominican
+URL:https://www.dominican.edu/admissions/undergraduate-first-year-admission
+ s/admitted-first-year-students#:~:text=All%20other%20majors%20due%20May%20
+ 1.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

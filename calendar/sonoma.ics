@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Sonoma State University
+NAME:Merit Dates: Sonoma State University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5296@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application (priority)\, Sonoma State University
+DESCRIPTION:All first-year students\nThe college's words: “Undergraduate 
+ Priority | August 1\, 2026 - November 30\, 2026** #”\nRead it on the col
+ lege's page: https://admissions.sonoma.edu/application-deadlines#:~:text=A
+ ugust%201%2C%202026%20%2D%20November%2030%2C%202026**%20%23\nChecked Decem
+ ber 28\, 2026. Date 5296.\nThis is a copy from Merit Dates and doesn't cha
+ nge by itself. Always confirm with the college.\nMerit Dates: https://meri
+ tdates.github.io/colleges/sonoma
+URL:https://admissions.sonoma.edu/application-deadlines#:~:text=August%201%
+ 2C%202026%20%2D%20November%2030%2C%202026**%20%23
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5298@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:EOP application (priority) (Educational Opportunity Program)\, Sono
+ ma State University
+DESCRIPTION:First-gen\, income-eligible CA/AB 540\nFor: Educational Opportu
+ nity Program\nThe college's words: “Term | EOP Application | Two Letters
+  of Recommendation … Fall 2027 | January 15”\nRead it on the college's
+  page: https://eop.sonoma.edu/prospective-students#:~:text=Two%20Letters%2
+ 0of%20Recommendation\nChecked December 28\, 2026. Date 5298.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/sonoma
+URL:https://eop.sonoma.edu/prospective-students#:~:text=Two%20Letters%20of%
+ 20Recommendation
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5299@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letters of recommendation (Educational Opportunity Program)\, Sonom
+ a State University
+DESCRIPTION:First-gen\, income-eligible CA/AB 540\nFor: Educational Opportu
+ nity Program\nThe college's words: “Term | EOP Application | Two Letters
+  of Recommendation … Fall 2027 | January 15 | January 31”\nRead it on 
+ the college's page: https://eop.sonoma.edu/prospective-students#:~:text=Tw
+ o%20Letters%20of%20Recommendation\nChecked December 28\, 2026. Date 5299.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /sonoma
+URL:https://eop.sonoma.edu/prospective-students#:~:text=Two%20Letters%20of%
+ 20Recommendation
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5301@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:SSU Scholarship Program application and scholarship materials (Degr
+ ee-seeking\, 3.0+ GPA\, full-time)\, Sonoma State University
+DESCRIPTION:Degree-seeking\, 3.0+ GPA\, full-time\nThe college's words: “
+ February 1 - Scholarship Application Deadline - Deadline to submit materia
+ ls for general scholarships for the 2027–2028 academic year.”\nRead it
+  on the college's page: https://admissions.sonoma.edu/fall-timeline#:~:tex
+ t=February%201%20%2D%20Scholarship%20Application%20Deadline%20%2D%20Deadli
+ ne%20to%20submit%20materials%20for%20general%20scholarships%20for%20the%20
+ 2027%E2%80%932028%20academic%20year.\nChecked December 28\, 2026. Date 530
+ 1.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/sonoma
+URL:https://admissions.sonoma.edu/fall-timeline#:~:text=February%201%20%2D%
+ 20Scholarship%20Application%20Deadline%20%2D%20Deadline%20to%20submit%20ma
+ terials%20for%20general%20scholarships%20for%20the%202027%E2%80%932028%20a
+ cademic%20year.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5308@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Middl
+ e Class Scholarship)\, Sonoma State University
+DESCRIPTION:All first-year students\nFor: Middle Class Scholarship\nThe col
+ lege's words: “All applicants for the Middle Class Scholarship must file
+  their FAFSA or Dream Application prior to March 2\, 2027.”\nRead it on 
+ the college's page: https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-
+ deadlines#:~:text=All%20applicants%20for%20the%20Middle%20Class%20Scholars
+ hip%20must%20file%20their%20FAFSA%20or%20Dream%20Application%20prior%20to%
+ 20March%202%2C%202027.\nChecked December 28\, 2026. Date 5308.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/sonoma
+URL:https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-deadlines#:~:text
+ =All%20applicants%20for%20the%20Middle%20Class%20Scholarship%20must%20file
+ %20their%20FAFSA%20or%20Dream%20Application%20prior%20to%20March%202%2C%20
+ 2027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5307@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (Cal Grant A and 
+ B)\, Sonoma State University
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grant A and 
+ B\nNotice from the college: “Mailed applications must be post-marked by 
+ March 2\, 2027\, and be sure to get a Certificate of Mailing as evidence t
+ he form was mailed on time.”\nWhy it matters\, in the college's words: 
+ “to be considered for a Cal Grant A or B award for 2027-2028.”\nThe co
+ llege's words: “March 2\, 2027 — California Student Aid Commission Cal
+  Grant A and B and Middle Class Scholarship Deadline”\nRead it on the co
+ llege's page: https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-deadli
+ nes#:~:text=March%202%2C%202027%20%E2%80%94%20California%20Student%20Aid%2
+ 0Commission%20Cal%20Grant%20A%20and%20B%20and%20Middle%20Class%20Scholarsh
+ ip%20Deadline\nChecked December 28\, 2026. Date 5307.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/sonoma
+URL:https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-deadlines#:~:text
+ =March%202%2C%202027%20%E2%80%94%20California%20Student%20Aid%20Commission
+ %20Cal%20Grant%20A%20and%20B%20and%20Middle%20Class%20Scholarship%20Deadli
+ ne
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5306@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, Sonoma State University
+DESCRIPTION:All first-year students\nNotice from the college: “Mailed app
+ lications must be post-marked by March 2\, 2027\, and be sure to get a Cer
+ tificate of Mailing as evidence the form was mailed on time.”\nWhy it ma
+ tters\, in the college's words: “Students who apply by March 2 will have
+  first priority to funding at SSU. Those applying after this date will hav
+ e a lower funding priority.”\nThe college's words: “March 2\, 2027 —
+  Sonoma State University Priority Deadline”\nRead it on the college's pa
+ ge: https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-deadlines#:~:tex
+ t=March%202%2C%202027%20%E2%80%94%20Sonoma%20State%20University%20Priority
+ %20Deadline\nChecked December 27\, 2026. Date 5306.\nThis is a copy from M
+ erit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/sonoma
+URL:https://financialaid.sonoma.edu/how-apply/fafsa/fafsa-deadlines#:~:text
+ =March%202%2C%202027%20%E2%80%94%20Sonoma%20State%20University%20Priority%
+ 20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5297@20270415.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Admission application (general) (All majors except Nursing)\, Sonom
+ a State University
+DESCRIPTION:All majors except Nursing\nThe college's words: “Undergraduat
+ e General | December 1\, 2026 - April 15\, 2027”\nRead it on the college
+ 's page: https://admissions.sonoma.edu/application-deadlines#:~:text=Decem
+ ber%201%2C%202026%20%2D%20April%2015%2C%202027\nChecked December 28\, 2026
+ . Date 5297.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/sonoma
+URL:https://admissions.sonoma.edu/application-deadlines#:~:text=December%20
+ 1%2C%202026%20%2D%20April%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5309@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, Sonoma State University
+DESCRIPTION:All first-year students\nThe college's words: “May 1 - Intent
+  to Enroll Deadline - Submit your Enrollment Reservation Deposit (ERD) and
+  accept your admission offer.”\nRead it on the college's page: https://a
+ dmissions.sonoma.edu/fall-timeline#:~:text=May%201%20%2D%20Intent%20to%20E
+ nroll%20Deadline%20%2D%20Submit%20your%20Enrollment%20Reservation%20Deposi
+ t%20(ERD)%20and%20accept%20your%20admission%20offer.\nChecked December 28
+ \, 2026. Date 5309.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/sonoma
+URL:https://admissions.sonoma.edu/fall-timeline#:~:text=May%201%20%2D%20Int
+ ent%20to%20Enroll%20Deadline%20%2D%20Submit%20your%20Enrollment%20Reservat
+ ion%20Deposit%20(ERD)%20and%20accept%20your%20admission%20offer.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5302@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Career Center Scholarship application (Degree-seeking\, 2.0+ GPA\, 
+ half-time+)\, Sonoma State University
+DESCRIPTION:Degree-seeking\, 2.0+ GPA\, half-time+\nThe college's words: 
+ “As part of the application\, you’ll review your strengths using the N
+ ACE Career Competencies to think about how you want to make an impact on y
+ our future career. … Closes: May 1\, 2027”\nRead it on the college's p
+ age: https://scholarships.sonoma.edu/scholarships#:~:text=As%20part%20of%2
+ 0the%20application%2C%20you%E2%80%99ll%20review%20your%20strengths%20using
+ %20the%20NACE%20Career%20Competencies%20to%20think%20about%20how%20you%20w
+ ant%20to%20make%20an%20impact%20on%20your%20future%20career.\nChecked Dece
+ mber 28\, 2026. Date 5302.\nThis is a copy from Merit Dates and doesn't ch
+ ange by itself. Always confirm with the college.\nMerit Dates: https://mer
+ itdates.github.io/colleges/sonoma
+URL:https://scholarships.sonoma.edu/scholarships#:~:text=As%20part%20of%20t
+ he%20application%2C%20you%E2%80%99ll%20review%20your%20strengths%20using%2
+ 0the%20NACE%20Career%20Competencies%20to%20think%20about%20how%20you%20wan
+ t%20to%20make%20an%20impact%20on%20your%20future%20career.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

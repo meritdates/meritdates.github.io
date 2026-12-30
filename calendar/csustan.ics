@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Stanislaus
+NAME:Merit Dates: California State University\, Stanislaus
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5322@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Scholarship application and scholarship materials (Stanislaus State
+  Scholarships and 1 more)\, California State University\, Stanislaus
+DESCRIPTION:All first-year students\nFor: Stanislaus State Scholarships\, E
+ merging Leaders Scholarship\nWhy it matters\, in the college's words: “N
+ ote: Students who miss the scholarship application deadline must wait unti
+ l the application reopens on November 1 of the following application cycle
+  to apply.”\nThe college's words: “Application Deadline - March 2\, 20
+ 27”\nRead it on the college's page: https://www.csustan.edu/financial-ai
+ d-scholarship/stanislaus-state-scholarships#:~:text=Application%20Deadline
+ %20%2D%20March%202%2C%202027\nChecked December 27\, 2026. Date 5322.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/csust
+ an
+URL:https://www.csustan.edu/financial-aid-scholarship/stanislaus-state-scho
+ larships#:~:text=Application%20Deadline%20%2D%20March%202%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5327@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, California State University\, Stanislaus
+DESCRIPTION:All first-year students\nThe college's words: “Stan State Pri
+ ority Filing Period: Oct. 1\, 2026 – March 2\, 2027 … Oct. 1\, 2026 
+ – March 2\, 2027”\nRead it on the college's page: https://www.csustan.
+ edu/financial-aid-scholarship#:~:text=Stan%20State%20Priority%20Filing%20P
+ eriod%3A%20Oct.%201%2C%202026%20%E2%80%93%20March%202%2C%202027\nChecked D
+ ecember 28\, 2026. Date 5327.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/csustan
+URL:https://www.csustan.edu/financial-aid-scholarship#:~:text=Stan%20State%
+ 20Priority%20Filing%20Period%3A%20Oct.%201%2C%202026%20%E2%80%93%20March%2
+ 02%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5324@20270315.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:No year given: Honors program scholarship support application for s
+ cholarships (priority)\, California State University\, Stanislaus
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Priority consideration for admission and Honors program scholarship 
+ support will be given to those applications submitted by March 15th.”\nT
+ he college's words: “Priority consideration for admission and Honors pro
+ gram scholarship support will be given to those applications submitted by 
+ March 15th.”\nRead it on the college's page: https://www.csustan.edu/hon
+ ors/application#:~:text=Priority%20consideration%20for%20admission%20and%2
+ 0Honors%20program%20scholarship%20support%20will%20be%20given%20to%20those
+ %20applications%20submitted%20by%20March%2015th.\nChecked December 28\, 20
+ 26. Date 5324.\nThis is a copy from Merit Dates and doesn't change by itse
+ lf. Always confirm with the college.\nMerit Dates: https://meritdates.gith
+ ub.io/colleges/csustan
+URL:https://www.csustan.edu/honors/application#:~:text=Priority%20considera
+ tion%20for%20admission%20and%20Honors%20program%20scholarship%20support%20
+ will%20be%20given%20to%20those%20applications%20submitted%20by%20March%201
+ 5th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5323@20270315.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:No year given: University Honors Program application (priority)\, C
+ alifornia State University\, Stanislaus
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Priority consideration for admission and Honors program scholarship 
+ support will be given to those applications submitted by March 15th.”\nT
+ he college's words: “Priority consideration for admission and Honors pro
+ gram scholarship support will be given to those applications submitted by 
+ March 15th.”\nRead it on the college's page: https://www.csustan.edu/hon
+ ors/application#:~:text=Priority%20consideration%20for%20admission%20and%2
+ 0Honors%20program%20scholarship%20support%20will%20be%20given%20to%20those
+ %20applications%20submitted%20by%20March%2015th.\nChecked December 28\, 20
+ 26. Date 5323.\nThis is a copy from Merit Dates and doesn't change by itse
+ lf. Always confirm with the college.\nMerit Dates: https://meritdates.gith
+ ub.io/colleges/csustan
+URL:https://www.csustan.edu/honors/application#:~:text=Priority%20considera
+ tion%20for%20admission%20and%20Honors%20program%20scholarship%20support%20
+ will%20be%20given%20to%20those%20applications%20submitted%20by%20March%201
+ 5th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5321@20270320.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Video audition (Department of Music)\, California State University
+ \, Stanislaus
+DESCRIPTION:Music majors not able to come to campus\nFor: Department of Mus
+ ic\nThe college's words: “Saturday\, March 20\, 2027 Video Audition Subm
+ ission Deadline (See Video Audition Guidelines)”\nRead it on the college
+ 's page: https://www.csustan.edu/music/entrance-audition-information#:~:te
+ xt=Saturday%2C%20March%2020%2C%202027%20Video%20Audition%20Submission%20De
+ adline%20(See%20Video%20Audition%20Guidelines)\nChecked December 28\, 2026
+ . Date 5321.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/csustan
+URL:https://www.csustan.edu/music/entrance-audition-information#:~:text=Sat
+ urday%2C%20March%2020%2C%202027%20Video%20Audition%20Submission%20Deadline
+ %20(See%20Video%20Audition%20Guidelines)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5328@20270604.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Deposit\, California State University\, Stanislaus
+DESCRIPTION:All first-year students\nThe college's words: “Accept Admissi
+ on | Friday\, / Jun. 4\, 2027”\nRead it on the college's page: https://w
+ ww.csustan.edu/undergrad/dates-deadlines#:~:text=Accept%20Admission\nCheck
+ ed December 28\, 2026. Date 5328.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/csustan
+URL:https://www.csustan.edu/undergrad/dates-deadlines#:~:text=Accept%20Admi
+ ssion
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5320@20270730.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Admission application\, California State University\, Stanislaus
+DESCRIPTION:All first-year students\nThe college's words: “Application De
+ adline | Friday\, / Jul. 30\, 2027”\nRead it on the college's page: http
+ s://www.csustan.edu/undergrad/dates-deadlines#:~:text=Application%20Deadli
+ ne\nChecked December 28\, 2026. Date 5320.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/csustan
+URL:https://www.csustan.edu/undergrad/dates-deadlines#:~:text=Application%2
+ 0Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

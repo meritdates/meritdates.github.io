@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Life Pacific University
+NAME:Merit Dates: Life Pacific University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5591@20261201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:No year given: Admission application for scholarships (priority) (S
+ cholarship of $1000 for Priority Admission)\, Life Pacific University
+DESCRIPTION:All first-year students\nFor: Scholarship of $1000 for Priority
+  Admission\nWhy it matters\, in the college's words: “for Priority Admis
+ sion and a $1\,000 scholarship”\nThe college's words: “Apply by Decemb
+ er 1 for Priority Admission and a $1\,000 scholarship”\nRead it on the c
+ ollege's page: https://lifepacific.edu/admissions/undergrad/#:~:text=Apply
+ %20by%20December%201%20for%20Priority%20Admission%20and%20a%20%241%2C000%2
+ 0scholarship\nChecked December 27\, 2026. Date 5591.\nThis is a copy from 
+ Merit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/lifepacific
+URL:https://lifepacific.edu/admissions/undergrad/#:~:text=Apply%20by%20Dece
+ mber%201%20for%20Priority%20Admission%20and%20a%20%241%2C000%20scholarship
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5596@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, Life Pacific University
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “To be eligible for an award\, the student must subm
+ it both the FAFSA application and the GPA verification form by March 2.”
+ \nThe college's words: “both the FAFSA application and the GPA verificat
+ ion form by March 2.”\nRead it on the college's page: https://lifepacifi
+ c.edu/wp-content/uploads/2026/10/2026-2027-LPU-University-Catalog.pdf#:~:t
+ ext=both%20the%20FAFSA%20application%20and%20the%20GPA%20verification%20fo
+ rm%20by%20March%202.\nChecked December 28\, 2026. Date 5596.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/lifepacific
+URL:https://lifepacific.edu/wp-content/uploads/2026/10/2026-2027-LPU-Univer
+ sity-Catalog.pdf#:~:text=both%20the%20FAFSA%20application%20and%20the%20GP
+ A%20verification%20form%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5595@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity) (Cal Grant and other California state financial aid)\, Life Pacific U
+ niversity
+DESCRIPTION:All first-year students\nFor: Cal Grant and other California st
+ ate financial aid\nWhy it matters\, in the college's words: “To be eligi
+ ble for a fall semester award the student must submit a Cal Grant applicat
+ ion and FAFSA by March 2.”\nThe college's words: “March 2\, 2027 … P
+ riority application deadline for many California state financial aid progr
+ ams.”\nRead it on the college's page: https://lifepacific.edu/fafsa-info
+ rmation/#:~:text=Priority%20application%20deadline%20for%20many%20Californ
+ ia%20state%20financial%20aid%20programs.\nChecked December 28\, 2026. Date
+  5595.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/lifepacific
+URL:https://lifepacific.edu/fafsa-information/#:~:text=Priority%20applicati
+ on%20deadline%20for%20many%20California%20state%20financial%20aid%20progra
+ ms.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5597@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Life Pacific University
+DESCRIPTION:Admitted students\nWhy it matters\, in the college's words: “
+ BENEFITS TO SAVING YOUR SPOT BY MAY 1 PRIORITY CLASS REGISTRATION GUARANTE
+ ED ROOMMATE SELECTION INCREASED SCHOLARSHIP OPPORTUNITIES EARLY REGISTRATI
+ ON TO GOLPU”\nThe college's words: “May 1 – Tuition & Residence Hall
+  Deposit Deadline”\nRead it on the college's page: https://lifepacific.e
+ du/wp-content/uploads/2026/10/2026-2027-LPU-University-Catalog.pdf#:~:text
+ =May%201%20%E2%80%93%20Tuition%20%26%20Residence%20Hall%20Deposit%20Deadli
+ ne\nChecked December 28\, 2026. Date 5597.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/lifepacific
+URL:https://lifepacific.edu/wp-content/uploads/2026/10/2026-2027-LPU-Univer
+ sity-Catalog.pdf#:~:text=May%201%20%E2%80%93%20Tuition%20%26%20Residence%2
+ 0Hall%20Deposit%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5589@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Admission application and admission materials (regul
+ ar)\, Life Pacific University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “After this date\, applications will continue to be considered until 
+ the beginning of the semester\, but late fees or other penalties may apply
+ .”\nThe college's words: “May 1 – Regular Application Deadline”\nR
+ ead it on the college's page: https://lifepacific.edu/wp-content/uploads/2
+ 026/10/2026-2027-LPU-University-Catalog.pdf#:~:text=May%201%20%E2%80%93%20
+ Regular%20Application%20Deadline\nChecked December 28\, 2026. Date 5589.\n
+ This is a copy from Merit Dates and doesn't change by itself. Always confi
+ rm with the college.\nMerit Dates: https://meritdates.github.io/colleges/l
+ ifepacific
+URL:https://lifepacific.edu/wp-content/uploads/2026/10/2026-2027-LPU-Univer
+ sity-Catalog.pdf#:~:text=May%201%20%E2%80%93%20Regular%20Application%20Dea
+ dline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5592@20270830.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Registered campus visit (Campus Visit Scholarship)\, Life Pacific U
+ niversity
+DESCRIPTION:Incoming on-campus bachelor's students\nFor: Campus Visit Schol
+ arship\nWhy it matters\, in the college's words: “$1\,000\, split equall
+ y between Fall 2027 and Spring 2028.”\nThe college's words: “Deadline 
+ | August 30\, 2027 — Students must take part in a registered visit on ca
+ mpus between August 1\, 2026 and August 30\, 2027”\nRead it on the colle
+ ge's page: https://lifepacific.edu/tuition-and-financial-aid/scholarships-
+ grants/#:~:text=August%2030%2C%202027%20%E2%80%94%20Students%20must%20take
+ %20part%20in%20a%20registered%20visit%20on%20campus%20between%20August%201
+ %2C%202026%20and%20August%2030%2C%202027\nChecked December 28\, 2026. Date
+  5592.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/lifepacific
+URL:https://lifepacific.edu/tuition-and-financial-aid/scholarships-grants/#
+ :~:text=August%2030%2C%202027%20%E2%80%94%20Students%20must%20take%20part%
+ 20in%20a%20registered%20visit%20on%20campus%20between%20August%201%2C%2020
+ 26%20and%20August%2030%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

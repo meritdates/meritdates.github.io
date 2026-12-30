@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: ArtCenter College of Design
+NAME:Merit Dates: ArtCenter College of Design
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5497@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Admission application and admission materials for scholarships (pri
+ ority) (ArtCenter scholarships)\, ArtCenter College of Design
+DESCRIPTION:Entering U.S. students\nFor: ArtCenter scholarships\nWhy it mat
+ ters\, in the college's words: “If you miss the priority dates listed ab
+ ove\, scholarship funds may still be granted on an as-available basis”\n
+ The college's words: “Fall | Apply by February 1”\nRead it on the coll
+ ege's page: https://www.artcenter.edu/admissions/tuition-and-aid/financial
+ -aid/scholarships.html#:~:text=Apply%20by%20February%201\nChecked December
+  28\, 2026. Date 5497.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/artcenter
+URL:https://www.artcenter.edu/admissions/tuition-and-aid/financial-aid/scho
+ larships.html#:~:text=Apply%20by%20February%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5500@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FAFSA for financial aid (priority) (ArtCenter scholarships)\, ArtCe
+ nter College of Design
+DESCRIPTION:Entering U.S. students\nFor: ArtCenter scholarships\nWhy it mat
+ ters\, in the college's words: “If you miss the priority dates listed ab
+ ove\, scholarship funds may still be granted on an as-available basis”\n
+ The college's words: “Fall term (Priority Date): February 1”\nRead it 
+ on the college's page: https://handbooks.artcenter.edu/artcenter-catalog/s
+ cholarships#:~:text=Fall%20term%20(Priority%20Date)%3A%20February%201\nChe
+ cked December 28\, 2026. Date 5500.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/artcenter
+URL:https://handbooks.artcenter.edu/artcenter-catalog/scholarships#:~:text=
+ Fall%20term%20(Priority%20Date)%3A%20February%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5495@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Admission application and admission materials (priority) (All major
+ s except Entertainment Design)\, ArtCenter College of Design
+DESCRIPTION:All majors except Entertainment Design\nWhy it matters\, in the
+  college's words: “If you are not ready to apply or miss these dates\, w
+ e have rolling admission and we will consider applications until your majo
+ r fills.”\nThe college's words: “Priority Date | February 1”\nRead i
+ t on the college's page: https://www.artcenter.edu/admissions/undergraduat
+ e-admissions/important-dates.html#:~:text=Priority%20Date\nChecked Decembe
+ r 28\, 2026. Date 5495.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/artcenter
+URL:https://www.artcenter.edu/admissions/undergraduate-admissions/important
+ -dates.html#:~:text=Priority%20Date
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6253@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Admission application and admission materials (priority) (Entertain
+ ment Design majors)\, ArtCenter College of Design
+DESCRIPTION:Entertainment Design majors\nFor: Entertainment Design\nWhy it 
+ matters\, in the college's words: “After the priority deadline passes\, 
+ the department will decide whether or not to continue accepting applicatio
+ ns on an ongoing basis.”\nThe college's words: “Priority Deadline (Ent
+ ertainment Design majors) | February 1”\nRead it on the college's page: 
+ https://www.artcenter.edu/admissions/undergraduate-admissions/important-da
+ tes.html#:~:text=Priority%20Deadline%20(Entertainment%20Design%20majors)\n
+ Checked December 28\, 2026. Date 6253.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/artcenter
+URL:https://www.artcenter.edu/admissions/undergraduate-admissions/important
+ -dates.html#:~:text=Priority%20Deadline%20(Entertainment%20Design%20majors
+ )
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5502@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, ArtCenter College of Design
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “New Cal Grant applicants only: Submit a GPA Verification Form to the Ca
+ lifornia Student Aid Commission by March 2.”\nRead it on the college's p
+ age: https://www.artcenter.edu/admissions/tuition-and-aid/financial-aid/ap
+ plying-for-aid.html#:~:text=New%20Cal%20Grant%20applicants%20only%3A%20Sub
+ mit%20a%20GPA%20Verification%20Form%20to%20the%20California%20Student%20Ai
+ d%20Commission%20by%20March%202.\nChecked December 28\, 2026. Date 5502.\n
+ This is a copy from Merit Dates and doesn't change by itself. Always confi
+ rm with the college.\nMerit Dates: https://meritdates.github.io/colleges/a
+ rtcenter
+URL:https://www.artcenter.edu/admissions/tuition-and-aid/financial-aid/appl
+ ying-for-aid.html#:~:text=New%20Cal%20Grant%20applicants%20only%3A%20Submi
+ t%20a%20GPA%20Verification%20Form%20to%20the%20California%20Student%20Aid%
+ 20Commission%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

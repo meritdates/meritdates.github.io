@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of San Diego
+NAME:Merit Dates: University of San Diego
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5751@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:FAFSA for financial aid (early decision II)\, University of San Die
+ go
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Priority deadlines are important because many funding sources are li
+ mited and will run out.”\nThe college's words: “Early Decision II - Fi
+ rst Year | January 5 | January 5”\nRead it on the college's page: https:
+ //www.sandiego.edu/admission-and-aid/undergraduate/apply/admission-timelin
+ e.php#:~:text=Early%20Decision%20II%20%2D%20First%20Year\nChecked December
+  28\, 2026. Date 5751.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Early%20Decision%20II%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5743@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Admission application and admission materials (early decision II)\,
+  University of San Diego
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  II: January 5\, 2027”\nRead it on the college's page: https://www.sandi
+ ego.edu/admission-and-aid/undergraduate/apply/#:~:text=Early%20Decision%20
+ II%3A%20January%205%2C%202027\nChecked December 28\, 2026. Date 5743.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/sand
+ iego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/#:~:text
+ =Early%20Decision%20II%3A%20January%205%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5754@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Deposit (early decision I)\, University of San Diego
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  I - First Year | November 1 | November 15 | Early December | Late Decembe
+ r | January 10”\nRead it on the college's page: https://www.sandiego.edu
+ /admission-and-aid/undergraduate/apply/admission-timeline.php#:~:text=Earl
+ y%20Decision%20I%20%2D%20First%20Year\nChecked December 28\, 2026. Date 57
+ 54.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Early%20Decision%20I%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5752@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:FAFSA for financial aid (regular decision)\, University of San Dieg
+ o
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Priority deadlines are important because many funding sources are li
+ mited and will run out.”\nThe college's words: “Regular Decision - Fir
+ st Year | January 15 | February 1 | Mid March”\nRead it on the college's
+  page: https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admi
+ ssion-timeline.php#:~:text=Regular%20Decision%20%2D%20First%20Year\nChecke
+ d December 28\, 2026. Date 5752.\nThis is a copy from Merit Dates and does
+ n't change by itself. Always confirm with the college.\nMerit Dates: https
+ ://meritdates.github.io/colleges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Regular%20Decision%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5744@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application and admission materials (regular decision)\, 
+ University of San Diego
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ on: January 15\, 2027”\nRead it on the college's page: https://www.sandi
+ ego.edu/admission-and-aid/undergraduate/apply/#:~:text=Regular%20Decision%
+ 3A%20January%2015%2C%202027\nChecked December 28\, 2026. Date 5744.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/sandie
+ go
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/#:~:text
+ =Regular%20Decision%3A%20January%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5746@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Choral Scholars Award application\, University of Sa
+ n Diego
+DESCRIPTION:All first-year students\nThe college's words: “Applications a
+ re due February 1”\nRead it on the college's page: https://www.sandiego.
+ edu/admission-and-aid/undergraduate/tuition-and-financial-aid/affording-us
+ d.php#:~:text=Applications%20are%20due%20February%201\nChecked December 28
+ \, 2026. Date 5746.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/tuition-and-fi
+ nancial-aid/affording-usd.php#:~:text=Applications%20are%20due%20February%
+ 201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5755@20270210.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:No year given: Deposit (early decision II)\, University of San Dieg
+ o
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  II - First Year | January 5 | January 5 | Late January | Late January | F
+ ebruary 10”\nRead it on the college's page: https://www.sandiego.edu/adm
+ ission-and-aid/undergraduate/apply/admission-timeline.php#:~:text=Early%20
+ Decision%20II%20%2D%20First%20Year\nChecked December 28\, 2026. Date 5755.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Early%20Decision%20II%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5748@20270319-1200.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Honors Program application (priority)\, University of San Diego\, u
+ ntil 12:00 p.m. (noon) PT
+DESCRIPTION:Accepted incoming first-year students\nThe college's words: “
+ The priority deadline for applicants to the USD Honors Program is March 19
+ \, 2027 by 12:00 p.m. (noon) PT.”\nRead it on the college's page: https:
+ //www.sandiego.edu/honors/admission.php#:~:text=The%20priority%20deadline%
+ 20for%20applicants%20to%20the%20USD%20Honors%20Program%20is%20March%2019%2
+ C%202027%20by%2012%3A00%20p.m.%20(noon)%20PT.\nChecked December 28\, 2026.
+  Date 5748.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/sandiego
+URL:https://www.sandiego.edu/honors/admission.php#:~:text=The%20priority%20
+ deadline%20for%20applicants%20to%20the%20USD%20Honors%20Program%20is%20Mar
+ ch%2019%2C%202027%20by%2012%3A00%20p.m.%20(noon)%20PT.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5747@20270410.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Video audition (Choral Scholars Scholarship)\, University of San Di
+ ego
+DESCRIPTION:Applicants not auditioning in person\nFor: Choral Scholars Scho
+ larship\nThe college's words: “Video: Submit a video audition by April 1
+ 0th\, 2027.”\nRead it on the college's page: https://www.sandiego.edu/ca
+ s/music/scholarships.php#:~:text=Video%3A%20Submit%20a%20video%20audition%
+ 20by%20April%2010th%2C%202027.\nChecked December 28\, 2026. Date 5747.\nTh
+ is is a copy from Merit Dates and doesn't change by itself. Always confirm
+  with the college.\nMerit Dates: https://meritdates.github.io/colleges/san
+ diego
+URL:https://www.sandiego.edu/cas/music/scholarships.php#:~:text=Video%3A%20
+ Submit%20a%20video%20audition%20by%20April%2010th%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5756@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (early action)\, University of San Diego
+DESCRIPTION:All first-year students\nThe college's words: “Early Action -
+  First Year | November 1 | November 15 | Mid December | Early February | M
+ ay 1”\nRead it on the college's page: https://www.sandiego.edu/admission
+ -and-aid/undergraduate/apply/admission-timeline.php#:~:text=Early%20Action
+ %20%2D%20First%20Year\nChecked December 28\, 2026. Date 5756.\nThis is a c
+ opy from Merit Dates and doesn't change by itself. Always confirm with the
+  college.\nMerit Dates: https://meritdates.github.io/colleges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Early%20Action%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5757@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision)\, University of San Diego
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ on - First Year | January 15 | February 1 | Mid March | Early April | May 
+ 1”\nRead it on the college's page: https://www.sandiego.edu/admission-an
+ d-aid/undergraduate/apply/admission-timeline.php#:~:text=Regular%20Decisio
+ n%20%2D%20First%20Year\nChecked December 28\, 2026. Date 5757.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/sandiego
+URL:https://www.sandiego.edu/admission-and-aid/undergraduate/apply/admissio
+ n-timeline.php#:~:text=Regular%20Decision%20%2D%20First%20Year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

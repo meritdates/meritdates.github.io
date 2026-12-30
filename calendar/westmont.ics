@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Westmont College
+NAME:Merit Dates: Westmont College
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6204@20261015.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:No year given: Admission application for scholarships (early action
+  I) (Augustinian Scholarship)\, Westmont College
+DESCRIPTION:Students who profess the Christian faith\nFor: Augustinian Scho
+ larship\nWhy it matters\, in the college's words: “Candidates for the in
+ coming 2027 cohort of Augustinian scholars will be selected from among all
+  applications completed prior to the Early Action deadline.”\nThe colleg
+ e's words: “Fall First-Year / Early Action I | 10/15”\nRead it on the 
+ college's page: https://www.westmont.edu/admissions/apply/index.html#:~:te
+ xt=Fall%20First%2DYear\nChecked December 28\, 2026. Date 6204.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Fall%20Fir
+ st%2DYear
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6207@20261015.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:No year given: Admission application for honors (early action I) (A
+ ugustinian Scholars Program)\, Westmont College
+DESCRIPTION:Students who profess the Christian faith\nFor: Augustinian Scho
+ lars Program\nWhy it matters\, in the college's words: “Candidates for t
+ he incoming 2027 cohort of Augustinian scholars will be selected from amon
+ g all applications completed prior to the Early Action deadline.”\nThe c
+ ollege's words: “Fall First-Year / Early Action I | 10/15”\nRead it on
+  the college's page: https://www.westmont.edu/admissions/apply/index.html#
+ :~:text=Fall%20First%2DYear\nChecked December 28\, 2026. Date 6207.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/westmo
+ nt
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Fall%20Fir
+ st%2DYear
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6205@20261101.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:No year given: Admission application for scholarships (early action
+  II) (Augustinian Scholarship)\, Westmont College
+DESCRIPTION:Students who profess the Christian faith\nFor: Augustinian Scho
+ larship\nWhy it matters\, in the college's words: “Candidates for the in
+ coming 2027 cohort of Augustinian scholars will be selected from among all
+  applications completed prior to the Early Action deadline.”\nThe colleg
+ e's words: “Fall First-Year / Early Action II | 11/1”\nRead it on the 
+ college's page: https://www.westmont.edu/admissions/apply/index.html#:~:te
+ xt=Fall%20First%2DYear\nChecked December 28\, 2026. Date 6205.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Fall%20Fir
+ st%2DYear
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6208@20261101.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:No year given: Admission application for honors (early action II) (
+ Augustinian Scholars Program)\, Westmont College
+DESCRIPTION:Students who profess the Christian faith\nFor: Augustinian Scho
+ lars Program\nWhy it matters\, in the college's words: “Candidates for t
+ he incoming 2027 cohort of Augustinian scholars will be selected from amon
+ g all applications completed prior to the Early Action deadline.”\nThe c
+ ollege's words: “Fall First-Year / Early Action II | 11/1”\nRead it on
+  the college's page: https://www.westmont.edu/admissions/apply/index.html#
+ :~:text=Fall%20First%2DYear\nChecked December 28\, 2026. Date 6208.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/westmo
+ nt
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Fall%20Fir
+ st%2DYear
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6203@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application (regular decision)\, Westmont 
+ College
+DESCRIPTION:All first-year students\nThe college's words: “Fall First-Yea
+ r / Regular Decision | 1/15”\nRead it on the college's page: https://www
+ .westmont.edu/admissions/apply/index.html#:~:text=Regular%20Decision\nChec
+ ked December 28\, 2026. Date 6203.\nThis is a copy from Merit Dates and do
+ esn't change by itself. Always confirm with the college.\nMerit Dates: htt
+ ps://meritdates.github.io/colleges/westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Regular%20
+ Decision
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6211@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (early action I)\, Westmont College
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Deposits submitted after the deadline may be placed on a confirmatio
+ n Wait List.”\nThe college's words: “Fall First-Year / Early Action I 
+ | 10/15 | Beginning October | 12/1 | 5/1”\nRead it on the college's page
+ : https://www.westmont.edu/admissions/apply/index.html#:~:text=Beginning%2
+ 0October\nChecked December 28\, 2026. Date 6211.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Beginning%
+ 20October
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6212@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (early action II)\, Westmont College
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Deposits submitted after the deadline may be placed on a confirmatio
+ n Wait List.”\nThe college's words: “Fall First-Year / Early Action II
+  | 11/1 | Beginning October | Christmas Break | 5/1”\nRead it on the col
+ lege's page: https://www.westmont.edu/admissions/apply/index.html#:~:text=
+ Beginning%20October\nChecked December 28\, 2026. Date 6212.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Beginning%
+ 20October
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6213@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision)\, Westmont College
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Deposits submitted after the deadline may be placed on a confirmatio
+ n Wait List.”\nThe college's words: “Fall First-Year / Regular Decisio
+ n | 1/15 | Beginning October | Rolling Beginning 1/1 | 5/1”\nRead it on 
+ the college's page: https://www.westmont.edu/admissions/apply/index.html#:
+ ~:text=Rolling%20Beginning%201%2F1\nChecked December 28\, 2026. Date 6213.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /westmont
+URL:https://www.westmont.edu/admissions/apply/index.html#:~:text=Rolling%20
+ Beginning%201%2F1
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

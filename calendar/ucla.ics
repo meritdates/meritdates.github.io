@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, Los Angeles
+NAME:Merit Dates: University of California\, Los Angeles
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5152@20261130.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (UC and UCLA scholarships th
+ at need no other application)\, University of California\, Los Angeles
+DESCRIPTION:All first-year students\nFor: UC and UCLA scholarships that nee
+ d no other application\nThe college's words: “The UC Application for Adm
+ ission and Scholarships must be submitted by November 30.”\nRead it on t
+ he college's page: https://admission.ucla.edu/apply/supplemental-applicati
+ ons#:~:text=The%20UC%20Application%20for%20Admission%20and%20Scholarships%
+ 20must%20be%20submitted%20by%20November%2030.\nChecked December 27\, 2026.
+  Date 5152.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=The%
+ 20UC%20Application%20for%20Admission%20and%20Scholarships%20must%20be%20su
+ bmitted%20by%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5001@20261130.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, Los Angeles
+DESCRIPTION:All first-year students\nThe college's words: “November 30 De
+ adline to submit UC applications”\nRead it on the college's page: https:
+ //admission.ucla.edu/apply#:~:text=November%2030%20Deadline%20to%20submit%
+ 20UC%20applications\nChecked December 27\, 2026. Date 5001.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/ucla
+URL:https://admission.ucla.edu/apply#:~:text=November%2030%20Deadline%20to%
+ 20submit%20UC%20applications
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5039@20261204.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Supplemental application (Ethnomusicology and 6 more)\, University 
+ of California\, Los Angeles
+DESCRIPTION:Applicants to these seven majors\nFor: Ethnomusicology\, Global
+  Jazz Studies\, Music Composition\, Music Education\, Music Industry\, Mus
+ ic Performance\, Musicology\nThe college's words: “Global Jazz Studies |
+  December 4\, 2026 | Music Composition | December 4\, 2026 | Music Educati
+ on | December 4\, 2026 | Music Industry | December 4\, 2026 | Music Perfor
+ mance | December 4\, 2026 | Musicology | December 4\, 2026”\nRead it on 
+ the college's page: https://admission.ucla.edu/apply/supplemental-applicat
+ ions#:~:text=Global%20Jazz%20Studies\nChecked December 27\, 2026. Date 503
+ 9.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=Glob
+ al%20Jazz%20Studies
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5040@20261207.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Supplemental application (Film and Television and 1 more)\, Univers
+ ity of California\, Los Angeles
+DESCRIPTION:Applicants to these two majors\nFor: Film and Television\, Thea
+ ter\nThe college's words: “Film and Television | First-year - December 7
+ \, 2026”\nRead it on the college's page: https://admission.ucla.edu/appl
+ y/supplemental-applications#:~:text=First%2Dyear%20%2D%20December%207%2C%2
+ 02026\nChecked December 27\, 2026. Date 5040.\nThis is a copy from Merit D
+ ates and doesn't change by itself. Always confirm with the college.\nMerit
+  Dates: https://meritdates.github.io/colleges/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=Firs
+ t%2Dyear%20%2D%20December%207%2C%202026
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5041@20261215.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Supplemental application (Computational Art and 3 more)\, Universit
+ y of California\, Los Angeles
+DESCRIPTION:Applicants to these four majors\nFor: Computational Art\, Dance
+ \, Games\, World Arts and Cultures\nThe college's words: “World Arts and
+  Cultures | December 15\, 2026”\nRead it on the college's page: https://
+ admission.ucla.edu/apply/supplemental-applications#:~:text=World%20Arts%20
+ and%20Cultures\nChecked December 27\, 2026. Date 5041.\nThis is a copy fro
+ m Merit Dates and doesn't change by itself. Always confirm with the colleg
+ e.\nMerit Dates: https://meritdates.github.io/colleges/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=Worl
+ d%20Arts%20and%20Cultures
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5015@20270115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Supplemental application (nursing majors)\, University of Californi
+ a\, Los Angeles
+DESCRIPTION:Nursing majors\nThe college's words: “Supplemental Applicatio
+ n Deadlines for fall quarter … Nursing | January 15\, 2027”\nRead it o
+ n the college's page: https://admission.ucla.edu/apply/supplemental-applic
+ ations#:~:text=Supplemental%20Application%20Deadlines%20for%20fall%20quart
+ er\nChecked December 27\, 2026. Date 5015.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=Supp
+ lemental%20Application%20Deadlines%20for%20fall%20quarter
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5042@20270120.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Supplemental application (Architectural Studies and Art majors)\, U
+ niversity of California\, Los Angeles
+DESCRIPTION:Architectural Studies and Art majors\nThe college's words: “A
+ rchitectural Studies | January 20\, 2027 | Art | January 20\, 2027”\nRea
+ d it on the college's page: https://admission.ucla.edu/apply/supplemental-
+ applications#:~:text=Architectural%20Studies\nChecked December 27\, 2026. 
+ Date 5042.\nThis is a copy from Merit Dates and doesn't change by itself. 
+ Always confirm with the college.\nMerit Dates: https://meritdates.github.i
+ o/colleges/ucla
+URL:https://admission.ucla.edu/apply/supplemental-applications#:~:text=Arch
+ itectural%20Studies
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5036@20270302-2100.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, Los Angeles\, until 9:00 p.m. Pacific ti
+ me
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “after this priority deadline will have reduced eligibility for aid.
+ ”\nThe college's words: “UCLA’s priority filing deadline is March 2
+ \, 2027\, at 9:00 p.m. PST”\nRead it on the college's page: https://fina
+ ncialaid.ucla.edu/#:~:text=UCLA%E2%80%99s%20priority%20filing%20deadline%2
+ 0is%20March%202%2C%202027%2C%20at%209%3A00%20p.m.%20PST\nChecked December 
+ 27\, 2026. Date 5036.\nThis is a copy from Merit Dates and doesn't change 
+ by itself. Always confirm with the college.\nMerit Dates: https://meritdat
+ es.github.io/colleges/ucla
+URL:https://financialaid.ucla.edu/#:~:text=UCLA%E2%80%99s%20priority%20fili
+ ng%20deadline%20is%20March%202%2C%202027%2C%20at%209%3A00%20p.m.%20PST
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5153@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, Los Angeles
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “If your school does not submit your GPA electronically to the Californi
+ a Student Aid Commission (CSAC)\, be sure to submit a GPA Verification For
+ m by the applicable deadline – March 2\, 2027.”\nRead it on the colleg
+ e's page: https://admission.ucla.edu/tuition-aid#:~:text=If%20your%20schoo
+ l%20does%20not%20submit%20your%20GPA%20electronically%20to%20the%20Califor
+ nia%20Student%20Aid%20Commission%20(CSAC)%2C%20be%20sure%20to%20submit%20a
+ %20GPA%20Verification%20Form%20by%20the%20applicable%20deadline%20%E2%80%9
+ 3%20March%202%2C%202027.\nChecked December 27\, 2026. Date 5153.\nThis is 
+ a copy from Merit Dates and doesn't change by itself. Always confirm with 
+ the college.\nMerit Dates: https://meritdates.github.io/colleges/ucla
+URL:https://admission.ucla.edu/tuition-aid#:~:text=If%20your%20school%20doe
+ s%20not%20submit%20your%20GPA%20electronically%20to%20the%20California%20S
+ tudent%20Aid%20Commission%20(CSAC)%2C%20be%20sure%20to%20submit%20a%20GPA%
+ 20Verification%20Form%20by%20the%20applicable%20deadline%20%E2%80%93%20Mar
+ ch%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5037@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, Los Angeles
+DESCRIPTION:All first-year students\nThe college's words: “May 1 … Dead
+ line to submit your enrollment deposit and application for on-campus housi
+ ng.”\nRead it on the college's page: https://admission.ucla.edu/apply/fi
+ rst-year#:~:text=Deadline%20to%20submit%20your%20enrollment%20deposit%20an
+ d%20application%20for%20on%2Dcampus%20housing.\nChecked December 27\, 2026
+ . Date 5037.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/ucla
+URL:https://admission.ucla.edu/apply/first-year#:~:text=Deadline%20to%20sub
+ mit%20your%20enrollment%20deposit%20and%20application%20for%20on%2Dcampus%
+ 20housing.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5019@20270630.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:No year given: Scholarship application (admitted and continuing stu
+ dents)\, University of California\, Los Angeles
+DESCRIPTION:Admitted and continuing students\nThe college's words: “Submi
+ t the required questions on the general application by June 30.”\nRead i
+ t on the college's page: https://financialaid.ucla.edu/types-of-aid/schola
+ rships#:~:text=Submit%20the%20required%20questions%20on%20the%20general%20
+ application%20by%20June%2030.\nChecked December 27\, 2026. Date 5019.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/ucla
+URL:https://financialaid.ucla.edu/types-of-aid/scholarships#:~:text=Submit%
+ 20the%20required%20questions%20on%20the%20general%20application%20by%20Jun
+ e%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

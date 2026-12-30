@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Cal Poly Maritime Academy
+NAME:Merit Dates: Cal Poly Maritime Academy
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5331@20270301-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Admission application\, Cal Poly Maritime Academy\, until 11:59 p.m
+ . Pacific time
+DESCRIPTION:All first-year students\nNotice from the college: “*The appli
+ cation deadline for our Solano Campus (Cal Poly Maritime Academy) has been
+  extended to March 1\, 2027.”\nWhy it matters\, in the college's words: 
+ “Late applications are not accepted.”\nThe college's words: “The app
+ lication deadline for our Solano Campus (Cal Poly Maritime Academy) has be
+ en extended to March 1\, 2027.”\nRead it on the college's page: https://
+ www.calpoly.edu/admissions/first-year-student/dates-and-deadlines#:~:text=
+ The%20application%20deadline%20for%20our%20Solano%20Campus%20(Cal%20Poly%2
+ 0Maritime%20Academy)%20has%20been%20extended%20to%20March%201%2C%202027.\n
+ Checked December 28\, 2026. Date 5331.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/calmaritime
+URL:https://www.calpoly.edu/admissions/first-year-student/dates-and-deadlin
+ es#:~:text=The%20application%20deadline%20for%20our%20Solano%20Campus%20(C
+ al%20Poly%20Maritime%20Academy)%20has%20been%20extended%20to%20March%201%2
+ C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5336@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ al Grants)\, Cal Poly Maritime Academy
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grants\nThe 
+ college's words: “California resident students: make sure your GPA has b
+ een submitted to the California Student Aid Commission by March 2.”\nRea
+ d it on the college's page: https://www.calpoly.edu/financial-aid/the-fafs
+ a#:~:text=California%20resident%20students%3A%20make%20sure%20your%20GPA%2
+ 0has%20been%20submitted%20to%20the%20California%20Student%20Aid%20Commissi
+ on%20by%20March%202.\nChecked December 28\, 2026. Date 5336.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/calmaritime
+URL:https://www.calpoly.edu/financial-aid/the-fafsa#:~:text=California%20re
+ sident%20students%3A%20make%20sure%20your%20GPA%20has%20been%20submitted%2
+ 0to%20the%20California%20Student%20Aid%20Commission%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5335@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority)\, Cal Poly Maritime Academy
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Students who apply by March 2 will receive priority consideration fo
+ r several types of federal and institutional financial aid.”\nThe colleg
+ e's words: “For 2027\, make sure you file by March 2 for priority consid
+ eration.”\nRead it on the college's page: https://www.calpoly.edu/admiss
+ ions/first-year-student/accepted/checklist#:~:text=For%202027%2C%20make%20
+ sure%20you%20file%20by%20March%202%20for%20priority%20consideration.\nChec
+ ked December 28\, 2026. Date 5335.\nThis is a copy from Merit Dates and do
+ esn't change by itself. Always confirm with the college.\nMerit Dates: htt
+ ps://meritdates.github.io/colleges/calmaritime
+URL:https://www.calpoly.edu/admissions/first-year-student/accepted/checklis
+ t#:~:text=For%202027%2C%20make%20sure%20you%20file%20by%20March%202%20for%
+ 20priority%20consideration.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5337@20270501-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Cal Poly Maritime Academy\, until 11:59 p.
+ m. Pacific time
+DESCRIPTION:All first-year students\nThe college's words: “You must accep
+ t or decline your offer of admission on your Application Status Portal by 
+ May 1.”\nRead it on the college's page: https://www.calpoly.edu/admissio
+ ns/first-year-student/dates-and-deadlines#:~:text=You%20must%20accept%20or
+ %20decline%20your%20offer%20of%20admission%20on%20your%20Application%20Sta
+ tus%20Portal%20by%20May%201.\nChecked December 28\, 2026. Date 5337.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/calma
+ ritime
+URL:https://www.calpoly.edu/admissions/first-year-student/dates-and-deadlin
+ es#:~:text=You%20must%20accept%20or%20decline%20your%20offer%20of%20admiss
+ ion%20on%20your%20Application%20Status%20Portal%20by%20May%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

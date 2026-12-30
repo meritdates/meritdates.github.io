@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Chapman University
+NAME:Merit Dates: Chapman University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5843@20270104.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:No year given: Deposit (early decision I)\, Chapman University
+DESCRIPTION:Early Decision I admits\nThe college's words: “The deadline t
+ o accept or decline admission is January 4 for Early Decision I admits.”
+ \nRead it on the college's page: https://www.chapman.edu/admission/undergr
+ aduate/how-to-apply/first-year/admission-decisions.aspx#:~:text=The%20dead
+ line%20to%20accept%20or%20decline%20admission%20is%20January%204%20for%20E
+ arly%20Decision%20I%20admits.\nChecked December 27\, 2026. Date 5843.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/chap
+ man
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /admission-decisions.aspx#:~:text=The%20deadline%20to%20accept%20or%20decl
+ ine%20admission%20is%20January%204%20for%20Early%20Decision%20I%20admits.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5832@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application for scholarships (early decision II) (Merit s
+ cholarships)\, Chapman University
+DESCRIPTION:All first-year students\nFor: Merit scholarships\nWhy it matter
+ s\, in the college's words: “If you apply by the admission deadline\, yo
+ u will be automatically considered for a merit scholarship.”\nThe colleg
+ e's words: “January 15\, 2027 is the deadline for: Early Decision II (bi
+ nding) Regular Decision deadline (all programs)”\nRead it on the college
+ 's page: https://www.chapman.edu/admission/undergraduate/how-to-apply/firs
+ t-year/index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20f
+ or%3A%20Early%20Decision%20II%20(binding)%20Regular%20Decision%20deadline%
+ 20(all%20programs)\nChecked December 28\, 2026. Date 5832.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20for%3A%
+ 20Early%20Decision%20II%20(binding)%20Regular%20Decision%20deadline%20(all
+ %20programs)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5833@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application for scholarships (regular decision) (Merit sc
+ holarships)\, Chapman University
+DESCRIPTION:All first-year students\nFor: Merit scholarships\nWhy it matter
+ s\, in the college's words: “If you apply by the admission deadline\, yo
+ u will be automatically considered for a merit scholarship.”\nThe colleg
+ e's words: “January 15\, 2027 is the deadline for: Early Decision II (bi
+ nding) Regular Decision deadline (all programs)”\nRead it on the college
+ 's page: https://www.chapman.edu/admission/undergraduate/how-to-apply/firs
+ t-year/index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20f
+ or%3A%20Early%20Decision%20II%20(binding)%20Regular%20Decision%20deadline%
+ 20(all%20programs)\nChecked December 28\, 2026. Date 5833.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20for%3A%
+ 20Early%20Decision%20II%20(binding)%20Regular%20Decision%20deadline%20(all
+ %20programs)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5826@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application (early decision II)\, Chapman University
+DESCRIPTION:All first-year students\nThe college's words: “January 15\, 2
+ 027 is the deadline for: Early Decision II (binding)”\nRead it on the co
+ llege's page: https://www.chapman.edu/admission/undergraduate/how-to-apply
+ /first-year/index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadlin
+ e%20for%3A%20Early%20Decision%20II%20(binding)\nChecked December 28\, 2026
+ . Date 5826.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20for%3A%
+ 20Early%20Decision%20II%20(binding)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5827@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application (regular decision)\, Chapman University
+DESCRIPTION:All first-year students\nThe college's words: “January 15\, 2
+ 027 is the deadline for: Early Decision II (binding) Regular Decision dead
+ line (all programs)”\nRead it on the college's page: https://www.chapman
+ .edu/admission/undergraduate/how-to-apply/first-year/index.aspx#:~:text=Ja
+ nuary%2015%2C%202027%20is%20the%20deadline%20for%3A%20Early%20Decision%20I
+ I%20(binding)%20Regular%20Decision%20deadline%20(all%20programs)\nChecked 
+ December 28\, 2026. Date 5827.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=January%2015%2C%202027%20is%20the%20deadline%20for%3A%
+ 20Early%20Decision%20II%20(binding)%20Regular%20Decision%20deadline%20(all
+ %20programs)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5839@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FAFSA and CSS Profile for financial aid (early decision II) (need-b
+ ased aid)\, Chapman University
+DESCRIPTION:Early Decision II and Regular Decision\nFor: need-based aid\nWh
+ y it matters\, in the college's words: “To be considered for need-based 
+ aid\, applicants must submit the FAFSA and CSS Profile.”\nThe college's 
+ words: “February 1 for Early Decision II and Regular Decision applicants
+ .”\nRead it on the college's page: https://www.chapman.edu/admission/und
+ ergraduate/how-to-apply/first-year/index.aspx#:~:text=February%201%20for%2
+ 0Early%20Decision%20II%20and%20Regular%20Decision%20applicants.\nChecked D
+ ecember 28\, 2026. Date 5839.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=February%201%20for%20Early%20Decision%20II%20and%20Reg
+ ular%20Decision%20applicants.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5840@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FAFSA and CSS Profile for financial aid (regular decision) (need-ba
+ sed aid)\, Chapman University
+DESCRIPTION:Early Decision II and Regular Decision\nFor: need-based aid\nWh
+ y it matters\, in the college's words: “To be considered for need-based 
+ aid\, applicants must submit the FAFSA and CSS Profile.”\nThe college's 
+ words: “February 1 for Early Decision II and Regular Decision applicants
+ .”\nRead it on the college's page: https://www.chapman.edu/admission/und
+ ergraduate/how-to-apply/first-year/index.aspx#:~:text=February%201%20for%2
+ 0Early%20Decision%20II%20and%20Regular%20Decision%20applicants.\nChecked D
+ ecember 28\, 2026. Date 5840.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /index.aspx#:~:text=February%201%20for%20Early%20Decision%20II%20and%20Reg
+ ular%20Decision%20applicants.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5842@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ al Grants)\, Chapman University
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grants\nThe 
+ college's words: “If you are an undergraduate California resident and wi
+ sh to apply for a Cal Grant\, you also must submit a “GPA Verification F
+ orm” to the California Student Aid Commission (CSAC) postmarked no later
+  than March 2 of the year preceding the year for which you are applying.
+ ”\nRead it on the college's page: https://www.chapman.edu/students/tuiti
+ on-and-aid/financial-aid/undergraduate/info-guide.aspx#:~:text=If%20you%20
+ are%20an%20undergraduate%20California%20resident%20and%20wish%20to%20apply
+ %20for%20a%20Cal%20Grant%2C%20you%20also%20must%20submit%20a%20%E2%80%9CGP
+ A%20Verification%20Form%E2%80%9D%20to%20the%20California%20Student%20Aid%2
+ 0Commission%20(CSAC)%20postmarked%20no%20later%20than%20March%202%20of%20t
+ he%20year%20preceding%20the%20year%20for%20which%20you%20are%20applying.\n
+ Checked December 28\, 2026. Date 5842.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/students/tuition-and-aid/financial-aid/undergra
+ duate/info-guide.aspx#:~:text=If%20you%20are%20an%20undergraduate%20Califo
+ rnia%20resident%20and%20wish%20to%20apply%20for%20a%20Cal%20Grant%2C%20you
+ %20also%20must%20submit%20a%20%E2%80%9CGPA%20Verification%20Form%E2%80%9D%
+ 20to%20the%20California%20Student%20Aid%20Commission%20(CSAC)%20postmarked
+ %20no%20later%20than%20March%202%20of%20the%20year%20preceding%20the%20yea
+ r%20for%20which%20you%20are%20applying.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5841@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (Cal Grants)\, Chapman University
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grants\nWhy 
+ it matters\, in the college's words: “New applicants must submit the FAF
+ SA to the federal processor no later than March 2\, which is an absolute d
+ eadline for Cal Grants.”\nThe college's words: “Apply for the Free App
+ lication for Federal Student Aid (FAFSA) or California DREAM Act Applicati
+ on (CADAA) by March 2nd”\nRead it on the college's page: https://www.cha
+ pman.edu/students/tuition-and-aid/financial-aid/undergraduate/info-guide.a
+ spx#:~:text=Apply%20for%20the%20Free%20Application%20for%20Federal%20Stude
+ nt%20Aid%20(FAFSA)%20or%20California%20DREAM%20Act%20Application%20(CADAA)
+ %20by%20March%202nd\nChecked December 28\, 2026. Date 5841.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/chapman
+URL:https://www.chapman.edu/students/tuition-and-aid/financial-aid/undergra
+ duate/info-guide.aspx#:~:text=Apply%20for%20the%20Free%20Application%20for
+ %20Federal%20Student%20Aid%20(FAFSA)%20or%20California%20DREAM%20Act%20App
+ lication%20(CADAA)%20by%20March%202nd
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5836@20270331.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:University Honors Program application (priority)\, Chapman Universi
+ ty
+DESCRIPTION:Admitted students\nWhy it matters\, in the college's words: “
+ To receive a decision before May 1\, it is best to submit an application p
+ rior to March 31.”\nThe college's words: “The priority application dea
+ dline is March 31.”\nRead it on the college's page: https://www.chapman.
+ edu/admission/undergraduate/admitted-students/honors-program.aspx#:~:text=
+ The%20priority%20application%20deadline%20is%20March%2031.\nChecked Decemb
+ er 28\, 2026. Date 5836.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/admitted-students/honor
+ s-program.aspx#:~:text=The%20priority%20application%20deadline%20is%20Marc
+ h%2031.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5845@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (early action) (Early Action and Regular Dec
+ ision admits)\, Chapman University
+DESCRIPTION:Early Action and Regular Decision admits\nThe college's words: 
+ “May 1 for Early Action and Regular Decision admits.”\nRead it on the 
+ college's page: https://www.chapman.edu/admission/undergraduate/how-to-app
+ ly/first-year/admission-decisions.aspx#:~:text=May%201%20for%20Early%20Act
+ ion%20and%20Regular%20Decision%20admits.\nChecked December 28\, 2026. Date
+  5845.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /admission-decisions.aspx#:~:text=May%201%20for%20Early%20Action%20and%20R
+ egular%20Decision%20admits.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5846@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (regular decision) (Early Action and Regular
+  Decision admits)\, Chapman University
+DESCRIPTION:Early Action and Regular Decision admits\nThe college's words: 
+ “May 1 for Early Action and Regular Decision admits.”\nRead it on the 
+ college's page: https://www.chapman.edu/admission/undergraduate/how-to-app
+ ly/first-year/admission-decisions.aspx#:~:text=May%201%20for%20Early%20Act
+ ion%20and%20Regular%20Decision%20admits.\nChecked December 28\, 2026. Date
+  5846.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/chapman
+URL:https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year
+ /admission-decisions.aspx#:~:text=May%201%20for%20Early%20Action%20and%20R
+ egular%20Decision%20admits.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

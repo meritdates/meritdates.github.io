@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: San Francisco Conservatory of Music
+NAME:Merit Dates: San Francisco Conservatory of Music
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5802@20261203.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Admission application and admission materials\, San Francisco Conse
+ rvatory of Music
+DESCRIPTION:All first-year students\nNotice from the college: “Extended a
+ pplication deadline”\nWhy it matters\, in the college's words: “New ap
+ plicants can request to start a late application on a case-by-case basis
+ ”\nThe college's words: “December 3: Extended application deadline.”
+ \nRead it on the college's page: https://sfcm.edu/study/apply/apply-and-au
+ ditions#:~:text=December%203%3A%20Extended%20application%20deadline.\nChec
+ ked December 28\, 2026. Date 5802.\nThis is a copy from Merit Dates and do
+ esn't change by itself. Always confirm with the college.\nMerit Dates: htt
+ ps://meritdates.github.io/colleges/sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=December%203%3
+ A%20Extended%20application%20deadline.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6254@20270105-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:No year given: Alternative Audition Request form (Satellite Final A
+ udition)\, San Francisco Conservatory of Music\, until 11:59 PM Pacific ti
+ me
+DESCRIPTION:Applicants living in mainland China\nFor: Satellite Final Audit
+ ion\nThe college's words: “To request a Satellite Final Audition\, pleas
+ e submit the Alternative Audition Request form by January 5 at 11:59 PM PT
+ .”\nRead it on the college's page: https://sfcm.edu/study/apply/apply-an
+ d-auditions#:~:text=To%20request%20a%20Satellite%20Final%20Audition%2C%20p
+ lease%20submit%20the%20Alternative%20Audition%20Request%20form%20by%20Janu
+ ary%205%20at%2011%3A59%20PM%20PT.\nChecked December 28\, 2026. Date 6254.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=To%20request%2
+ 0a%20Satellite%20Final%20Audition%2C%20please%20submit%20the%20Alternative
+ %20Audition%20Request%20form%20by%20January%205%20at%2011%3A59%20PM%20PT.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5804@20270115-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Alternative Audition Request form (students who can't audition in p
+ erson)\, San Francisco Conservatory of Music\, until 11:59 PM Pacific time
+DESCRIPTION:Students who can't audition in person\nThe college's words: “
+ The request form is available in the scheduling module of the Application 
+ Status Portal\, and requests are due by January 15 at 11:59 PM PT.”\nRea
+ d it on the college's page: https://sfcm.edu/study/apply/apply-and-auditio
+ ns#:~:text=The%20request%20form%20is%20available%20in%20the%20scheduling%2
+ 0module%20of%20the%20Application%20Status%20Portal%2C%20and%20requests%20a
+ re%20due%20by%20January%2015%20at%2011%3A59%20PM%20PT.\nChecked December 2
+ 8\, 2026. Date 5804.\nThis is a copy from Merit Dates and doesn't change b
+ y itself. Always confirm with the college.\nMerit Dates: https://meritdate
+ s.github.io/colleges/sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=The%20request%
+ 20form%20is%20available%20in%20the%20scheduling%20module%20of%20the%20Appl
+ ication%20Status%20Portal%2C%20and%20requests%20are%20due%20by%20January%2
+ 015%20at%2011%3A59%20PM%20PT.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5803@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Letters of recommendation\, San Francisco Conservatory of Music
+DESCRIPTION:All first-year students\nThe college's words: “January 15: Re
+ commendation letters due”\nRead it on the college's page: https://sfcm.e
+ du/study/apply/apply-and-auditions#:~:text=January%2015%3A%20Recommendatio
+ n%20letters%20due\nChecked December 28\, 2026. Date 5803.\nThis is a copy 
+ from Merit Dates and doesn't change by itself. Always confirm with the col
+ lege.\nMerit Dates: https://meritdates.github.io/colleges/sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=January%2015%3
+ A%20Recommendation%20letters%20due
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5808@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: FAFSA for scholarships (SFCM scholarship)\, San Fran
+ cisco Conservatory of Music
+DESCRIPTION:USA Citizens and Permanent Residents\nFor: SFCM scholarship\nWh
+ y it matters\, in the college's words: “in order to be considered for fi
+ nancial aid”\nThe college's words: “All domestic applicants are requir
+ ed to submit a FAFSA by February 15 in order to be considered for financia
+ l aid.”\nRead it on the college's page: https://sfcm.edu/study/apply/fin
+ ancial-aid/applying-aid#:~:text=All%20domestic%20applicants%20are%20requir
+ ed%20to%20submit%20a%20FAFSA%20by%20February%2015%20in%20order%20to%20be%2
+ 0considered%20for%20financial%20aid.\nChecked December 28\, 2026. Date 580
+ 8.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/sfcm
+URL:https://sfcm.edu/study/apply/financial-aid/applying-aid#:~:text=All%20d
+ omestic%20applicants%20are%20required%20to%20submit%20a%20FAFSA%20by%20Feb
+ ruary%2015%20in%20order%20to%20be%20considered%20for%20financial%20aid.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5811@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: FAFSA for financial aid (USA Citizens and Permanent 
+ Residents)\, San Francisco Conservatory of Music
+DESCRIPTION:USA Citizens and Permanent Residents\nWhy it matters\, in the c
+ ollege's words: “in order to be considered for financial aid”\nThe col
+ lege's words: “All domestic applicants are required to submit a FAFSA by
+  February 15 in order to be considered for financial aid.”\nRead it on t
+ he college's page: https://sfcm.edu/study/apply/financial-aid/applying-aid
+ #:~:text=All%20domestic%20applicants%20are%20required%20to%20submit%20a%20
+ FAFSA%20by%20February%2015%20in%20order%20to%20be%20considered%20for%20fin
+ ancial%20aid.\nChecked December 28\, 2026. Date 5811.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/sfcm
+URL:https://sfcm.edu/study/apply/financial-aid/applying-aid#:~:text=All%20d
+ omestic%20applicants%20are%20required%20to%20submit%20a%20FAFSA%20by%20Feb
+ ruary%2015%20in%20order%20to%20be%20considered%20for%20financial%20aid.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5805@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Video audition (Brass and 8 more)\, San Francisco Conservatory of M
+ usic
+DESCRIPTION:Students approved for a video audition\nFor: Brass\, Collaborat
+ ive Piano\, Guitar\, Historical Performance\, Percussion\, Piano\, Strings
+ \, Voice\, Woodwinds\nThe college's words: “February 15: Video auditions
+  due (if request approved)”\nRead it on the college's page: https://sfcm
+ .edu/study/apply/apply-and-auditions#:~:text=February%2015%3A%20Video%20au
+ ditions%20due%20(if%20request%20approved)\nChecked December 28\, 2026. Dat
+ e 5805.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=February%2015%
+ 3A%20Video%20auditions%20due%20(if%20request%20approved)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5812@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, San Francisco Conservatory of M
+ usic
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “This can be done by having your high school registrar\, or your current
+  college registrar if you’re transferring to SFCM\, submit verification 
+ of your GPA by March 2.”\nRead it on the college's page: https://sfcm.ed
+ u/study/apply/financial-aid/scholarships-grants#:~:text=This%20can%20be%20
+ done%20by%20having%20your%20high%20school%20registrar%2C%20or%20your%20cur
+ rent%20college%20registrar%20if%20you%E2%80%99re%20transferring%20to%20SFC
+ M%2C%20submit%20verification%20of%20your%20GPA%20by%20March%202.\nChecked 
+ December 28\, 2026. Date 5812.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/sfcm
+URL:https://sfcm.edu/study/apply/financial-aid/scholarships-grants#:~:text=
+ This%20can%20be%20done%20by%20having%20your%20high%20school%20registrar%2C
+ %20or%20your%20current%20college%20registrar%20if%20you%E2%80%99re%20trans
+ ferring%20to%20SFCM%2C%20submit%20verification%20of%20your%20GPA%20by%20Ma
+ rch%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5813@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, San Francisco Conservatory of Music
+DESCRIPTION:All first-year students\nThe college's words: “May 1: Undergr
+ aduate applicant response deadline”\nRead it on the college's page: http
+ s://sfcm.edu/study/apply/apply-and-auditions#:~:text=May%201%3A%20Undergra
+ duate%20applicant%20response%20deadline\nChecked December 28\, 2026. Date 
+ 5813.\nThis is a copy from Merit Dates and doesn't change by itself. Alway
+ s confirm with the college.\nMerit Dates: https://meritdates.github.io/col
+ leges/sfcm
+URL:https://sfcm.edu/study/apply/apply-and-auditions#:~:text=May%201%3A%20U
+ ndergraduate%20applicant%20response%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
