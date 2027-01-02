@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, Berkeley
+NAME:Merit Dates: University of California\, Berkeley
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5058@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for honors (SEED Scholars Honors Program)\, U
+ niversity of California\, Berkeley
+DESCRIPTION:STEM freshmen\; US/PR/DACA\, 3.0\, Calc\, AP\nFor: SEED Scholar
+ s Honors Program\nThe college's words: “Step 1: Apply for admission to T
+ he University of California\, Berkeley by November 30.”\nRead it on the 
+ college's page: https://seedscholars.berkeley.edu/applying#:~:text=Step%20
+ 1%3A%20Apply%20for%20admission%20to%20The%20University%20of%20California%2
+ C%20Berkeley%20by%20November%2030.\nChecked December 27\, 2026. Date 5058.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /berkeley
+URL:https://seedscholars.berkeley.edu/applying#:~:text=Step%201%3A%20Apply%
+ 20for%20admission%20to%20The%20University%20of%20California%2C%20Berkeley%
+ 20by%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5055@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, Berkeley
+DESCRIPTION:All first-year students\nThe college's words: “All applicatio
+ ns must be submitted by November 30.”\nRead it on the college's page: ht
+ tps://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/#:~:text=A
+ ll%20applications%20must%20be%20submitted%20by%20November%2030.\nChecked D
+ ecember 27\, 2026. Date 5055.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/berkeley
+URL:https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/#:~:t
+ ext=All%20applications%20must%20be%20submitted%20by%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5111@20261214-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Admission materials (Management and 2 more)\, University of Califor
+ nia\, Berkeley\, until 11:59 p.m. Pacific time
+DESCRIPTION:M.E.T. applicants\nFor: Management\, Entrepreneurship\, & Techn
+ ology (M.E.T.) program\nWhy it matters\, in the college's words: “Import
+ ant: If you do not submit both parts of your supplemental application\, yo
+ u will not be considered for admission to the M.E.T. Program. However\, yo
+ ur application will still be fully considered by the College of Engineerin
+ g.”\nThe college's words: “From there\, you’ll have until 11:59pm PT
+  on December 14\, 2026 to submit your supplemental application\, which inc
+ ludes both an essay and a video.”\nRead it on the college's page: https:
+ //met.berkeley.edu/admissions/freshman-admissions/#:~:text=From%20there%2C
+ %20you%E2%80%99ll%20have%20until%2011%3A59pm%20PT%20on%20December%2014%2C%
+ 202026%20to%20submit%20your%20supplemental%20application%2C%20which%20incl
+ udes%20both%20an%20essay%20and%20a%20video.\nChecked December 27\, 2026. D
+ ate 5111.\nThis is a copy from Merit Dates and doesn't change by itself. A
+ lways confirm with the college.\nMerit Dates: https://meritdates.github.io
+ /colleges/berkeley
+URL:https://met.berkeley.edu/admissions/freshman-admissions/#:~:text=From%2
+ 0there%2C%20you%E2%80%99ll%20have%20until%2011%3A59pm%20PT%20on%20December
+ %2014%2C%202026%20to%20submit%20your%20supplemental%20application%2C%20whi
+ ch%20includes%20both%20an%20essay%20and%20a%20video.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5059@20270220.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:No year given: SEED Scholars Honors Program application (group one)
+  (Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP)\, University of California
+ \, Berkeley
+DESCRIPTION:Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP\nWhy it matters\, i
+ n the college's words: “Unfortunately\, due to pre-determined dates set 
+ with the admissions office\, we cannot reopen the application link/portal 
+ for you to apply to the SEED Scholars Honors Program once the deadline is 
+ reached.”\nThe college's words: “02/20 - Group one SEED application de
+ adline”\nRead it on the college's page: https://seedscholars.berkeley.ed
+ u/applying#:~:text=02%2F20%20%2D%20Group%20one%20SEED%20application%20dead
+ line\nChecked December 27\, 2026. Date 5059.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/berkeley
+URL:https://seedscholars.berkeley.edu/applying#:~:text=02%2F20%20%2D%20Grou
+ p%20one%20SEED%20application%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6247@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, Berkeley
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “The FAFSA or California Dream Act Application and Cal Grant GPA Verific
+ ation Form must be completed and filed (postmarked) between October 1\, 20
+ 26 and March 2\, 2027.”\nRead it on the college's page: https://admissio
+ n.universityofcalifornia.edu/tuition-financial-aid/apply-for-financial-aid
+ /#:~:text=The%20FAFSA%20or%20California%20Dream%20Act%20Application%20and%
+ 20Cal%20Grant%20GPA%20Verification%20Form%20must%20be%20completed%20and%20
+ filed%20(postmarked)%20between%20October%201%2C%202026%20and%20March%202%2
+ C%202027.\nChecked December 28\, 2026. Date 6247.\nThis is a copy from Mer
+ it Dates and doesn't change by itself. Always confirm with the college.\nM
+ erit Dates: https://meritdates.github.io/colleges/berkeley
+URL:https://admission.universityofcalifornia.edu/tuition-financial-aid/appl
+ y-for-financial-aid/#:~:text=The%20FAFSA%20or%20California%20Dream%20Act%2
+ 0Application%20and%20Cal%20Grant%20GPA%20Verification%20Form%20must%20be%2
+ 0completed%20and%20filed%20(postmarked)%20between%20October%201%2C%202026%
+ 20and%20March%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5063@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, Berkeley
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “In order to be considered for all possible financial aid\, you must 
+ complete your FAFSA by UC Berkeley’s priority deadline March 2.”\nThe 
+ college's words: “FAFSA and CA Dream Act deadline | March 2”\nRead it 
+ on the college's page: https://admissions.berkeley.edu/apply-to-berkeley/d
+ ates-deadlines/#:~:text=FAFSA%20and%20CA%20Dream%20Act%20deadline\nChecked
+  December 28\, 2026. Date 5063.\nThis is a copy from Merit Dates and doesn
+ 't change by itself. Always confirm with the college.\nMerit Dates: https:
+ //meritdates.github.io/colleges/berkeley
+URL:https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/#:~:t
+ ext=FAFSA%20and%20CA%20Dream%20Act%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5060@20270323.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:No year given: Accept your honors place (group one) (SEED Scholars 
+ Honors Program)\, University of California\, Berkeley
+DESCRIPTION:Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP\nFor: SEED Scholars
+  Honors Program\nThe college's words: “03/23 - Deadline for group one to
+  respond to SEED program offer”\nRead it on the college's page: https://
+ seedscholars.berkeley.edu/applying#:~:text=03%2F23%20%2D%20Deadline%20for%
+ 20group%20one%20to%20respond%20to%20SEED%20program%20offer\nChecked Decemb
+ er 27\, 2026. Date 5060.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/berkeley
+URL:https://seedscholars.berkeley.edu/applying#:~:text=03%2F23%20%2D%20Dead
+ line%20for%20group%20one%20to%20respond%20to%20SEED%20program%20offer
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5061@20270402.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:No year given: SEED Scholars Honors Program application (group two)
+  (Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP)\, University of California
+ \, Berkeley
+DESCRIPTION:Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP\nWhy it matters\, i
+ n the college's words: “Unfortunately\, due to pre-determined dates set 
+ with the admissions office\, we cannot reopen the application link/portal 
+ for you to apply to the SEED Scholars Honors Program once the deadline is 
+ reached.”\nThe college's words: “04/02 - Group two SEED application de
+ adline”\nRead it on the college's page: https://seedscholars.berkeley.ed
+ u/applying#:~:text=04%2F02%20%2D%20Group%20two%20SEED%20application%20dead
+ line\nChecked December 27\, 2026. Date 5061.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/berkeley
+URL:https://seedscholars.berkeley.edu/applying#:~:text=04%2F02%20%2D%20Grou
+ p%20two%20SEED%20application%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5062@20270427.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:No year given: Accept your honors place (group two) (SEED Scholars 
+ Honors Program)\, University of California\, Berkeley
+DESCRIPTION:Invited STEM\; US/PR/DACA\, 3.0\, Calc\, AP\nFor: SEED Scholars
+  Honors Program\nThe college's words: “04/27 - Deadline for group two to
+  respond to SEED program offer”\nRead it on the college's page: https://
+ seedscholars.berkeley.edu/applying#:~:text=04%2F27%20%2D%20Deadline%20for%
+ 20group%20two%20to%20respond%20to%20SEED%20program%20offer\nChecked Decemb
+ er 27\, 2026. Date 5062.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/berkeley
+URL:https://seedscholars.berkeley.edu/applying#:~:text=04%2F27%20%2D%20Dead
+ line%20for%20group%20two%20to%20respond%20to%20SEED%20program%20offer
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5064@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, Berkeley
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Q: May I pay my admission deposit after the deadline? A: Unfortunate
+ ly\, no. There are no exceptions.”\nThe college's words: “First-year d
+ eadline to accept offer of admission | May 1”\nRead it on the college's 
+ page: https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/#:
+ ~:text=First%2Dyear%20deadline%20to%20accept%20offer%20of%20admission\nChe
+ cked December 27\, 2026. Date 5064.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/berkeley
+URL:https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/#:~:t
+ ext=First%2Dyear%20deadline%20to%20accept%20offer%20of%20admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

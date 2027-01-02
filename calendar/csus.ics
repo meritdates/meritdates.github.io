@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Sacramento
+NAME:Merit Dates: California State University\, Sacramento
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5400@20270114.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:EOP Biographical Questions (Educational Opportunity Program)\, Cali
+ fornia State University\, Sacramento
+DESCRIPTION:CA/AB-540 1st-gen\, SAI $1\,500 or below\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “EOP applicants must respond to th
+ eir EOP Biographical Questions via the Cal-State Apply before January 15\,
+  2027.”\nRead it on the college's page: https://www.csus.edu/student-aff
+ airs/centers-programs/educational-opportunity-program/eligibility-criteria
+ .html#:~:text=EOP%20applicants%20must%20respond%20to%20their%20EOP%20Biogr
+ aphical%20Questions%20via%20the%20Cal%2DState%20Apply%20before%20January%2
+ 015%2C%202027.\nChecked December 27\, 2026. Date 5400.\nThis is a copy fro
+ m Merit Dates and doesn't change by itself. Always confirm with the colleg
+ e.\nMerit Dates: https://meritdates.github.io/colleges/csus
+URL:https://www.csus.edu/student-affairs/centers-programs/educational-oppor
+ tunity-program/eligibility-criteria.html#:~:text=EOP%20applicants%20must%2
+ 0respond%20to%20their%20EOP%20Biographical%20Questions%20via%20the%20Cal%2
+ DState%20Apply%20before%20January%2015%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5397@20270115.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application (priority)\, California State University\, Sa
+ cramento
+DESCRIPTION:All first-year students\nThe college's words: “Start applying
+  for the Fall 2027 semester between August 1\, 2026 - January 15\, 2027 (P
+ riority Deadline)”\nRead it on the college's page: https://www.csus.edu/
+ apply/admissions/application-process/freshman-process.html#:~:text=Start%2
+ 0applying%20for%20the%20Fall%202027%20semester%20between%20August%201%2C%2
+ 02026%20%2D%20January%2015%2C%202027%20(Priority%20Deadline)\nChecked Dece
+ mber 27\, 2026. Date 5397.\nThis is a copy from Merit Dates and doesn't ch
+ ange by itself. Always confirm with the college.\nMerit Dates: https://mer
+ itdates.github.io/colleges/csus
+URL:https://www.csus.edu/apply/admissions/application-process/freshman-proc
+ ess.html#:~:text=Start%20applying%20for%20the%20Fall%202027%20semester%20b
+ etween%20August%201%2C%202026%20%2D%20January%2015%2C%202027%20(Priority%2
+ 0Deadline)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5401@20270130.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Letters of recommendation (Educational Opportunity Program)\, Calif
+ ornia State University\, Sacramento
+DESCRIPTION:CA/AB-540 1st-gen\, SAI $1\,500 or below\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “EOP applicants must verify the tw
+ o electronic EOP Letters of Recommendation are submitted via Cal-State App
+ ly before January 31\, 2027.”\nRead it on the college's page: https://ww
+ w.csus.edu/student-affairs/centers-programs/educational-opportunity-progra
+ m/eligibility-criteria.html#:~:text=EOP%20applicants%20must%20verify%20the
+ %20two%20electronic%20EOP%20Letters%20of%20Recommendation%20are%20submitte
+ d%20via%20Cal%2DState%20Apply%20before%20January%2031%2C%202027.\nChecked 
+ December 27\, 2026. Date 5401.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/csus
+URL:https://www.csus.edu/student-affairs/centers-programs/educational-oppor
+ tunity-program/eligibility-criteria.html#:~:text=EOP%20applicants%20must%2
+ 0verify%20the%20two%20electronic%20EOP%20Letters%20of%20Recommendation%20a
+ re%20submitted%20via%20Cal%2DState%20Apply%20before%20January%2031%2C%2020
+ 27.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5407@20270301.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Educa
+ tional Opportunity Program)\, California State University\, Sacramento
+DESCRIPTION:CA/AB-540 1st-gen\, SAI $1\,500 or below\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “Applicant must submit the 2027-20
+ 28 FAFSA and/or California Dream Act Application between October 1 to Marc
+ h 1 to our campus.”\nRead it on the college's page: https://www.csus.edu
+ /student-affairs/centers-programs/educational-opportunity-program/eligibil
+ ity-criteria.html#:~:text=Applicant%20must%20submit%20the%202027%2D2028%20
+ FAFSA%20and%2For%20California%20Dream%20Act%20Application%20between%20Octo
+ ber%201%20to%20March%201%20to%20our%20campus.\nChecked December 27\, 2026.
+  Date 5407.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/csus
+URL:https://www.csus.edu/student-affairs/centers-programs/educational-oppor
+ tunity-program/eligibility-criteria.html#:~:text=Applicant%20must%20submit
+ %20the%202027%2D2028%20FAFSA%20and%2For%20California%20Dream%20Act%20Appli
+ cation%20between%20October%201%20to%20March%201%20to%20our%20campus.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5402@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Scholarship application (Sac State Scholarships and 1 more)\, Calif
+ ornia State University\, Sacramento
+DESCRIPTION:All first-year students\nFor: Sac State Scholarships\, GE Honor
+ s Scholarships\nThe college's words: “Application closes March 2\, 2027
+ ”\nRead it on the college's page: https://www.csus.edu/apply/financial-a
+ id-scholarships/_internal/_documents/2026-2027-fa-dates-and-deadlines.pdf#
+ :~:text=Application%20closes%20March%202%2C%202027\nChecked December 27\, 
+ 2026. Date 5402.\nThis is a copy from Merit Dates and doesn't change by it
+ self. Always confirm with the college.\nMerit Dates: https://meritdates.gi
+ thub.io/colleges/csus
+URL:https://www.csus.edu/apply/financial-aid-scholarships/_internal/_docume
+ nts/2026-2027-fa-dates-and-deadlines.pdf#:~:text=Application%20closes%20Ma
+ rch%202%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5404@20270401.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:No year given: GE Honors Program application and honors materials\,
+  California State University\, Sacramento
+DESCRIPTION:All first-year students\nThe college's words: “3) Complete th
+ e GE Honors Application on our website to be considered for the program. S
+ pots fill quickly so apply early and before the April 1st deadline!”\nRe
+ ad it on the college's page: https://www.csus.edu/undergraduate-studies/ho
+ nors-program/apply.html#:~:text=3)%20Complete%20the%20GE%20Honors%20Applic
+ ation%20on%20our%20website%20to%20be%20considered%20for%20the%20program.%2
+ 0Spots%20fill%20quickly%20so%20apply%20early%20and%20before%20the%20April%
+ 201st%20deadline!\nChecked December 27\, 2026. Date 5404.\nThis is a copy 
+ from Merit Dates and doesn't change by itself. Always confirm with the col
+ lege.\nMerit Dates: https://meritdates.github.io/colleges/csus
+URL:https://www.csus.edu/undergraduate-studies/honors-program/apply.html#:~
+ :text=3)%20Complete%20the%20GE%20Honors%20Application%20on%20our%20website
+ %20to%20be%20considered%20for%20the%20program.%20Spots%20fill%20quickly%20
+ so%20apply%20early%20and%20before%20the%20April%201st%20deadline!
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5408@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, Sacramento
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Failure to complete the ITE by the deadline may result in your appli
+ cation being withdrawn from consideration.”\nThe college's words: “Sub
+ mit your Intent to Enroll (ITE). Failure to complete the ITE by the deadli
+ ne may result in your application being withdrawn from consideration. | De
+ adline: May 1\, 2027”\nRead it on the college's page: https://www.csus.e
+ du/apply/admissions/application-process/first-year-checklist.html#:~:text=
+ Submit%20your%20Intent%20to%20Enroll%20(ITE).%20Failure%20to%20complete%20
+ the%20ITE%20by%20the%20deadline%20may%20result%20in%20your%20application%2
+ 0being%20withdrawn%20from%20consideration.\nChecked December 27\, 2026. Da
+ te 5408.\nThis is a copy from Merit Dates and doesn't change by itself. Al
+ ways confirm with the college.\nMerit Dates: https://meritdates.github.io/
+ colleges/csus
+URL:https://www.csus.edu/apply/admissions/application-process/first-year-ch
+ ecklist.html#:~:text=Submit%20your%20Intent%20to%20Enroll%20(ITE).%20Failu
+ re%20to%20complete%20the%20ITE%20by%20the%20deadline%20may%20result%20in%2
+ 0your%20application%20being%20withdrawn%20from%20consideration.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5405@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Accept your honors place (GE Honors Program)\, California State Uni
+ versity\, Sacramento
+DESCRIPTION:Admitted GE Honors students\nFor: GE Honors Program\nThe colleg
+ e's words: “4) Confirm your acceptance with both the GE Honors Program A
+ ND Sacramento State. These are two separate steps so make sure both are co
+ mpleted. | Deadline: May 1st\, 2027”\nRead it on the college's page: htt
+ ps://www.csus.edu/undergraduate-studies/honors-program/apply.html#:~:text=
+ 4)%20Confirm%20your%20acceptance%20with%20both%20the%20GE%20Honors%20Progr
+ am%20AND%20Sacramento%20State.%20These%20are%20two%20separate%20steps%20so
+ %20make%20sure%20both%20are%20completed.\nChecked December 27\, 2026. Date
+  5405.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/csus
+URL:https://www.csus.edu/undergraduate-studies/honors-program/apply.html#:~
+ :text=4)%20Confirm%20your%20acceptance%20with%20both%20the%20GE%20Honors%2
+ 0Program%20AND%20Sacramento%20State.%20These%20are%20two%20separate%20step
+ s%20so%20make%20sure%20both%20are%20completed.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Southern California Institute of Architecture
+NAME:Merit Dates: Southern California Institute of Architecture
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5792@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application and admission materials for scholarships (pri
+ ority) (Admissions Merit-Based Scholarships and 1 more)\, Southern Califor
+ nia Institute of Architecture
+DESCRIPTION:Need-based only for domestic students\nFor: Admissions Merit-Ba
+ sed Scholarships\, Admissions Need-Based Scholarships\nWhy it matters\, in
+  the college's words: “All applicants who submit a completed application
+  by the priority deadline\, will be considered for an Admissions Scholarsh
+ ip.”\nThe college's words: “Priority Deadline: January 15\, 2027”\nR
+ ead it on the college's page: https://www.sciarc.edu/admissions/apply/unde
+ rgraduate-programs/first-year-applicants#:~:text=Priority%20Deadline%3A%20
+ January%2015%2C%202027\nChecked December 28\, 2026. Date 5792.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/sciarc
+URL:https://www.sciarc.edu/admissions/apply/undergraduate-programs/first-ye
+ ar-applicants#:~:text=Priority%20Deadline%3A%20January%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5790@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application and admission materials (priority)\, Southern
+  California Institute of Architecture
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Applications received after the priority deadline will be considered
+  on a case-by-case basis as space permits.”\nThe college's words: “Pri
+ ority Deadline: January 15\, 2027”\nRead it on the college's page: https
+ ://www.sciarc.edu/admissions/apply/undergraduate-programs/first-year-appli
+ cants#:~:text=Priority%20Deadline%3A%20January%2015%2C%202027\nChecked Dec
+ ember 28\, 2026. Date 5790.\nThis is a copy from Merit Dates and doesn't c
+ hange by itself. Always confirm with the college.\nMerit Dates: https://me
+ ritdates.github.io/colleges/sciarc
+URL:https://www.sciarc.edu/admissions/apply/undergraduate-programs/first-ye
+ ar-applicants#:~:text=Priority%20Deadline%3A%20January%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5793@20270125.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Higher Education Access Scholarship application (domestic students 
+ facing barriers)\, Southern California Institute of Architecture
+DESCRIPTION:Domestic students facing barriers\nThe college's words: “Firs
+ t-year and Graduate applicants: January 25\, 2027”\nRead it on the colle
+ ge's page: https://www.sciarc.edu/admissions/financial-aid/scholarships/hi
+ gher-education-access-scholarship/higher-education-access#:~:text=First%2D
+ year%20and%20Graduate%20applicants%3A%20January%2025%2C%202027\nChecked De
+ cember 28\, 2026. Date 5793.\nThis is a copy from Merit Dates and doesn't 
+ change by itself. Always confirm with the college.\nMerit Dates: https://m
+ eritdates.github.io/colleges/sciarc
+URL:https://www.sciarc.edu/admissions/financial-aid/scholarships/higher-edu
+ cation-access-scholarship/higher-education-access#:~:text=First%2Dyear%20a
+ nd%20Graduate%20applicants%3A%20January%2025%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5796@20270208.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:FAFSA for financial aid (Higher Education Access Scholarship)\, Sou
+ thern California Institute of Architecture
+DESCRIPTION:Domestic students facing barriers\nFor: Higher Education Access
+  Scholarship\nWhy it matters\, in the college's words: “Applications wit
+ hout a completed FAFSA will not be reviewed.”\nThe college's words: “F
+ irst-year and Graduate applicants: February 8\, 2027”\nRead it on the co
+ llege's page: https://www.sciarc.edu/admissions/financial-aid/scholarships
+ /higher-education-access-scholarship/higher-education-access#:~:text=First
+ %2Dyear%20and%20Graduate%20applicants%3A%20February%208%2C%202027\nChecked
+  December 28\, 2026. Date 5796.\nThis is a copy from Merit Dates and doesn
+ 't change by itself. Always confirm with the college.\nMerit Dates: https:
+ //meritdates.github.io/colleges/sciarc
+URL:https://www.sciarc.edu/admissions/financial-aid/scholarships/higher-edu
+ cation-access-scholarship/higher-education-access#:~:text=First%2Dyear%20a
+ nd%20Graduate%20applicants%3A%20February%208%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5797@20270223.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:No year given: FAFSA for financial aid (priority) (Federal Suppleme
+ ntal Educational Opportunity Grant)\, Southern California Institute of Arc
+ hitecture
+DESCRIPTION:Pell Grant students with greatest need\nFor: Federal Supplement
+ al Educational Opportunity Grant\nWhy it matters\, in the college's words:
+  “First priority is given to students with the lowest Expected Family Co
+ ntributions (EFCs) who receive a Pell Grant and who apply by February 23
+ ”\nThe college's words: “First priority is given to students with the 
+ lowest Expected Family Contributions (EFCs) who receive a Pell Grant and w
+ ho apply by February 23 (priority application filing deadline).”\nRead i
+ t on the college's page: https://www.sciarc.edu/admissions/financial-aid/f
+ ederal-student-aid#:~:text=First%20priority%20is%20given%20to%20students%2
+ 0with%20the%20lowest%20Expected%20Family%20Contributions%20(EFCs)%20who%20
+ receive%20a%20Pell%20Grant%20and%20who%20apply%20by%20February%2023%20(pri
+ ority%20application%20filing%20deadline).\nChecked December 28\, 2026. Dat
+ e 5797.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/sciarc
+URL:https://www.sciarc.edu/admissions/financial-aid/federal-student-aid#:~:
+ text=First%20priority%20is%20given%20to%20students%20with%20the%20lowest%2
+ 0Expected%20Family%20Contributions%20(EFCs)%20who%20receive%20a%20Pell%20G
+ rant%20and%20who%20apply%20by%20February%2023%20(priority%20application%20
+ filing%20deadline).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5799@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, Southern California Institute of Architecture
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “To be considered for a Cal Grant award\, you must c
+ omplete both of these requirements”\nThe college's words: “Cal Grant 2
+ 027-2028 Application window Opens October 1\, 2026\, and closes March 2\, 
+ 2027.”\nRead it on the college's page: https://my.sciarc.edu/ICS/Financi
+ al_Aid/#:~:text=Cal%20Grant%202027%2D2028%20Application%20window%20Opens%2
+ 0October%201%2C%202026%2C%20and%20closes%20March%202%2C%202027.\nChecked D
+ ecember 28\, 2026. Date 5799.\nThis is a copy from Merit Dates and doesn't
+  change by itself. Always confirm with the college.\nMerit Dates: https://
+ meritdates.github.io/colleges/sciarc
+URL:https://my.sciarc.edu/ICS/Financial_Aid/#:~:text=Cal%20Grant%202027%2D2
+ 028%20Application%20window%20Opens%20October%201%2C%202026%2C%20and%20clos
+ es%20March%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5798@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Cal G
+ rant)\, Southern California Institute of Architecture
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grant\nWhy i
+ t matters\, in the college's words: “they must submit a FAFSA by the Mar
+ ch 2 Cal Grant Deadline to be eligible for the most opportunities”\nThe 
+ college's words: “Cal Grant 2027-2028 Application window Opens October 1
+ \, 2026\, and closes March 2\, 2027.”\nRead it on the college's page: ht
+ tps://my.sciarc.edu/ICS/Financial_Aid/#:~:text=Cal%20Grant%202027%2D2028%2
+ 0Application%20window%20Opens%20October%201%2C%202026%2C%20and%20closes%20
+ March%202%2C%202027.\nChecked December 28\, 2026. Date 5798.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/sciarc
+URL:https://my.sciarc.edu/ICS/Financial_Aid/#:~:text=Cal%20Grant%202027%2D2
+ 028%20Application%20window%20Opens%20October%201%2C%202026%2C%20and%20clos
+ es%20March%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

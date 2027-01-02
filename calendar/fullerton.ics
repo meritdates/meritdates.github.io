@@ -1,0 +1,236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Fullerton
+NAME:Merit Dates: California State University\, Fullerton
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5340@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application (priority)\, California State University\, Fu
+ llerton
+DESCRIPTION:All first-year students\nThe college's words: “First-time\, F
+ irst Year (Freshman) Application Deadline | November 30\, 2026”\nRead it
+  on the college's page: https://www.fullerton.edu/titan-hub/key-dates-and-
+ deadlines/index.html#:~:text=First%2Dtime%2C%20First%20Year%20(Freshman)%2
+ 0Application%20Deadline\nChecked December 28\, 2026. Date 5340.\nThis is a
+  copy from Merit Dates and doesn't change by itself. Always confirm with t
+ he college.\nMerit Dates: https://meritdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/titan-hub/key-dates-and-deadlines/index.html#
+ :~:text=First%2Dtime%2C%20First%20Year%20(Freshman)%20Application%20Deadli
+ ne
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5345@20261201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:No year given: Supplemental application and admission materials (BF
+ A Design & Technical Theatre)\, California State University\, Fullerton
+DESCRIPTION:Design & Tech Theatre BFA majors\nFor: BFA Design & Technical T
+ heatre\nNotice from the college: “though that is a soft deadline”\nThe
+  college's words: “Applications close: December 1st\, though that is a s
+ oft deadline”\nRead it on the college's page: https://www.fullerton.edu/
+ arts/theatre/students/audition-requirements.html#:~:text=Applications%20cl
+ ose%3A%20December%201st%2C%20though%20that%20is%20a%20soft%20deadline\nChe
+ cked December 28\, 2026. Date 5345.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/arts/theatre/students/audition-requirements.h
+ tml#:~:text=Applications%20close%3A%20December%201st%2C%20though%20that%20
+ is%20a%20soft%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5342@20270110-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Composition portfolio (Bachelor of Music in Composition)\, Californ
+ ia State University\, Fullerton\, until 11:59 p.m. Pacific time
+DESCRIPTION:Music Composition majors\nFor: Bachelor of Music in Composition
+ \nThe college's words: “Portfolio Submission Applications will be emaile
+ d to you. … Closes: January 10\, 2027 (11:59 p.m.)”\nRead it on the co
+ llege's page: https://www.fullerton.edu/arts/music/students/auditions/inde
+ x.html#:~:text=Portfolio%20Submission%20Applications%20will%20be%20emailed
+ %20to%20you.\nChecked December 28\, 2026. Date 5342.\nThis is a copy from 
+ Merit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/arts/music/students/auditions/index.html#:~:t
+ ext=Portfolio%20Submission%20Applications%20will%20be%20emailed%20to%20you
+ .
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5343@20270128-1700.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Audition registration (School of Music\, Woodwinds\, Voice\, String
+ s\, Percussion\, Brass)\, California State University\, Fullerton\, until 
+ 5 PM Pacific time
+DESCRIPTION:Music majors (Jan. 30-31 auditions)\nFor: School of Music (Wood
+ winds\, Voice\, Strings\, Percussion\, Brass)\nThe college's words: “For
+  audition dates Jan. 30 and 31\, registration ends January 28\, 2027 at 5 
+ PM”\nRead it on the college's page: https://www.fullerton.edu/arts/music
+ /students/auditions/index.html#:~:text=For%20audition%20dates%20Jan.%2030%
+ 20and%2031%2C%20registration%20ends%20January%2028%2C%202027%20at%205%20PM
+ \nChecked December 28\, 2026. Date 5343.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/arts/music/students/auditions/index.html#:~:t
+ ext=For%20audition%20dates%20Jan.%2030%20and%2031%2C%20registration%20ends
+ %20January%2028%2C%202027%20at%205%20PM
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5344@20270204-1700.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Audition registration (School of Music\, Voice\, Jazz\, Percussion)
+ \, California State University\, Fullerton\, until 5 PM Pacific time
+DESCRIPTION:Music majors (Feb. 6-7 auditions)\nFor: School of Music (Voice
+ \, Jazz\, Percussion)\nThe college's words: “For audition dates Feb. 6 a
+ nd 7\, registration ends February 4\, 2027 at 5 PM”\nRead it on the coll
+ ege's page: https://www.fullerton.edu/arts/music/students/auditions/index.
+ html#:~:text=For%20audition%20dates%20Feb.%206%20and%207%2C%20registration
+ %20ends%20February%204%2C%202027%20at%205%20PM\nChecked December 28\, 2026
+ . Date 5344.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/fullerton
+URL:https://www.fullerton.edu/arts/music/students/auditions/index.html#:~:t
+ ext=For%20audition%20dates%20Feb.%206%20and%207%2C%20registration%20ends%2
+ 0February%204%2C%202027%20at%205%20PM
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5341@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Transcripts (selected students only)\, California State University
+ \, Fullerton
+DESCRIPTION:Selected students only\nThe college's words: “02/15/2027 | De
+ adline to submit Official Initial Transcripts (selected students only)”
+ \nRead it on the college's page: https://admissions.fullerton.edu/deadline
+ s/#:~:text=Deadline%20to%20submit%20Official%20Initial%20Transcripts%20(se
+ lected%20students%20only)\nChecked December 28\, 2026. Date 5341.\nThis is
+  a copy from Merit Dates and doesn't change by itself. Always confirm with
+  the college.\nMerit Dates: https://meritdates.github.io/colleges/fullerto
+ n
+URL:https://admissions.fullerton.edu/deadlines/#:~:text=Deadline%20to%20sub
+ mit%20Official%20Initial%20Transcripts%20(selected%20students%20only)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5346@20270228.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:President's Scholars Program application (CA freshmen\, 3.75+ GPA\,
+  CSUF applicants)\, California State University\, Fullerton
+DESCRIPTION:CA freshmen\, 3.75+ GPA\, CSUF applicants\nThe college's words:
+  “Application Closes: February 28th\, 2027”\nRead it on the college's 
+ page: https://www.fullerton.edu/scholars/programs/presidents-scholars.html
+ #:~:text=Application%20Closes%3A%20February%2028th%2C%202027\nChecked Dece
+ mber 28\, 2026. Date 5346.\nThis is a copy from Merit Dates and doesn't ch
+ ange by itself. Always confirm with the college.\nMerit Dates: https://mer
+ itdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/scholars/programs/presidents-scholars.html#:~
+ :text=Application%20Closes%3A%20February%2028th%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5347@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Titan Scholarship Application application (priority)\, California S
+ tate University\, Fullerton
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “to be considered for Fall 2027 scholarships”\nThe college's words:
+  “March 1\, 2027 – Priority deadline to be considered for Fall 2027 sc
+ holarships”\nRead it on the college's page: https://www.fullerton.edu/sc
+ holarships/scholarship-process/scholarship-application.html#:~:text=March%
+ 201%2C%202027%20%E2%80%93%20Priority%20deadline%20to%20be%20considered%20f
+ or%20Fall%202027%20scholarships\nChecked December 28\, 2026. Date 5347.\nT
+ his is a copy from Merit Dates and doesn't change by itself. Always confir
+ m with the college.\nMerit Dates: https://meritdates.github.io/colleges/fu
+ llerton
+URL:https://www.fullerton.edu/scholarships/scholarship-process/scholarship-
+ application.html#:~:text=March%201%2C%202027%20%E2%80%93%20Priority%20dead
+ line%20to%20be%20considered%20for%20Fall%202027%20scholarships
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5351@20270302-2200.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, California State University\, Fullerton\, until 10 p.m. Pacific tim
+ e
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you submit your application after this day\, you will not be elig
+ ible for CSUF or California state financial aid\, but you may still be eli
+ gible for federal grants\, loans\, or other scholarships.”\nThe college'
+ s words: “Priority Application Deadline / Applications must be submitted
+  by 10 p.m. If you submit your application after this day\, you will not b
+ e eligible for CSUF or California state financial aid\, but you may still 
+ be eligible for federal grants\, loans\, or other scholarships. | March 2
+ \, 2027”\nRead it on the college's page: https://www.fullerton.edu/titan
+ -hub/key-dates-and-deadlines/index.html#:~:text=Applications%20must%20be%2
+ 0submitted%20by%2010%20p.m.%20If%20you%20submit%20your%20application%20aft
+ er%20this%20day%2C%20you%20will%20not%20be%20eligible%20for%20CSUF%20or%20
+ California%20state%20financial%20aid%2C%20but%20you%20may%20still%20be%20e
+ ligible%20for%20federal%20grants%2C%20loans%2C%20or%20other%20scholarships
+ .\nChecked December 28\, 2026. Date 5351.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/fullerton
+URL:https://www.fullerton.edu/titan-hub/key-dates-and-deadlines/index.html#
+ :~:text=Applications%20must%20be%20submitted%20by%2010%20p.m.%20If%20you%2
+ 0submit%20your%20application%20after%20this%20day%2C%20you%20will%20not%20
+ be%20eligible%20for%20CSUF%20or%20California%20state%20financial%20aid%2C%
+ 20but%20you%20may%20still%20be%20eligible%20for%20federal%20grants%2C%20lo
+ ans%2C%20or%20other%20scholarships.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5352@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, Fullerton
+DESCRIPTION:All first-year students\nThe college's words: “First-time\, F
+ irst Year Intent to Enroll Deadline - Accept Admission | May 1\, 2027”\n
+ Read it on the college's page: https://www.fullerton.edu/titan-hub/key-dat
+ es-and-deadlines/index.html#:~:text=First%2Dtime%2C%20First%20Year%20Inten
+ t%20to%20Enroll%20Deadline%20%2D%20Accept%20Admission\nChecked December 28
+ \, 2026. Date 5352.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/fullerton
+URL:https://www.fullerton.edu/titan-hub/key-dates-and-deadlines/index.html#
+ :~:text=First%2Dtime%2C%20First%20Year%20Intent%20to%20Enroll%20Deadline%2
+ 0%2D%20Accept%20Admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

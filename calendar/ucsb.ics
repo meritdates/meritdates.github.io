@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, Santa Barbara
+NAME:Merit Dates: University of California\, Santa Barbara
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5129@20261129.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:No year given: Prescreen (Bachelor of Music in Voice)\, University 
+ of California\, Santa Barbara
+DESCRIPTION:Voice majors\nFor: Bachelor of Music in Voice\nThe college's wo
+ rds: “Voice- Prescreen is required\, due November 29th.”\nRead it on t
+ he college's page: https://music.ucsb.edu/apply/undergraduate/bachelor-mus
+ ic/fall-entrance-audition-information#:~:text=Voice%2D%20Prescreen%20is%20
+ required%2C%20due%20November%2029th.\nChecked December 27\, 2026. Date 512
+ 9.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/ucsb
+URL:https://music.ucsb.edu/apply/undergraduate/bachelor-music/fall-entrance
+ -audition-information#:~:text=Voice%2D%20Prescreen%20is%20required%2C%20du
+ e%20November%2029th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5074@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (Yardi Scholars for Environm
+ ental Justice)\, University of California\, Santa Barbara
+DESCRIPTION:CA resident/AB 540\, first-generation\nFor: Yardi Scholars for 
+ Environmental Justice\nNotice from the college: “The UC application is c
+ urrently closed for first-year freshmen and transfer applicants.”\nThe c
+ ollege's words: “October 1 - November 30: Submit your fall 2027 UC Appli
+ cation”\nRead it on the college's page: https://admissions.sa.ucsb.edu/d
+ eadlines#:~:text=October%201%20%2D%20November%2030%3A%20Submit%20your%20fa
+ ll%202027%20UC%20Application\nChecked December 27\, 2026. Date 5074.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/ucsb
+URL:https://admissions.sa.ucsb.edu/deadlines#:~:text=October%201%20%2D%20No
+ vember%2030%3A%20Submit%20your%20fall%202027%20UC%20Application
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5073@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, Santa Barbara
+DESCRIPTION:All first-year students\nNotice from the college: “The UC app
+ lication is currently closed for first-year freshmen and transfer applican
+ ts.”\nThe college's words: “October 1 - November 30: Submit your fall 
+ 2027 UC Application”\nRead it on the college's page: https://admissions.
+ sa.ucsb.edu/deadlines#:~:text=October%201%20%2D%20November%2030%3A%20Submi
+ t%20your%20fall%202027%20UC%20Application\nChecked December 27\, 2026. Dat
+ e 5073.\nThis is a copy from Merit Dates and doesn't change by itself. Alw
+ ays confirm with the college.\nMerit Dates: https://meritdates.github.io/c
+ olleges/ucsb
+URL:https://admissions.sa.ucsb.edu/deadlines#:~:text=October%201%20%2D%20No
+ vember%2030%3A%20Submit%20your%20fall%202027%20UC%20Application
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5130@20261204.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:No year given: Prescreen (Bachelor of Music in Piano)\, University 
+ of California\, Santa Barbara
+DESCRIPTION:Piano majors\nFor: Bachelor of Music in Piano\nThe college's wo
+ rds: “Piano– Prescreen is required\, due December 4th.”\nRead it on 
+ the college's page: https://music.ucsb.edu/apply/undergraduate/bachelor-mu
+ sic/fall-entrance-audition-information#:~:text=Piano%E2%80%93%20Prescreen%
+ 20is%20required%2C%20due%20December%204th.\nChecked December 27\, 2026. Da
+ te 5130.\nThis is a copy from Merit Dates and doesn't change by itself. Al
+ ways confirm with the college.\nMerit Dates: https://meritdates.github.io/
+ colleges/ucsb
+URL:https://music.ucsb.edu/apply/undergraduate/bachelor-music/fall-entrance
+ -audition-information#:~:text=Piano%E2%80%93%20Prescreen%20is%20required%2
+ C%20due%20December%204th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5141@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:CCS Application and admission materials (priority) (College of Crea
+ tive Studies\, CCS majors except Physics\, Mathematics)\, University of Ca
+ lifornia\, Santa Barbara
+DESCRIPTION:CCS majors except Physics\, Mathematics\nFor: College of Creati
+ ve Studies (Art\, Biology\, Chemistry & Biochemistry\, Computer Science\, 
+ Marine Science\, Music Composition\, Writing & Literature)\nThe college's 
+ words: “Priority deadline for most CCS majors for Fall 2027 is January 5
+ \, 2027.”\nRead it on the college's page: https://ccs.ucsb.edu/apply#:~:
+ text=Priority%20deadline%20for%20most%20CCS%20majors%20for%20Fall%202027%2
+ 0is%20January%205%2C%202027.\nChecked December 27\, 2026. Date 5141.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/ucsb
+URL:https://ccs.ucsb.edu/apply#:~:text=Priority%20deadline%20for%20most%20C
+ CS%20majors%20for%20Fall%202027%20is%20January%205%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5142@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Video audition (Dance BA and 1 more)\, University of California\, S
+ anta Barbara
+DESCRIPTION:Dance majors who can't come in person\nFor: Dance BA\, Dance BF
+ A\nThe college's words: “Accepted until January 5\, 2027”\nRead it on 
+ the college's page: https://www.theaterdance.ucsb.edu/apply/dance-audition
+ s#:~:text=Accepted%20until%20January%205%2C%202027\nChecked December 27\, 
+ 2026. Date 5142.\nThis is a copy from Merit Dates and doesn't change by it
+ self. Always confirm with the college.\nMerit Dates: https://meritdates.gi
+ thub.io/colleges/ucsb
+URL:https://www.theaterdance.ucsb.edu/apply/dance-auditions#:~:text=Accepte
+ d%20until%20January%205%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5133@20270108.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:No year given: Portfolio (Bachelor of Music in Composition)\, Unive
+ rsity of California\, Santa Barbara
+DESCRIPTION:Music Composition majors\nFor: Bachelor of Music in Composition
+ \nThe college's words: “Composition– Portfolio due January 8th.”\nRe
+ ad it on the college's page: https://music.ucsb.edu/apply/undergraduate/ba
+ chelor-music/fall-entrance-audition-information#:~:text=Composition%E2%80%
+ 93%20Portfolio%20due%20January%208th.\nChecked December 27\, 2026. Date 51
+ 33.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/ucsb
+URL:https://music.ucsb.edu/apply/undergraduate/bachelor-music/fall-entrance
+ -audition-information#:~:text=Composition%E2%80%93%20Portfolio%20due%20Jan
+ uary%208th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5134@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Audition form and prerecorded audition (Bachelor of 
+ Music\, all instruments except voice and piano)\, University of California
+ \, Santa Barbara
+DESCRIPTION:BM instruments except voice and piano\nFor: Bachelor of Music (
+ all instruments except voice and piano)\nWhy it matters\, in the college's
+  words: “If you missed this deadline\, submit the form as soon as possib
+ le and we will try to evaluate your application.”\nThe college's words: 
+ “All forms and prerecorded auditions submitted in lieu of a live auditio
+ n are due January 10.”\nRead it on the college's page: https://music.ucs
+ b.edu/apply/undergraduate/bachelor-music/fall-entrance-audition-informatio
+ n#:~:text=All%20forms%20and%20prerecorded%20auditions%20submitted%20in%20l
+ ieu%20of%20a%20live%20audition%20are%20due%20January%2010.\nChecked Decemb
+ er 27\, 2026. Date 5134.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/ucsb
+URL:https://music.ucsb.edu/apply/undergraduate/bachelor-music/fall-entrance
+ -audition-information#:~:text=All%20forms%20and%20prerecorded%20auditions%
+ 20submitted%20in%20lieu%20of%20a%20live%20audition%20are%20due%20January%2
+ 010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5136@20270121.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:No year given: CCS Application and admission materials (priority) (
+ College of Creative Studies\, Physics)\, University of California\, Santa 
+ Barbara
+DESCRIPTION:CCS Physics majors\nFor: College of Creative Studies (Physics)
+ \nNotice from the college: “Applications for the Physics program priorit
+ y deadline is extended to January 21.”\nThe college's words: “Applicat
+ ions for the Physics program priority deadline is extended to January 21.
+ ”\nRead it on the college's page: https://ccs.ucsb.edu/apply#:~:text=App
+ lications%20for%20the%20Physics%20program%20priority%20deadline%20is%20ext
+ ended%20to%20January%2021.\nChecked December 27\, 2026. Date 5136.\nThis i
+ s a copy from Merit Dates and doesn't change by itself. Always confirm wit
+ h the college.\nMerit Dates: https://meritdates.github.io/colleges/ucsb
+URL:https://ccs.ucsb.edu/apply#:~:text=Applications%20for%20the%20Physics%2
+ 0program%20priority%20deadline%20is%20extended%20to%20January%2021.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5137@20270130-1200.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:No year given: CCS Application and admission materials (priority) (
+ College of Creative Studies\, Mathematics)\, University of California\, Sa
+ nta Barbara\, until Noon Pacific time
+DESCRIPTION:CCS Mathematics majors\nFor: College of Creative Studies (Mathe
+ matics)\nNotice from the college: “Applications for the Mathematics prog
+ ram priority deadline is extended to January 30 @ Noon.”\nThe college's 
+ words: “Applications for the Mathematics program priority deadline is ex
+ tended to January 30 @ Noon.”\nRead it on the college's page: https://cc
+ s.ucsb.edu/apply#:~:text=Applications%20for%20the%20Mathematics%20program%
+ 20priority%20deadline%20is%20extended%20to%20January%2030%20%40%20Noon.\nC
+ hecked December 27\, 2026. Date 5137.\nThis is a copy from Merit Dates and
+  doesn't change by itself. Always confirm with the college.\nMerit Dates: 
+ https://meritdates.github.io/colleges/ucsb
+URL:https://ccs.ucsb.edu/apply#:~:text=Applications%20for%20the%20Mathemati
+ cs%20program%20priority%20deadline%20is%20extended%20to%20January%2030%20%
+ 40%20Noon.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5139@20270220-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Yardi Scholars for Environmental Justice application and transcript
+ s (CA resident/AB 540\, first-generation)\, University of California\, San
+ ta Barbara\, until 11:59 PM Pacific time
+DESCRIPTION:CA resident/AB 540\, first-generation\nThe college's words: “
+ The application for the 2027-2028 school year is now open until February 2
+ 0\, 2027.”\nRead it on the college's page: https://yardischolarsej.ucsb.
+ edu/application#:~:text=The%20application%20for%20the%202027%2D2028%20scho
+ ol%20year%20is%20now%20open%20until%20February%2020%2C%202027.\nChecked De
+ cember 27\, 2026. Date 5139.\nThis is a copy from Merit Dates and doesn't 
+ change by itself. Always confirm with the college.\nMerit Dates: https://m
+ eritdates.github.io/colleges/ucsb
+URL:https://yardischolarsej.ucsb.edu/application#:~:text=The%20application%
+ 20for%20the%202027%2D2028%20school%20year%20is%20now%20open%20until%20Febr
+ uary%2020%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5156@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for scholarships (priori
+ ty) (Promise Scholars)\, University of California\, Santa Barbara
+DESCRIPTION:CA residents/AB 540\, Cal and Pell Grant\nFor: Promise Scholars
+ \nWhy it matters\, in the college's words: “The Promise Scholar program 
+ offers $125\,000 in grants and scholarships (including Pell Grant and Cal 
+ Grant) to first-year students over four years”\nThe college's words: “
+ Students must file a FAFSA or California Dream Act Application by the prio
+ rity deadline each academic year (March 2nd).”\nRead it on the college's
+  page: https://promisescholars.sa.ucsb.edu/about#:~:text=Students%20must%2
+ 0file%20a%20FAFSA%20or%20California%20Dream%20Act%20Application%20by%20the
+ %20priority%20deadline%20each%20academic%20year%20(March%202nd).\nChecked 
+ December 27\, 2026. Date 5156.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/ucsb
+URL:https://promisescholars.sa.ucsb.edu/about#:~:text=Students%20must%20fil
+ e%20a%20FAFSA%20or%20California%20Dream%20Act%20Application%20by%20the%20p
+ riority%20deadline%20each%20academic%20year%20(March%202nd).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5155@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA for scholarships (priority) (Domestic Nonresident Scholarship
+ )\, University of California\, Santa Barbara
+DESCRIPTION:Domestic nonresidents\nFor: Domestic Nonresident Scholarship\nW
+ hy it matters\, in the college's words: “selected students entering as f
+ reshmen are awarded up to $15\,000 per year for up to four years.”\nThe 
+ college's words: “Admitted nonresident students are required to submit a
+  FAFSA application to UCSB by the priority deadline (March 2\, 2027).”\n
+ Read it on the college's page: https://www.finaid.ucsb.edu/types-aid/schol
+ arship-awards/domestic-nonresident-scholarship#:~:text=Admitted%20nonresid
+ ent%20students%20are%20required%20to%20submit%20a%20FAFSA%20application%20
+ to%20UCSB%20by%20the%20priority%20deadline%20(March%202%2C%202027).\nCheck
+ ed December 27\, 2026. Date 5155.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/ucsb
+URL:https://www.finaid.ucsb.edu/types-aid/scholarship-awards/domestic-nonre
+ sident-scholarship#:~:text=Admitted%20nonresident%20students%20are%20requi
+ red%20to%20submit%20a%20FAFSA%20application%20to%20UCSB%20by%20the%20prior
+ ity%20deadline%20(March%202%2C%202027).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6251@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, Santa Barbara
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “March 2: Submit your FAFSA OR CADAA AND Cal Grant GPA Verification Form
+  (California residents only).”\nRead it on the college's page: https://a
+ dmissions.sa.ucsb.edu/deadlines#:~:text=March%202%3A%20Submit%20your%20FAF
+ SA%20OR%20CADAA%20AND%20Cal%20Grant%20GPA%20Verification%20Form%20(Califor
+ nia%20residents%20only).\nChecked December 28\, 2026. Date 6251.\nThis is 
+ a copy from Merit Dates and doesn't change by itself. Always confirm with 
+ the college.\nMerit Dates: https://meritdates.github.io/colleges/ucsb
+URL:https://admissions.sa.ucsb.edu/deadlines#:~:text=March%202%3A%20Submit%
+ 20your%20FAFSA%20OR%20CADAA%20AND%20Cal%20Grant%20GPA%20Verification%20For
+ m%20(California%20residents%20only).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5076@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, Santa Barbara
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Students may still file the FAFSA or CADAA after the March 2nd prior
+ ity deadline\, but they will only be considered for federal financial aid
+ \, such as Pell Grant and Federal Direct Loans.”\nThe college's words: 
+ “Important Deadline: The priority deadline for FAFSA and CADAA submissio
+ n is March 2nd.”\nRead it on the college's page: https://www.finaid.ucsb
+ .edu/home#:~:text=Important%20Deadline%3A%20The%20priority%20deadline%20fo
+ r%20FAFSA%20and%20CADAA%20submission%20is%20March%202nd.\nChecked December
+  28\, 2026. Date 5076.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/ucsb
+URL:https://www.finaid.ucsb.edu/home#:~:text=Important%20Deadline%3A%20The%
+ 20priority%20deadline%20for%20FAFSA%20and%20CADAA%20submission%20is%20Marc
+ h%202nd.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5077@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, Santa Barbara
+DESCRIPTION:All first-year students\nThe college's words: “May 1: Submit 
+ your Statement of Intent to Register (SIR).”\nRead it on the college's p
+ age: https://admissions.sa.ucsb.edu/deadlines#:~:text=May%201%3A%20Submit%
+ 20your%20Statement%20of%20Intent%20to%20Register%20(SIR).\nChecked Decembe
+ r 27\, 2026. Date 5077.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/ucsb
+URL:https://admissions.sa.ucsb.edu/deadlines#:~:text=May%201%3A%20Submit%20
+ your%20Statement%20of%20Intent%20to%20Register%20(SIR).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

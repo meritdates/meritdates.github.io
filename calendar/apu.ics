@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Azusa Pacific University
+NAME:Merit Dates: Azusa Pacific University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6076@20261115-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:No year given: Honors College application and honors materials (pri
+ ority) (students who have applied for admission)\, Azusa Pacific Universit
+ y\, until 11:59 p.m. Pacific time
+DESCRIPTION:Students who have applied for admission\nWhy it matters\, in th
+ e college's words: “For priority consideration”\nThe college's words: 
+ “For priority consideration\, applications must be submitted by November
+  15\, at 11:59 p.m.”\nRead it on the college's page: https://www.apu.edu
+ /honors/apply/#:~:text=For%20priority%20consideration%2C%20applications%20
+ must%20be%20submitted%20by%20November%2015%2C%20at%2011%3A59%20p.m.\nCheck
+ ed December 27\, 2026. Date 6076.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/honors/apply/#:~:text=For%20priority%20consideratio
+ n%2C%20applications%20must%20be%20submitted%20by%20November%2015%2C%20at%2
+ 011%3A59%20p.m.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6068@20261115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:No year given: Admission application and admission materials (Bache
+ lor of Science in Nursing\, BSN)\, Azusa Pacific University
+DESCRIPTION:Nursing majors\nFor: Bachelor of Science in Nursing (BSN)\nWhy 
+ it matters\, in the college's words: “in order to be eligible for consid
+ eration”\nThe college's words: “The deadline to apply and submit all r
+ equired documents in order to be eligible for consideration is November 15
+ .”\nRead it on the college's page: https://www.apu.edu/programs/bsn/#:~:
+ text=The%20deadline%20to%20apply%20and%20submit%20all%20required%20documen
+ ts%20in%20order%20to%20be%20eligible%20for%20consideration%20is%20November
+ %2015.\nChecked December 28\, 2026. Date 6068.\nThis is a copy from Merit 
+ Dates and doesn't change by itself. Always confirm with the college.\nMeri
+ t Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/programs/bsn/#:~:text=The%20deadline%20to%20apply%2
+ 0and%20submit%20all%20required%20documents%20in%20order%20to%20be%20eligib
+ le%20for%20consideration%20is%20November%2015.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6073@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application\, admission materials\, scholarship applicati
+ on and scholarship materials for scholarships (Trustees’ Scholarship)\, 
+ Azusa Pacific University
+DESCRIPTION:First-time freshmen\, weighted GPA 3.9+\nFor: Trustees’ Schol
+ arship\nWhy it matters\, in the college's words: “If any item does not a
+ rrive on time\, the applicant will not be considered for the scholarship.
+ ”\nThe college's words: “The completed Application for Undergraduate A
+ dmission as well as the Trustees’ Scholarship application (included in t
+ he general application) and all supporting materials for both applications
+ \, including references\, must be submitted online or postmarked on or bef
+ ore January 15\, 2027.”\nRead it on the college's page: https://www.apu.
+ edu/trustees-scholarship/#:~:text=The%20completed%20Application%20for%20Un
+ dergraduate%20Admission%20as%20well%20as%20the%20Trustees%E2%80%99%20Schol
+ arship%20application%20(included%20in%20the%20general%20application)%20and
+ %20all%20supporting%20materials%20for%20both%20applications%2C%20including
+ %20references%2C%20must%20be%20submitted%20online%20or%20postmarked%20on%2
+ 0or%20before%20January%2015%2C%202027.\nChecked December 28\, 2026. Date 6
+ 073.\nThis is a copy from Merit Dates and doesn't change by itself. Always
+  confirm with the college.\nMerit Dates: https://meritdates.github.io/coll
+ eges/apu
+URL:https://www.apu.edu/trustees-scholarship/#:~:text=The%20completed%20App
+ lication%20for%20Undergraduate%20Admission%20as%20well%20as%20the%20Truste
+ es%E2%80%99%20Scholarship%20application%20(included%20in%20the%20general%2
+ 0application)%20and%20all%20supporting%20materials%20for%20both%20applicat
+ ions%2C%20including%20references%2C%20must%20be%20submitted%20online%20or%
+ 20postmarked%20on%20or%20before%20January%2015%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6077@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: Honors College application and honors materials (reg
+ ular decision) (students who have applied for admission)\, Azusa Pacific U
+ niversity
+DESCRIPTION:Students who have applied for admission\nWhy it matters\, in th
+ e college's words: “after this deadline\, applications will be considere
+ d based on available space”\nThe college's words: “Applications will b
+ e accepted until the regular decision deadline of February 15”\nRead it 
+ on the college's page: https://www.apu.edu/honors/apply/#:~:text=Applicati
+ ons%20will%20be%20accepted%20until%20the%20regular%20decision%20deadline%2
+ 0of%20February%2015\nChecked December 28\, 2026. Date 6077.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/honors/apply/#:~:text=Applications%20will%20be%20ac
+ cepted%20until%20the%20regular%20decision%20deadline%20of%20February%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6070@20270220.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Admission application\, admission materials and Supplemental applic
+ ation (Pre-Screen Video Audition Form) (standard) (BFA in Acting for the S
+ tage and Screen and 1 more)\, Azusa Pacific University
+DESCRIPTION:Acting and musical theater majors\nFor: BFA in Acting for the S
+ tage and Screen\, BFA in Acting with a Musical Theater Emphasis\nThe colle
+ ge's words: “Standard Application Materials/Audition Deadline: February 
+ 20\, 2027”\nRead it on the college's page: https://www.apu.edu/programs/
+ acting-major-bfa/#:~:text=Standard%20Application%20Materials%2FAudition%20
+ Deadline%3A%20February%2020%2C%202027\nChecked December 28\, 2026. Date 60
+ 70.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/apu
+URL:https://www.apu.edu/programs/acting-major-bfa/#:~:text=Standard%20Appli
+ cation%20Materials%2FAudition%20Deadline%3A%20February%2020%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6074@20270221-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Multi-Ethnic Leadership Scholarship application and letters of reco
+ mmendation (Christian first-year students\, GPA 3.2+)\, Azusa Pacific Univ
+ ersity\, until 11:59 p.m. Pacific time
+DESCRIPTION:Christian first-year students\, GPA 3.2+\nThe college's words: 
+ “The application and two reference forms must be submitted by 11:59 p.m.
+  PST on February 21\, 2027.”\nRead it on the college's page: https://www
+ .apu.edu/student-life/scholarships/#:~:text=The%20application%20and%20two%
+ 20reference%20forms%20must%20be%20submitted%20by%2011%3A59%20p.m.%20PST%20
+ on%20February%2021%2C%202027.\nChecked December 28\, 2026. Date 6074.\nThi
+ s is a copy from Merit Dates and doesn't change by itself. Always confirm 
+ with the college.\nMerit Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/student-life/scholarships/#:~:text=The%20applicatio
+ n%20and%20two%20reference%20forms%20must%20be%20submitted%20by%2011%3A59%2
+ 0p.m.%20PST%20on%20February%2021%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6071@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Admission application and admission materials (priority) (All major
+ s except Nursing and Theater)\, Azusa Pacific University
+DESCRIPTION:All majors except Nursing and Theater\nWhy it matters\, in the 
+ college's words: “Since an enrollment waiting list could begin before th
+ e final deadline\, we cannot guarantee the same consideration to applicati
+ ons submitted after regular decision.”\nThe college's words: “March 1:
+  Priority application deadline”\nRead it on the college's page: https://
+ www.apu.edu/admissions/#:~:text=March%201%3A%20Priority%20application%20de
+ adline\nChecked December 28\, 2026. Date 6071.\nThis is a copy from Merit 
+ Dates and doesn't change by itself. Always confirm with the college.\nMeri
+ t Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/admissions/#:~:text=March%201%3A%20Priority%20appli
+ cation%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6079@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, Azusa Pacific University
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “The Cal Grant deadline for undergraduate students is March 2 in the yea
+ r prior to applying for aid”\nRead it on the college's page: https://www
+ .apu.edu/financial-aid/apply/#:~:text=The%20Cal%20Grant%20deadline%20for%2
+ 0undergraduate%20students%20is%20March%202%20in%20the%20year%20prior%20to%
+ 20applying%20for%20aid\nChecked December 28\, 2026. Date 6079.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/financial-aid/apply/#:~:text=The%20Cal%20Grant%20de
+ adline%20for%20undergraduate%20students%20is%20March%202%20in%20the%20year
+ %20prior%20to%20applying%20for%20aid
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6083@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: California Dream Act Application for financial aid (
+ Cal Grant)\, Azusa Pacific University
+DESCRIPTION:Undocumented students under AB 540\nFor: Cal Grant\nThe college
+ 's words: “Complete the California Dream Act Application for the appropr
+ iate school year by the March 2 deadline prior to fall enrollment.”\nRea
+ d it on the college's page: https://catalog.apu.edu/financial/undergraduat
+ e/financial-aid/types/state-aid/#:~:text=Complete%20the%20California%20Dre
+ am%20Act%20Application%20for%20the%20appropriate%20school%20year%20by%20th
+ e%20March%202%20deadline%20prior%20to%20fall%20enrollment.\nChecked Decemb
+ er 27\, 2026. Date 6083.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/apu
+URL:https://catalog.apu.edu/financial/undergraduate/financial-aid/types/sta
+ te-aid/#:~:text=Complete%20the%20California%20Dream%20Act%20Application%20
+ for%20the%20appropriate%20school%20year%20by%20the%20March%202%20deadline%
+ 20prior%20to%20fall%20enrollment.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6078@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA for financial aid (Cal Grant)\, Azusa Pacific 
+ University
+DESCRIPTION:California residents\nFor: Cal Grant\nThe college's words: “T
+ he Cal Grant deadline for undergraduate students is March 2 in the year pr
+ ior to applying for aid”\nRead it on the college's page: https://www.apu
+ .edu/financial-aid/apply/#:~:text=The%20Cal%20Grant%20deadline%20for%20und
+ ergraduate%20students%20is%20March%202%20in%20the%20year%20prior%20to%20ap
+ plying%20for%20aid\nChecked December 28\, 2026. Date 6078.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/financial-aid/apply/#:~:text=The%20Cal%20Grant%20de
+ adline%20for%20undergraduate%20students%20is%20March%202%20in%20the%20year
+ %20prior%20to%20applying%20for%20aid
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6080@20270410.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:No year given: Deposit (Bachelor of Science in Nursing\, BSN)\, Azu
+ sa Pacific University
+DESCRIPTION:Admitted Nursing students\nFor: Bachelor of Science in Nursing 
+ (BSN)\nThe college's words: “Note: Nursing students who are admitted mus
+ t submit a $500 non-refundable enrollment deposit by April 10.”\nRead it
+  on the college's page: https://www.apu.edu/undergraduate-admissions/admit
+ ted/#:~:text=Note%3A%20Nursing%20students%20who%20are%20admitted%20must%20
+ submit%20a%20%24500%20non%2Drefundable%20enrollment%20deposit%20by%20April
+ %2010.\nChecked December 28\, 2026. Date 6080.\nThis is a copy from Merit 
+ Dates and doesn't change by itself. Always confirm with the college.\nMeri
+ t Dates: https://meritdates.github.io/colleges/apu
+URL:https://www.apu.edu/undergraduate-admissions/admitted/#:~:text=Note%3A%
+ 20Nursing%20students%20who%20are%20admitted%20must%20submit%20a%20%24500%2
+ 0non%2Drefundable%20enrollment%20deposit%20by%20April%2010.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6081@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (All majors except Nursing)\, Azusa Pacific 
+ University
+DESCRIPTION:All majors except Nursing\nThe college's words: “Complete all
+  required forms as soon as possible\, and be sure to submit your enrollmen
+ t deposit ($300) by May 1.”\nRead it on the college's page: https://www.
+ apu.edu/undergraduate-admissions/admitted/#:~:text=Complete%20all%20requir
+ ed%20forms%20as%20soon%20as%20possible%2C%20and%20be%20sure%20to%20submit%
+ 20your%20enrollment%20deposit%20(%24300)%20by%20May%201.\nChecked December
+  28\, 2026. Date 6081.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/apu
+URL:https://www.apu.edu/undergraduate-admissions/admitted/#:~:text=Complete
+ %20all%20required%20forms%20as%20soon%20as%20possible%2C%20and%20be%20sure
+ %20to%20submit%20your%20enrollment%20deposit%20(%24300)%20by%20May%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6072@20270601.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:No year given: Admission application and admission materials (final
+ ) (All majors except Nursing and Theater)\, Azusa Pacific University
+DESCRIPTION:All majors except Nursing and Theater\nWhy it matters\, in the 
+ college's words: “We do not accept materials sent after the final deadli
+ ne.”\nThe college's words: “June 1: Final deadline (freshman)”\nRead
+  it on the college's page: https://www.apu.edu/admissions/#:~:text=June%20
+ 1%3A%20Final%20deadline%20(freshman)\nChecked December 28\, 2026. Date 607
+ 2.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/apu
+URL:https://www.apu.edu/admissions/#:~:text=June%201%3A%20Final%20deadline%
+ 20(freshman)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

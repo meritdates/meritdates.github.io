@@ -1,0 +1,329 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: San Diego State University
+NAME:Merit Dates: San Diego State University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5173@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, San Diego State University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “No late applications are accepted.”\nThe college's words: “Novem
+ ber 30: Application deadline. No late applications are accepted.”\nRead 
+ it on the college's page: https://admissions.sdsu.edu/first-years#:~:text=
+ November%2030%3A%20Application%20deadline.%20No%20late%20applications%20ar
+ e%20accepted.\nChecked December 28\, 2026. Date 5173.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://admissions.sdsu.edu/first-years#:~:text=November%2030%3A%20Appl
+ ication%20deadline.%20No%20late%20applications%20are%20accepted.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6087@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:EOP application (priority) (Educational Opportunity Program)\, San 
+ Diego State University
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “Cal State Undergraduate Applicati
+ on and EOP Priority Application | October 1 to November 30”\nRead it on 
+ the college's page: https://sacd.sdsu.edu/eop/admissions/freshman#:~:text=
+ Cal%20State%20Undergraduate%20Application%20and%20EOP%20Priority%20Applica
+ tion\nChecked December 27\, 2026. Date 6087.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://sacd.sdsu.edu/eop/admissions/freshman#:~:text=Cal%20State%20Und
+ ergraduate%20Application%20and%20EOP%20Priority%20Application
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5174@20261231.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:No year given: Admission materials and video audition (Acceptd) (B.
+ A. Musical Theatre)\, San Diego State University
+DESCRIPTION:Musical Theatre majors\nFor: B.A. Musical Theatre\nThe college'
+ s words: “Acceptd Application Deadline is December 31”\nRead it on the
+  college's page: https://ttf.sdsu.edu/programs/theatre/ba-musical-theatre#
+ :~:text=Acceptd%20Application%20Deadline%20is%20December%2031\nChecked Dec
+ ember 28\, 2026. Date 5174.\nThis is a copy from Merit Dates and doesn't c
+ hange by itself. Always confirm with the college.\nMerit Dates: https://me
+ ritdates.github.io/colleges/sdsu
+URL:https://ttf.sdsu.edu/programs/theatre/ba-musical-theatre#:~:text=Accept
+ d%20Application%20Deadline%20is%20December%2031
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6086@20270105.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Educa
+ tional Opportunity Program)\, San Diego State University
+DESCRIPTION:EOP applicants\nFor: Educational Opportunity Program\nWhy it ma
+ tters\, in the college's words: “You must have a financial aid applicati
+ on on file to be eligible for admission consideration.”\nThe college's w
+ ords: “Students applying to EOP must file the FAFSA by January 5th in or
+ der to receive program consideration”\nRead it on the college's page: ht
+ tps://sacd.sdsu.edu/eop/admissions/freshman#:~:text=Students%20applying%20
+ to%20EOP%20must%20file%20the%20FAFSA%20by%20January%205th%20in%20order%20t
+ o%20receive%20program%20consideration\nChecked December 27\, 2026. Date 60
+ 86.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/sdsu
+URL:https://sacd.sdsu.edu/eop/admissions/freshman#:~:text=Students%20applyi
+ ng%20to%20EOP%20must%20file%20the%20FAFSA%20by%20January%205th%20in%20orde
+ r%20to%20receive%20program%20consideration
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5187@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: EOP application (Educational Opportunity Program)\, 
+ San Diego State University
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “Submit your completed EOP Applica
+ tion via Cal State Apply by January 15”\nRead it on the college's page: 
+ https://sacd.sdsu.edu/eop/admissions/applicant-checklist#:~:text=Submit%20
+ your%20completed%20EOP%20Application%20via%20Cal%20State%20Apply%20by%20Ja
+ nuary%2015\nChecked December 27\, 2026. Date 5187.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://sacd.sdsu.edu/eop/admissions/applicant-checklist#:~:text=Submit
+ %20your%20completed%20EOP%20Application%20via%20Cal%20State%20Apply%20by%2
+ 0January%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5188@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letters of recommendation (Educational Opportunity Program)\, San D
+ iego State University
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nThe college's words: “Final deadline for recommenders t
+ o submit the EOP letter of recommendation | January 31”\nRead it on the 
+ college's page: https://sacd.sdsu.edu/eop/admissions/freshman#:~:text=Fina
+ l%20deadline%20for%20recommenders%20to%20submit%20the%20EOP%20letter%20of%
+ 20recommendation\nChecked December 27\, 2026. Date 5188.\nThis is a copy f
+ rom Merit Dates and doesn't change by itself. Always confirm with the coll
+ ege.\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://sacd.sdsu.edu/eop/admissions/freshman#:~:text=Final%20deadline%
+ 20for%20recommenders%20to%20submit%20the%20EOP%20letter%20of%20recommendat
+ ion
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5179@20270215-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Weber Honors College application (priority consideration) (high sch
+ ool seniors\, 3.70+ weighted GPA)\, San Diego State University\, until 11:
+ 59pm Pacific time
+DESCRIPTION:High school seniors\, 3.70+ weighted GPA\nWhy it matters\, in t
+ he college's words: “After February 15\, applications are accepted and e
+ valuated on a space-available basis.”\nThe college's words: “Fall 2027
+  Priority Consideration Deadline: Monday\, February 15\, 2027”\nRead it 
+ on the college's page: https://honors.sdsu.edu/honors-admissions/applicati
+ on-information#:~:text=Fall%202027%20Priority%20Consideration%20Deadline%3
+ A%20Monday%2C%20February%2015%2C%202027\nChecked December 28\, 2026. Date 
+ 5179.\nThis is a copy from Merit Dates and doesn't change by itself. Alway
+ s confirm with the college.\nMerit Dates: https://meritdates.github.io/col
+ leges/sdsu
+URL:https://honors.sdsu.edu/honors-admissions/application-information#:~:te
+ xt=Fall%202027%20Priority%20Consideration%20Deadline%3A%20Monday%2C%20Febr
+ uary%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5182@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (priority) (Cal G
+ rants A and B)\, San Diego State University
+DESCRIPTION:California residents and AB 540 students\nFor: Cal Grants A and
+  B\nWhy it matters\, in the college's words: “to be considered for Cal G
+ rant eligibility.”\nThe college's words: “By March 2\, as a new\, firs
+ t-time Cal Grant applicant you must:”\nRead it on the college's page: ht
+ tps://sacd.sdsu.edu/financial-aid/financial-aid/types-of-aid/grants/state-
+ grants/cal-grants-a-and-b/how-to-apply-for-renew-cal-grants-a-and-b#:~:tex
+ t=By%20March%202%2C%20as%20a%20new%2C%20first%2Dtime%20Cal%20Grant%20appli
+ cant%20you%20must%3A\nChecked December 28\, 2026. Date 5182.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://sacd.sdsu.edu/financial-aid/financial-aid/types-of-aid/grants/s
+ tate-grants/cal-grants-a-and-b/how-to-apply-for-renew-cal-grants-a-and-b#:
+ ~:text=By%20March%202%2C%20as%20a%20new%2C%20first%2Dtime%20Cal%20Grant%20
+ applicant%20you%20must%3A
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5181@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, San Diego State University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “to be considered for the most aid possible.”\nThe college's words:
+  “Step 2: Apply for Financial Aid and Check Your Status (Due March 2\, 2
+ 027)”\nRead it on the college's page: https://admissions.sdsu.edu/first-
+ years/admitted#:~:text=Step%202%3A%20Apply%20for%20Financial%20Aid%20and%2
+ 0Check%20Your%20Status%20(Due%20March%202%2C%202027)\nChecked December 27
+ \, 2026. Date 5181.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/sdsu
+URL:https://admissions.sdsu.edu/first-years/admitted#:~:text=Step%202%3A%20
+ Apply%20for%20Financial%20Aid%20and%20Check%20Your%20Status%20(Due%20March
+ %202%2C%202027)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5180@20270328-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Weber Honors College application (final) (high school seniors\, 3.7
+ 0+ weighted GPA)\, San Diego State University\, until 11:59pm Pacific time
+DESCRIPTION:High school seniors\, 3.70+ weighted GPA\nThe college's words: 
+ “Fall 2027 Final Deadline (FOR HIGH SCHOOL AND CURRENT SDSU STUDENTS): S
+ unday\, March 28\, 2027”\nRead it on the college's page: https://honors.
+ sdsu.edu/honors-admissions/application-information#:~:text=Fall%202027%20F
+ inal%20Deadline%20(FOR%20HIGH%20SCHOOL%20AND%20CURRENT%20SDSU%20STUDENTS)%
+ 3A%20Sunday%2C%20March%2028%2C%202027\nChecked December 28\, 2026. Date 51
+ 80.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/sdsu
+URL:https://honors.sdsu.edu/honors-admissions/application-information#:~:te
+ xt=Fall%202027%20Final%20Deadline%20(FOR%20HIGH%20SCHOOL%20AND%20CURRENT%2
+ 0SDSU%20STUDENTS)%3A%20Sunday%2C%20March%2028%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5183@20270409-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Aztec Scholarships application (early action\, round 1) (Admitted s
+ tudents\, Intent to Enroll)\, San Diego State University\, until 11:59 p.m
+ . Pacific time
+DESCRIPTION:Admitted students (Intent to Enroll)\nWhy it matters\, in the c
+ ollege's words: “to be considered for award decisions made this spring f
+ or the 2027–28 academic year”\nThe college's words: “April 9 | Final
+  day for students to meet the Early Action Deadline (Round 1) in Aztec Sch
+ olarships to be considered for award decisions made this spring for the 20
+ 27–28 academic year (11:59 p.m.)”\nRead it on the college's page: http
+ s://registrar.sdsu.edu/calendars/academic/fall-2027#:~:text=Final%20day%20
+ for%20students%20to%20meet%20the%20Early%20Action%20Deadline%20(Round%201)
+ %20in%20Aztec%20Scholarships%20to%20be%20considered%20for%20award%20decisi
+ ons%20made%20this%20spring%20for%20the%202027%E2%80%9328%20academic%20year
+ %20(11%3A59%20p.m.)\nChecked December 28\, 2026. Date 5183.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://registrar.sdsu.edu/calendars/academic/fall-2027#:~:text=Final%2
+ 0day%20for%20students%20to%20meet%20the%20Early%20Action%20Deadline%20(Rou
+ nd%201)%20in%20Aztec%20Scholarships%20to%20be%20considered%20for%20award%2
+ 0decisions%20made%20this%20spring%20for%20the%202027%E2%80%9328%20academic
+ %20year%20(11%3A59%20p.m.)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5186@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, San Diego State University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If all of the items are not received or postmarked by the date liste
+ d\, it will be assumed that you do not plan to attend SDSU and your offer 
+ of admission will be canceled.”\nThe college's words: “Due May 1\, 202
+ 7 … Offer of Admission and Deposit”\nRead it on the college's page: ht
+ tps://admissions.sdsu.edu/first-years/admitted#:~:text=Offer%20of%20Admiss
+ ion%20and%20Deposit\nChecked December 27\, 2026. Date 5186.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://admissions.sdsu.edu/first-years/admitted#:~:text=Offer%20of%20A
+ dmission%20and%20Deposit
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5184@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit for scholarships (Weber Honors College Scholarships)\, San 
+ Diego State University
+DESCRIPTION:Weber Honors College admits\nFor: Weber Honors College Scholars
+ hips\nWhy it matters\, in the college's words: “Students who do not subm
+ it their intent to enroll to SDSU will not be able to apply for honors sch
+ olarships.”\nThe college's words: “The deadline to submit the SDSU int
+ ent to enroll is May 1\, 2027.”\nRead it on the college's page: https://
+ honors.sdsu.edu/honors-admissions/application-information#:~:text=The%20de
+ adline%20to%20submit%20the%20SDSU%20intent%20to%20enroll%20is%20May%201%2C
+ %202027.\nChecked December 28\, 2026. Date 5184.\nThis is a copy from Meri
+ t Dates and doesn't change by itself. Always confirm with the college.\nMe
+ rit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://honors.sdsu.edu/honors-admissions/application-information#:~:te
+ xt=The%20deadline%20to%20submit%20the%20SDSU%20intent%20to%20enroll%20is%2
+ 0May%201%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5185@20270730-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Aztec Scholarships application (early action\, round 2) (Admitted s
+ tudents\, Intent to Enroll)\, San Diego State University\, until 11:59 p.m
+ . Pacific time
+DESCRIPTION:Admitted students (Intent to Enroll)\nWhy it matters\, in the c
+ ollege's words: “to be considered for award decisions made in August for
+  the 2027–28 academic year”\nThe college's words: “July 30 | Last da
+ y for students to meet the Early Action Deadline (Round 2) in Aztec Schola
+ rships to be considered for award decisions made in August for the 2027–
+ 28 academic year (11:59 p.m.).”\nRead it on the college's page: https://
+ registrar.sdsu.edu/calendars/academic/fall-2027#:~:text=Last%20day%20for%2
+ 0students%20to%20meet%20the%20Early%20Action%20Deadline%20(Round%202)%20in
+ %20Aztec%20Scholarships%20to%20be%20considered%20for%20award%20decisions%2
+ 0made%20in%20August%20for%20the%202027%E2%80%9328%20academic%20year%20(11%
+ 3A59%20p.m.).\nChecked December 28\, 2026. Date 5185.\nThis is a copy from
+  Merit Dates and doesn't change by itself. Always confirm with the college
+ .\nMerit Dates: https://meritdates.github.io/colleges/sdsu
+URL:https://registrar.sdsu.edu/calendars/academic/fall-2027#:~:text=Last%20
+ day%20for%20students%20to%20meet%20the%20Early%20Action%20Deadline%20(Roun
+ d%202)%20in%20Aztec%20Scholarships%20to%20be%20considered%20for%20award%20
+ decisions%20made%20in%20August%20for%20the%202027%E2%80%9328%20academic%20
+ year%20(11%3A59%20p.m.).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

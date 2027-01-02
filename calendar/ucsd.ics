@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, San Diego
+NAME:Merit Dates: University of California\, San Diego
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5049@20261130-2359.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (University scholarships\, i
+ ncluding Regents and Chancellor's Scholarships)\, University of California
+ \, San Diego\, until 11:59 p.m. Pacific time
+DESCRIPTION:All first-year students\nFor: University scholarships (includin
+ g Regents and Chancellor's Scholarships)\nThe college's words: “File you
+ r UC Application for Admission and Scholarships by the Nov. 30 deadline.
+ ”\nRead it on the college's page: https://fas.ucsd.edu/types/scholarship
+ s/chancellors-scholarships-for-entering-freshmen.html#:~:text=File%20your%
+ 20UC%20Application%20for%20Admission%20and%20Scholarships%20by%20the%20Nov
+ .%2030%20deadline.\nChecked December 27\, 2026. Date 5049.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/ucsd
+URL:https://fas.ucsd.edu/types/scholarships/chancellors-scholarships-for-en
+ tering-freshmen.html#:~:text=File%20your%20UC%20Application%20for%20Admiss
+ ion%20and%20Scholarships%20by%20the%20Nov.%2030%20deadline.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5048@20261130-2359.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, San Diego\, unti
+ l 11:59 p.m. Pacific time
+DESCRIPTION:All first-year students\nThe college's words: “Submit the Uni
+ versity of California Application by the November 30 deadline.”\nRead it
+  on the college's page: https://admissions.ucsd.edu/first-year/application
+ -timeline.html#:~:text=Submit%20the%20University%20of%20California%20Appli
+ cation%20by%20the%20November%2030%20deadline.\nChecked December 27\, 2026.
+  Date 5048.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/ucsd
+URL:https://admissions.ucsd.edu/first-year/application-timeline.html#:~:tex
+ t=Submit%20the%20University%20of%20California%20Application%20by%20the%20N
+ ovember%2030%20deadline.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5106@20261208.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Optional portfolio or audition (Music\, Theatre/Dance\, Visual Arts
+  majors)\, University of California\, San Diego
+DESCRIPTION:Music\, Theatre/Dance\, Visual Arts majors\nWhy it matters\, in
+  the college's words: “No late submissions will be accepted.”\nThe col
+ lege's words: “Portfolio submissions via Slideroom will open on Oct. 1\,
+  2026 and close on Dec. 8\, 2026.”\nRead it on the college's page: https
+ ://artsandhumanities.ucsd.edu/students/undergraduate.html#:~:text=Portfoli
+ o%20submissions%20via%20Slideroom%20will%20open%20on%20Oct.%201%2C%202026%
+ 20and%20close%20on%20Dec.%208%2C%202026.\nChecked December 27\, 2026. Date
+  5106.\nThis is a copy from Merit Dates and doesn't change by itself. Alwa
+ ys confirm with the college.\nMerit Dates: https://meritdates.github.io/co
+ lleges/ucsd
+URL:https://artsandhumanities.ucsd.edu/students/undergraduate.html#:~:text=
+ Portfolio%20submissions%20via%20Slideroom%20will%20open%20on%20Oct.%201%2C
+ %202026%20and%20close%20on%20Dec.%208%2C%202026.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5050@20270302-2400.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, San Diego\, until midnight Central time
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you file after the March 2 deadline\, you'll only be considered f
+ or Federal Direct Subsidized/Unsubsidized Loans\, renewal Cal Grant\, and 
+ Pell Grant.”\nThe college's words: “To receive priority funding\, file
+  your FAFSA or California Dream Act application no later than March 2.”
+ \nRead it on the college's page: https://admissions.ucsd.edu/first-year/ap
+ plication-timeline.html#:~:text=To%20receive%20priority%20funding%2C%20fil
+ e%20your%20FAFSA%20or%20California%20Dream%20Act%20application%20no%20late
+ r%20than%20March%202.\nChecked December 27\, 2026. Date 5050.\nThis is a c
+ opy from Merit Dates and doesn't change by itself. Always confirm with the
+  college.\nMerit Dates: https://meritdates.github.io/colleges/ucsd
+URL:https://admissions.ucsd.edu/first-year/application-timeline.html#:~:tex
+ t=To%20receive%20priority%20funding%2C%20file%20your%20FAFSA%20or%20Califo
+ rnia%20Dream%20Act%20application%20no%20later%20than%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5051@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for scholarships (priori
+ ty) (Chancellor's Scholarships and 1 more)\, University of California\, Sa
+ n Diego
+DESCRIPTION:California residents with financial need\nFor: Chancellor's Sch
+ olarships\, Chancellor's Associates Scholarship\nThe college's words: “A
+ dditionally\, students must be California residents\, have a total family 
+ income below $80\,000\, demonstrate financial need\, eligibility for insti
+ tutional need-based grants and submit the FAFSA or CADAA by the March 2 de
+ adline to be considered.”\nRead it on the college's page: https://fas.uc
+ sd.edu/types/scholarships/entering-freshmen.html#:~:text=Additionally%2C%2
+ 0students%20must%20be%20California%20residents%2C%20have%20a%20total%20fam
+ ily%20income%20below%20%2480%2C000%2C%20demonstrate%20financial%20need%2C%
+ 20eligibility%20for%20institutional%20need%2Dbased%20grants%20and%20submit
+ %20the%20FAFSA%20or%20CADAA%20by%20the%20March%202%20deadline%20to%20be%20
+ considered.\nChecked December 27\, 2026. Date 5051.\nThis is a copy from M
+ erit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/ucsd
+URL:https://fas.ucsd.edu/types/scholarships/entering-freshmen.html#:~:text=
+ Additionally%2C%20students%20must%20be%20California%20residents%2C%20have%
+ 20a%20total%20family%20income%20below%20%2480%2C000%2C%20demonstrate%20fin
+ ancial%20need%2C%20eligibility%20for%20institutional%20need%2Dbased%20gran
+ ts%20and%20submit%20the%20FAFSA%20or%20CADAA%20by%20the%20March%202%20dead
+ line%20to%20be%20considered.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5154@20270302.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, San Diego
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “Cal Grant GPA verification deadline\, March 2: Mail the Cal Grant GPA V
+ erification to the California Student Aid Commission to be considered for 
+ the California State Grant (Cal Grant). Make sure it's postmarked by March
+  2.”\nRead it on the college's page: https://fas.ucsd.edu/applying/under
+ graduates/timeline-prospective-undergrads.html#:~:text=Cal%20Grant%20GPA%2
+ 0verification%20deadline%2C%20March%202%3A%20Mail%20the%20Cal%20Grant%20GP
+ A%20Verification%20to%20the%20California%20Student%20Aid%20Commission%20to
+ %20be%20considered%20for%20the%20California%20State%20Grant%20(Cal%20Grant
+ ).%20Make%20sure%20it's%20postmarked%20by%20March%202.\nChecked December 2
+ 7\, 2026. Date 5154.\nThis is a copy from Merit Dates and doesn't change b
+ y itself. Always confirm with the college.\nMerit Dates: https://meritdate
+ s.github.io/colleges/ucsd
+URL:https://fas.ucsd.edu/applying/undergraduates/timeline-prospective-under
+ grads.html#:~:text=Cal%20Grant%20GPA%20verification%20deadline%2C%20March%
+ 202%3A%20Mail%20the%20Cal%20Grant%20GPA%20Verification%20to%20the%20Califo
+ rnia%20Student%20Aid%20Commission%20to%20be%20considered%20for%20the%20Cal
+ ifornia%20State%20Grant%20(Cal%20Grant).%20Make%20sure%20it's%20postmarked
+ %20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5053@20270501.meritdates.com
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, San Diego
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you do not submit the reply before the deadline\, you will be den
+ ied enrollment due to space limitations.”\nThe college's words: “May 1
+  Deadline for First-Year Admits to Accept UC San Diego's Offer of Admissio
+ n”\nRead it on the college's page: https://admissions.ucsd.edu/first-yea
+ r/application-timeline.html#:~:text=May%201%20Deadline%20for%20First%2DYea
+ r%20Admits%20to%20Accept%20UC%20San%20Diego's%20Offer%20of%20Admission\nCh
+ ecked December 27\, 2026. Date 5053.\nThis is a copy from Merit Dates and 
+ doesn't change by itself. Always confirm with the college.\nMerit Dates: h
+ ttps://meritdates.github.io/colleges/ucsd
+URL:https://admissions.ucsd.edu/first-year/application-timeline.html#:~:tex
+ t=May%201%20Deadline%20for%20First%2DYear%20Admits%20to%20Accept%20UC%20Sa
+ n%20Diego's%20Offer%20of%20Admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

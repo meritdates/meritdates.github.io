@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, San Bernardino
+NAME:Merit Dates: California State University\, San Bernardino
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5167@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (priority application) (Pres
+ idential Academic Excellence Scholarship\, PAES)\, California State Univer
+ sity\, San Bernardino
+DESCRIPTION:San Bernardino/Riverside Co.\, 3.9+ GPA\nFor: Presidential Acad
+ emic Excellence Scholarship (PAES)\nThe college's words: “Complete the C
+ al State Apply application by the Priority Application deadline. November 
+ 30 (via Cal State Apply).”\nRead it on the college's page: https://www.c
+ susb.edu/honors-college/presidential-academic-excellence-scholarship-paes#
+ :~:text=Complete%20the%20Cal%20State%20Apply%20application%20by%20the%20Pr
+ iority%20Application%20deadline.%20November%2030%20(via%20Cal%20State%20Ap
+ ply).\nChecked December 28\, 2026. Date 5167.\nThis is a copy from Merit D
+ ates and doesn't change by itself. Always confirm with the college.\nMerit
+  Dates: https://meritdates.github.io/colleges/csusb
+URL:https://www.csusb.edu/honors-college/presidential-academic-excellence-s
+ cholarship-paes#:~:text=Complete%20the%20Cal%20State%20Apply%20application
+ %20by%20the%20Priority%20Application%20deadline.%20November%2030%20(via%20
+ Cal%20State%20Apply).
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5169@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for honors (priority) (Honors College)\, Cali
+ fornia State University\, San Bernardino
+DESCRIPTION:All first-year students\nFor: Honors College\nThe college's wor
+ ds: “The priority application period ends November 30.”\nRead it on th
+ e college's page: https://www.csusb.edu/join-the-pack/future-students/prog
+ ram-specific-requirements/honors-college#:~:text=The%20priority%20applicat
+ ion%20period%20ends%20November%2030.\nChecked December 28\, 2026. Date 516
+ 9.\nThis is a copy from Merit Dates and doesn't change by itself. Always c
+ onfirm with the college.\nMerit Dates: https://meritdates.github.io/colleg
+ es/csusb
+URL:https://www.csusb.edu/join-the-pack/future-students/program-specific-re
+ quirements/honors-college#:~:text=The%20priority%20application%20period%20
+ ends%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5158@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application (Pre-Nursing)\, California State University\,
+  San Bernardino
+DESCRIPTION:Pre-Nursing\nFor: Pre-Nursing\nThe college's words: “November
+  30: Pre-Nursing”\nRead it on the college's page: https://www.csusb.edu/
+ join-the-pack/future-students/apply/freshmen-admissions-requirements#:~:te
+ xt=November%2030%3A%20Pre%2DNursing\nChecked December 28\, 2026. Date 5158
+ .\nThis is a copy from Merit Dates and doesn't change by itself. Always co
+ nfirm with the college.\nMerit Dates: https://meritdates.github.io/college
+ s/csusb
+URL:https://www.csusb.edu/join-the-pack/future-students/apply/freshmen-admi
+ ssions-requirements#:~:text=November%2030%3A%20Pre%2DNursing
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5160@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:EOP application (Educational Opportunity Program)\, California Stat
+ e University\, San Bernardino
+DESCRIPTION:EOP applicants\nFor: Educational Opportunity Program\nThe colle
+ ge's words: “EOP Application | January 15\, 2027”\nRead it on the coll
+ ege's page: https://www.csusb.edu/eop/admissions/application-deadline#:~:t
+ ext=January%2015%2C%202027\nChecked December 28\, 2026. Date 5160.\nThis i
+ s a copy from Merit Dates and doesn't change by itself. Always confirm wit
+ h the college.\nMerit Dates: https://meritdates.github.io/colleges/csusb
+URL:https://www.csusb.edu/eop/admissions/application-deadline#:~:text=Janua
+ ry%2015%2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5161@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Admission application (All majors except Pre-Nursing)\, California 
+ State University\, San Bernardino
+DESCRIPTION:All majors except Pre-Nursing\nThe college's words: “January 
+ 31: All other majors”\nRead it on the college's page: https://www.csusb.
+ edu/join-the-pack/future-students/apply/freshmen-admissions-requirements#:
+ ~:text=January%2031%3A%20All%20other%20majors\nChecked December 28\, 2026.
+  Date 5161.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/csusb
+URL:https://www.csusb.edu/join-the-pack/future-students/apply/freshmen-admi
+ ssions-requirements#:~:text=January%2031%3A%20All%20other%20majors
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5162@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letters of recommendation and Autobiographical Statements (Educatio
+ nal Opportunity Program)\, California State University\, San Bernardino
+DESCRIPTION:EOP applicants\nFor: Educational Opportunity Program\nThe colle
+ ge's words: “EOP Recommendation Forms (2) & Autobiographical Statements 
+ | January 31\, 2027”\nRead it on the college's page: https://www.csusb.e
+ du/eop/admissions/application-deadline#:~:text=EOP%20Recommendation%20Form
+ s%20(2)%20%26%20Autobiographical%20Statements\nChecked December 28\, 2026.
+  Date 5162.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/csusb
+URL:https://www.csusb.edu/eop/admissions/application-deadline#:~:text=EOP%2
+ 0Recommendation%20Forms%20(2)%20%26%20Autobiographical%20Statements
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5163@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: Music Department Application Form and video audition
+  (Music\, BA\, BM)\, California State University\, San Bernardino
+DESCRIPTION:Music majors\nFor: Music (BA\, BM)\nThe college's words: “com
+ plete our music department application form (for fall entrance\, these are
+  due Jan. 31 of each year”\nRead it on the college's page: https://www.c
+ susb.edu/music/applications-auditions#:~:text=complete%20our%20music%20dep
+ artment%20application%20form%20(for%20fall%20entrance%2C%20these%20are%20d
+ ue%20Jan.%2031%20of%20each%20year\nChecked December 28\, 2026. Date 5163.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /csusb
+URL:https://www.csusb.edu/music/applications-auditions#:~:text=complete%20o
+ ur%20music%20department%20application%20form%20(for%20fall%20entrance%2C%2
+ 0these%20are%20due%20Jan.%2031%20of%20each%20year
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5168@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Presidential Academic Excellence Scholarship (PAES) 
+ application (San Bernardino/Riverside\, 3.9+\, invited)\, California State
+  University\, San Bernardino
+DESCRIPTION:San Bernardino/Riverside\, 3.9+\, invited\nThe college's words:
+  “Invited students must complete the PAES application by February 1.”
+ \nRead it on the college's page: https://www.csusb.edu/honors-college/pres
+ idential-academic-excellence-scholarship-paes#:~:text=Invited%20students%2
+ 0must%20complete%20the%20PAES%20application%20by%20February%201.\nChecked 
+ December 28\, 2026. Date 5168.\nThis is a copy from Merit Dates and doesn'
+ t change by itself. Always confirm with the college.\nMerit Dates: https:/
+ /meritdates.github.io/colleges/csusb
+URL:https://www.csusb.edu/honors-college/presidential-academic-excellence-s
+ cholarship-paes#:~:text=Invited%20students%20must%20complete%20the%20PAES%
+ 20application%20by%20February%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5164@20270214.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Official Partial Transcripts (Educational Opportunity Program)\, Ca
+ lifornia State University\, San Bernardino
+DESCRIPTION:EOP applicants\nFor: Educational Opportunity Program\nThe colle
+ ge's words: “Official Partial Transcripts * | February 14\, 2027”\nRea
+ d it on the college's page: https://www.csusb.edu/eop/admissions/applicati
+ on-deadline#:~:text=Official%20Partial%20Transcripts%20*\nChecked December
+  28\, 2026. Date 5164.\nThis is a copy from Merit Dates and doesn't change
+  by itself. Always confirm with the college.\nMerit Dates: https://meritda
+ tes.github.io/colleges/csusb
+URL:https://www.csusb.edu/eop/admissions/application-deadline#:~:text=Offic
+ ial%20Partial%20Transcripts%20*
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5165@20270214.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:No year given: Transcripts and test scores (Dual-enrollment first-y
+ ear students)\, California State University\, San Bernardino
+DESCRIPTION:Dual-enrollment first-year students\nThe college's words: “Fe
+ b. 14: 7th Semester Transcript Due for EOP Applicants and Partial College 
+ Transcript Deadline”\nRead it on the college's page: https://www.csusb.e
+ du/join-the-pack/future-students/apply/freshmen-admissions-requirements#:~
+ :text=Feb.%2014%3A%207th%20Semester%20Transcript%20Due%20for%20EOP%20Appli
+ cants%20and%20Partial%20College%20Transcript%20Deadline\nChecked December 
+ 28\, 2026. Date 5165.\nThis is a copy from Merit Dates and doesn't change 
+ by itself. Always confirm with the college.\nMerit Dates: https://meritdat
+ es.github.io/colleges/csusb
+URL:https://www.csusb.edu/join-the-pack/future-students/apply/freshmen-admi
+ ssions-requirements#:~:text=Feb.%2014%3A%207th%20Semester%20Transcript%20D
+ ue%20for%20EOP%20Applicants%20and%20Partial%20College%20Transcript%20Deadl
+ ine
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5170@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (California priority)\, California State University\, San Bernard
+ ino
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “To receive the maximum financial aid you may be eligible for\, submi
+ t your application by the California priority financial aid deadline: Marc
+ h 2.”\nThe college's words: “March 2 California priority deadline for 
+ FAFSA and CADAA”\nRead it on the college's page: https://www.csusb.edu/f
+ inancial-aid#:~:text=March%202%20California%20priority%20deadline%20for%20
+ FAFSA%20and%20CADAA\nChecked December 28\, 2026. Date 5170.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/csusb
+URL:https://www.csusb.edu/financial-aid#:~:text=March%202%20California%20pr
+ iority%20deadline%20for%20FAFSA%20and%20CADAA
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5166@20270630.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:No year given: Admission application (Recently released veterans)\,
+  California State University\, San Bernardino
+DESCRIPTION:Recently released veterans\nThe college's words: “June 30: Re
+ cently released veteran and returning CSUSB students”\nRead it on the co
+ llege's page: https://www.csusb.edu/join-the-pack/future-students/apply/fr
+ eshmen-admissions-requirements#:~:text=June%2030%3A%20Recently%20released%
+ 20veteran%20and%20returning%20CSUSB%20students\nChecked December 28\, 2026
+ . Date 5166.\nThis is a copy from Merit Dates and doesn't change by itself
+ . Always confirm with the college.\nMerit Dates: https://meritdates.github
+ .io/colleges/csusb
+URL:https://www.csusb.edu/join-the-pack/future-students/apply/freshmen-admi
+ ssions-requirements#:~:text=June%2030%3A%20Recently%20released%20veteran%2
+ 0and%20returning%20CSUSB%20students
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

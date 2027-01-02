@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Long Beach
+NAME:Merit Dates: California State University\, Long Beach
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5197@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (President's Scholarships)\,
+  California State University\, Long Beach
+DESCRIPTION:All first-year students\nFor: President's Scholarships\nThe col
+ lege's words: “Incoming freshmen and transfer students should apply to C
+ SULB through Cal State Apply by the November 30 deadline.”\nRead it on t
+ he college's page: https://www.csulb.edu/university-honors/scholarship-faq
+ s#:~:text=Incoming%20freshmen%20and%20transfer%20students%20should%20apply
+ %20to%20CSULB%20through%20Cal%20State%20Apply%20by%20the%20November%2030%2
+ 0deadline.\nChecked December 28\, 2026. Date 5197.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/university-honors/scholarship-faqs#:~:text=Incomi
+ ng%20freshmen%20and%20transfer%20students%20should%20apply%20to%20CSULB%20
+ through%20Cal%20State%20Apply%20by%20the%20November%2030%20deadline.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5196@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, California State University\, Long Beach
+DESCRIPTION:All first-year students\nThe college's words: “Cal State Appl
+ y Application submission period / CSU Applications must be submitted durin
+ g this period. | Oct. 1 – Nov. 30\, 2026”\nRead it on the college's pa
+ ge: https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:t
+ ext=CSU%20Applications%20must%20be%20submitted%20during%20this%20period.\n
+ Checked December 28\, 2026. Date 5196.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:te
+ xt=CSU%20Applications%20must%20be%20submitted%20during%20this%20period.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5198@20270110-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Prescreen application and admission materials (Bachelor of Arts in 
+ Music and 1 more)\, California State University\, Long Beach\, until 11:59
+ pm Pacific time
+DESCRIPTION:Music majors\nFor: Bachelor of Arts in Music\, Bachelor of Musi
+ c (Performance\, Composition\, Music Education)\nThe college's words: “P
+ rescreen Submission Deadline: … Sunday\, January 10\, 2027 by 11:59pm”
+ \nRead it on the college's page: https://web.csulb.edu/colleges/cota/music
+ //prospective-students/undergraduate-admissions.php#:~:text=Sunday%2C%20Ja
+ nuary%2010%2C%202027%20by%2011%3A59pm\nChecked December 28\, 2026. Date 51
+ 98.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/csulb
+URL:https://web.csulb.edu/colleges/cota/music//prospective-students/undergr
+ aduate-admissions.php#:~:text=Sunday%2C%20January%2010%2C%202027%20by%2011
+ %3A59pm
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5206@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: EOP application (Educational Opportunity Program)\, 
+ California State University\, Long Beach
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nWhy it matters\, in the college's words: “Missing any r
+ equired application materials or submitted late are considered INCOMPLETE 
+ and will not be evaluated unless an exception is granted by EOP Admissions
+  Staff.”\nThe college's words: “EOP Application Deadline | January 15
+ ”\nRead it on the college's page: https://www.csulb.edu/student-affairs/
+ educational-opportunity-program/application-process#:~:text=EOP%20Applicat
+ ion%20Deadline\nChecked December 27\, 2026. Date 5206.\nThis is a copy fro
+ m Merit Dates and doesn't change by itself. Always confirm with the colleg
+ e.\nMerit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/student-affairs/educational-opportunity-program/a
+ pplication-process#:~:text=EOP%20Application%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5207@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: Letters of recommendation (Educational Opportunity P
+ rogram)\, California State University\, Long Beach
+DESCRIPTION:Low-income\, educationally disadvantaged\nFor: Educational Oppo
+ rtunity Program\nWhy it matters\, in the college's words: “Missing any r
+ equired application materials or submitted late are considered INCOMPLETE 
+ and will not be evaluated unless an exception is granted by EOP Admissions
+  Staff.”\nThe college's words: “Recommendation Forms Deadline | Januar
+ y 31”\nRead it on the college's page: https://www.csulb.edu/student-affa
+ irs/educational-opportunity-program/application-process#:~:text=Recommenda
+ tion%20Forms%20Deadline\nChecked December 27\, 2026. Date 5207.\nThis is a
+  copy from Merit Dates and doesn't change by itself. Always confirm with t
+ he college.\nMerit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/student-affairs/educational-opportunity-program/a
+ pplication-process#:~:text=Recommendation%20Forms%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5200@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:BeachScholarships application\, California State University\, Long 
+ Beach
+DESCRIPTION:All first-year students\nThe college's words: “For Fall 2027:
+  Apply between January 21 - March 2\, 2027”\nRead it on the college's pa
+ ge: https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:t
+ ext=For%20Fall%202027%3A%20Apply%20between%20January%2021%20%2D%20March%20
+ 2%2C%202027\nChecked December 28\, 2026. Date 5200.\nThis is a copy from M
+ erit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:te
+ xt=For%20Fall%202027%3A%20Apply%20between%20January%2021%20%2D%20March%202
+ %2C%202027
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5199@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, California State University\, Long Beach
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “If you submit your application after this day\, you may not be eligi
+ ble for CSULB or California state financial aid\, but you may still be eli
+ gible for other aid opportunities.”\nThe college's words: “March 2\, 2
+ 027 (All Students)”\nRead it on the college's page: https://www.csulb.ed
+ u/enrollment-services/key-dates-and-deadlines#:~:text=March%202%2C%202027%
+ 20(All%20Students)\nChecked December 27\, 2026. Date 5199.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:te
+ xt=March%202%2C%202027%20(All%20Students)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5202@20270315.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:No year given: President's Scholarships application and letters of 
+ recommendation for scholarships (first round) (first-year students with a 
+ 3.5+ GPA)\, California State University\, Long Beach
+DESCRIPTION:First-year students with a 3.5+ GPA\nThe college's words: “Ma
+ rch 15 - Application closes (Deadline for completed application and recomm
+ endation**)”\nRead it on the college's page: https://www.csulb.edu/unive
+ rsity-honors/application-process#:~:text=March%2015%20%2D%20Application%20
+ closes%20(Deadline%20for%20completed%20application%20and%20recommendation*
+ *)\nChecked December 28\, 2026. Date 5202.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/university-honors/application-process#:~:text=Mar
+ ch%2015%20%2D%20Application%20closes%20(Deadline%20for%20completed%20appli
+ cation%20and%20recommendation**)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5201@20270315.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:No year given: University Honors Program application and letters of
+  recommendation (first round) (first-year students with a 3.5+ GPA)\, Cali
+ fornia State University\, Long Beach
+DESCRIPTION:First-year students with a 3.5+ GPA\nWhy it matters\, in the co
+ llege's words: “First Round with President’s Scholarships consideratio
+ n”\nThe college's words: “March 15 - Application closes (Deadline for 
+ completed application and recommendation**)”\nRead it on the college's p
+ age: https://www.csulb.edu/university-honors/application-process#:~:text=M
+ arch%2015%20%2D%20Application%20closes%20(Deadline%20for%20completed%20app
+ lication%20and%20recommendation**)\nChecked December 28\, 2026. Date 5201.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /csulb
+URL:https://www.csulb.edu/university-honors/application-process#:~:text=Mar
+ ch%2015%20%2D%20Application%20closes%20(Deadline%20for%20completed%20appli
+ cation%20and%20recommendation**)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5205@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, Long Beach
+DESCRIPTION:All first-year students\nThe college's words: “Intent to Enro
+ ll Deadline / Deadline to submit the non-refundable enrollment deposit of 
+ $150. | May 1\, 2027”\nRead it on the college's page: https://www.csulb.
+ edu/enrollment-services/key-dates-and-deadlines#:~:text=Deadline%20to%20su
+ bmit%20the%20non%2Drefundable%20enrollment%20deposit%20of%20%24150.\nCheck
+ ed December 28\, 2026. Date 5205.\nThis is a copy from Merit Dates and doe
+ sn't change by itself. Always confirm with the college.\nMerit Dates: http
+ s://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/enrollment-services/key-dates-and-deadlines#:~:te
+ xt=Deadline%20to%20submit%20the%20non%2Drefundable%20enrollment%20deposit%
+ 20of%20%24150.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5204@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: University Honors Program application (second round)
+  (first-year students with a 3.5+ GPA)\, California State University\, Lon
+ g Beach
+DESCRIPTION:First-year students with a 3.5+ GPA\nThe college's words: “Ma
+ y 1 - Application closes (Deadline for completed application)”\nRead it 
+ on the college's page: https://www.csulb.edu/university-honors/application
+ -process#:~:text=May%201%20%2D%20Application%20closes%20(Deadline%20for%20
+ completed%20application)\nChecked December 28\, 2026. Date 5204.\nThis is 
+ a copy from Merit Dates and doesn't change by itself. Always confirm with 
+ the college.\nMerit Dates: https://meritdates.github.io/colleges/csulb
+URL:https://www.csulb.edu/university-honors/application-process#:~:text=May
+ %201%20%2D%20Application%20closes%20(Deadline%20for%20completed%20applicat
+ ion)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

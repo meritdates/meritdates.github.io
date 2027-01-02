@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, Irvine
+NAME:Merit Dates: University of California\, Irvine
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5067@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (Regents' Scholarship and 2 
+ more)\, University of California\, Irvine
+DESCRIPTION:All first-year students\nFor: Regents' Scholarship\, Chancellor
+ 's Excellence Scholarship\, Directors' Scholarship\nThe college's words: 
+ “To be considered for these three scholarships\, you must apply for fall
+  admission by November 30.”\nRead it on the college's page: https://www.
+ ofas.uci.edu/scholarships/applying-for-scholarships.php#:~:text=To%20be%20
+ considered%20for%20these%20three%20scholarships%2C%20you%20must%20apply%20
+ for%20fall%20admission%20by%20November%2030.\nChecked December 27\, 2026. 
+ Date 5067.\nThis is a copy from Merit Dates and doesn't change by itself. 
+ Always confirm with the college.\nMerit Dates: https://meritdates.github.i
+ o/colleges/uci
+URL:https://www.ofas.uci.edu/scholarships/applying-for-scholarships.php#:~:
+ text=To%20be%20considered%20for%20these%20three%20scholarships%2C%20you%20
+ must%20apply%20for%20fall%20admission%20by%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5065@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, Irvine
+DESCRIPTION:All first-year students\nThe college's words: “The submission
+  period is October 1 - November 30.”\nRead it on the college's page: htt
+ ps://admissions.uci.edu/apply/how-to-apply/index.php#:~:text=The%20submiss
+ ion%20period%20is%20October%201%20%2D%20November%2030.\nChecked December 2
+ 7\, 2026. Date 5065.\nThis is a copy from Merit Dates and doesn't change b
+ y itself. Always confirm with the college.\nMerit Dates: https://meritdate
+ s.github.io/colleges/uci
+URL:https://admissions.uci.edu/apply/how-to-apply/index.php#:~:text=The%20s
+ ubmission%20period%20is%20October%201%20%2D%20November%2030.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5125@20261211-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prescreen audition (video) (B.Mus. in Music)\, University of Califo
+ rnia\, Irvine\, until 11:59 pm Pacific time
+DESCRIPTION:B.Mus. in Music applicants\nFor: B.Mus. in Music\nThe college's
+  words: “Submit your prescreen audition here by 11:59 pm on December 11t
+ h\, 2026.”\nRead it on the college's page: https://www.arts.uci.edu/musi
+ c/undergraduate-bmus-auditions#:~:text=Submit%20your%20prescreen%20auditio
+ n%20here%20by%2011%3A59%20pm%20on%20December%2011th%2C%202026.\nChecked De
+ cember 27\, 2026. Date 5125.\nThis is a copy from Merit Dates and doesn't 
+ change by itself. Always confirm with the college.\nMerit Dates: https://m
+ eritdates.github.io/colleges/uci
+URL:https://www.arts.uci.edu/music/undergraduate-bmus-auditions#:~:text=Sub
+ mit%20your%20prescreen%20audition%20here%20by%2011%3A59%20pm%20on%20Decemb
+ er%2011th%2C%202026.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5126@20261215-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Prescreen audition (prerecorded video) (B.A. in Dance and 1 more)\,
+  University of California\, Irvine\, until 11:59 p.m. Pacific time
+DESCRIPTION:Dance applicants\nFor: B.A. in Dance\, B.F.A. in Dance\nWhy it 
+ matters\, in the college's words: “Late submissions will not be accepted
+ .”\nThe college's words: “Prescreen audition deadline: Dec. 15\, 2026
+ \, at 11:59 p.m. Pacific time”\nRead it on the college's page: https://w
+ ww.arts.uci.edu/dance/prospective-students#:~:text=Prescreen%20audition%20
+ deadline%3A%20Dec.%2015%2C%202026%2C%20at%2011%3A59%20p.m.%20Pacific%20tim
+ e\nChecked December 27\, 2026. Date 5126.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/uci
+URL:https://www.arts.uci.edu/dance/prospective-students#:~:text=Prescreen%2
+ 0audition%20deadline%3A%20Dec.%2015%2C%202026%2C%20at%2011%3A59%20p.m.%20P
+ acific%20time
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5127@20270104.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Portfolio and artist statement (B.A. in Art)\, University of Califo
+ rnia\, Irvine
+DESCRIPTION:Art applicants\nFor: B.A. in Art\nThe college's words: “Portf
+ olios must be submitted by January 4\, 2027.”\nRead it on the college's 
+ page: https://www.arts.uci.edu/art/programs/ba#:~:text=Portfolios%20must%2
+ 0be%20submitted%20by%20January%204%2C%202027.\nChecked December 27\, 2026.
+  Date 5127.\nThis is a copy from Merit Dates and doesn't change by itself.
+  Always confirm with the college.\nMerit Dates: https://meritdates.github.
+ io/colleges/uci
+URL:https://www.arts.uci.edu/art/programs/ba#:~:text=Portfolios%20must%20be
+ %20submitted%20by%20January%204%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6249@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, Irvine
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “The FAFSA or California Dream Act Application and Cal Grant GPA Verific
+ ation Form must be completed and filed (postmarked) between October 1\, 20
+ 26 and March 2\, 2027.”\nRead it on the college's page: https://admissio
+ n.universityofcalifornia.edu/tuition-financial-aid/apply-for-financial-aid
+ /#:~:text=The%20FAFSA%20or%20California%20Dream%20Act%20Application%20and%
+ 20Cal%20Grant%20GPA%20Verification%20Form%20must%20be%20completed%20and%20
+ filed%20(postmarked)%20between%20October%201%2C%202026%20and%20March%202%2
+ C%202027.\nChecked December 28\, 2026. Date 6249.\nThis is a copy from Mer
+ it Dates and doesn't change by itself. Always confirm with the college.\nM
+ erit Dates: https://meritdates.github.io/colleges/uci
+URL:https://admission.universityofcalifornia.edu/tuition-financial-aid/appl
+ y-for-financial-aid/#:~:text=The%20FAFSA%20or%20California%20Dream%20Act%2
+ 0Application%20and%20Cal%20Grant%20GPA%20Verification%20Form%20must%20be%2
+ 0completed%20and%20filed%20(postmarked)%20between%20October%201%2C%202026%
+ 20and%20March%202%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5114@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, Irvine
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Your eligibility for some grants are dependent on filing your aid ap
+ plication and all required documents by the priority deadlines.”\nThe co
+ llege's words: “03-02-2027 03-02-2027 03-02-2027 2027-28 FAFSA Priority 
+ Deadline 2027-28 FAFSA Priority Deadline”\nRead it on the college's page
+ : https://www.ofas.uci.edu/resource-center/deadlines/index-v2.php#:~:text=
+ 03%2D02%2D2027%2003%2D02%2D2027%2003%2D02%2D2027%202027%2D28%20FAFSA%20Pri
+ ority%20Deadline%202027%2D28%20FAFSA%20Priority%20Deadline\nChecked Decemb
+ er 28\, 2026. Date 5114.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/uci
+URL:https://www.ofas.uci.edu/resource-center/deadlines/index-v2.php#:~:text
+ =03%2D02%2D2027%2003%2D02%2D2027%2003%2D02%2D2027%202027%2D28%20FAFSA%20Pr
+ iority%20Deadline%202027%2D28%20FAFSA%20Priority%20Deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5116@20270501-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, Irvine\, until 11:59 p.m. Paci
+ fic time
+DESCRIPTION:All first-year students\nThe college's words: “New Freshman S
+ tudent SIR Deadline SIR Deadline for incoming freshmen students … 05-01-
+ 2027 N/A N/A”\nRead it on the college's page: https://www.ofas.uci.edu/r
+ esource-center/deadlines/index-v2.php#:~:text=New%20Freshman%20Student%20S
+ IR%20Deadline%20SIR%20Deadline%20for%20incoming%20freshmen%20students\nChe
+ cked December 27\, 2026. Date 5116.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/uci
+URL:https://www.ofas.uci.edu/resource-center/deadlines/index-v2.php#:~:text
+ =New%20Freshman%20Student%20SIR%20Deadline%20SIR%20Deadline%20for%20incomi
+ ng%20freshmen%20students
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5113@20270501-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Accept your honors place (Campuswide Honors Collegium)\, University
+  of California\, Irvine\, until 11:59 p.m. Pacific time
+DESCRIPTION:Invited first-year students (after SIR)\nFor: Campuswide Honors
+  Collegium\nThe college's words: “New Freshman Student SIR Deadline SIR 
+ Deadline for incoming freshmen students 05-01-2027 N/A N/A”\nRead it on 
+ the college's page: https://www.ofas.uci.edu/resource-center/deadlines/ind
+ ex-v2.php#:~:text=New%20Freshman%20Student%20SIR%20Deadline%20SIR%20Deadli
+ ne%20for%20incoming%20freshmen%20students%2005%2D01%2D2027%20N%2FA%20N%2FA
+ \nChecked December 27\, 2026. Date 5113.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/uci
+URL:https://www.ofas.uci.edu/resource-center/deadlines/index-v2.php#:~:text
+ =New%20Freshman%20Student%20SIR%20Deadline%20SIR%20Deadline%20for%20incomi
+ ng%20freshmen%20students%2005%2D01%2D2027%20N%2FA%20N%2FA
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5068@20270531.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:No year given: UC Irvine campuswide scholarships application (enter
+ ing freshmen\, after SIR)\, University of California\, Irvine
+DESCRIPTION:Entering freshmen (after SIR)\nThe college's words: “Entering
+  Freshmen can apply from May 1- May 31 after submitting a Statement of Int
+ ent to Register.”\nRead it on the college's page: https://www.ofas.uci.e
+ du/newly-admitted-students-faq.php#:~:text=Entering%20Freshmen%20can%20app
+ ly%20from%20May%201%2D%20May%2031%20after%20submitting%20a%20Statement%20o
+ f%20Intent%20to%20Register.\nChecked December 27\, 2026. Date 5068.\nThis 
+ is a copy from Merit Dates and doesn't change by itself. Always confirm wi
+ th the college.\nMerit Dates: https://meritdates.github.io/colleges/uci
+URL:https://www.ofas.uci.edu/newly-admitted-students-faq.php#:~:text=Enteri
+ ng%20Freshmen%20can%20apply%20from%20May%201%2D%20May%2031%20after%20submi
+ tting%20a%20Statement%20of%20Intent%20to%20Register.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

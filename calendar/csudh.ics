@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Dominguez Hills
+NAME:Merit Dates: California State University\, Dominguez Hills
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5244@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid\, California State University\, Dominguez Hills
+DESCRIPTION:All first-year students\nThe college's words: “File Free Appl
+ ication for Federal Student Aid (FAFSA) OR a California Dream Act Applicat
+ ion between October 1 and March 2”\nRead it on the college's page: https
+ ://www.calstate.edu/apply/paying-for-college/financial-aid#:~:text=File%20
+ Free%20Application%20for%20Federal%20Student%20Aid%20(FAFSA)%20OR%20a%20Ca
+ lifornia%20Dream%20Act%20Application%20between%20October%201%20and%20March
+ %202\nChecked December 28\, 2026. Date 5244.\nThis is a copy from Merit Da
+ tes and doesn't change by itself. Always confirm with the college.\nMerit 
+ Dates: https://meritdates.github.io/colleges/csudh
+URL:https://www.calstate.edu/apply/paying-for-college/financial-aid#:~:text
+ =File%20Free%20Application%20for%20Federal%20Student%20Aid%20(FAFSA)%20OR%
+ 20a%20California%20Dream%20Act%20Application%20between%20October%201%20and
+ %20March%202
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5243@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, Dominguez Hills
+DESCRIPTION:All first-year students\nThe college's words: “Dominguez Hill
+ s | May 1\, 2027 | $125.00”\nRead it on the college's page: https://www.
+ calstate.edu/apply/casper/Pages/statement-of-intent-to-register.aspx#:~:te
+ xt=Dominguez%20Hills\nChecked December 28\, 2026. Date 5243.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/csudh
+URL:https://www.calstate.edu/apply/casper/Pages/statement-of-intent-to-regi
+ ster.aspx#:~:text=Dominguez%20Hills
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

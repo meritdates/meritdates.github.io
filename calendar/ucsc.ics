@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of California\, Santa Cruz
+NAME:Merit Dates: University of California\, Santa Cruz
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5084@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application for scholarships (UC Santa Cruz scholarships 
+ and 1 more)\, University of California\, Santa Cruz
+DESCRIPTION:All first-year students\nFor: UC Santa Cruz scholarships\, West
+ ern Undergraduate Exchange (WUE)\nWhy it matters\, in the college's words:
+  “WUE recipients save more than $32\,000 per year compared with standard
+  out-of-state tuition\, potentially saving more than $128\,000 over four y
+ ears\, or more than $64\,000 over two years for transfer students.”\nThe
+  college's words: “Applications for the fall quarter must be submitted d
+ uring the filing period of Oct.1 through Nov. 30”\nRead it on the colleg
+ e's page: https://catalog.ucsc.edu/en/current/general-catalog/undergraduat
+ e-information/undergraduate-admission/admission-procedure#:~:text=Applicat
+ ions%20for%20the%20fall%20quarter%20must%20be%20submitted%20during%20the%2
+ 0filing%20period%20of%20Oct.1%20through%20Nov.%2030\nChecked December 27\,
+  2026. Date 5084.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/ucsc
+URL:https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-infor
+ mation/undergraduate-admission/admission-procedure#:~:text=Applications%20
+ for%20the%20fall%20quarter%20must%20be%20submitted%20during%20the%20filing
+ %20period%20of%20Oct.1%20through%20Nov.%2030
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5083@20261130.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Admission application\, University of California\, Santa Cruz
+DESCRIPTION:All first-year students\nThe college's words: “Applications f
+ or the fall quarter must be submitted during the filing period of Oct.1 th
+ rough Nov. 30”\nRead it on the college's page: https://catalog.ucsc.edu/
+ en/current/general-catalog/undergraduate-information/undergraduate-admissi
+ on/admission-procedure#:~:text=Applications%20for%20the%20fall%20quarter%2
+ 0must%20be%20submitted%20during%20the%20filing%20period%20of%20Oct.1%20thr
+ ough%20Nov.%2030\nChecked December 27\, 2026. Date 5083.\nThis is a copy f
+ rom Merit Dates and doesn't change by itself. Always confirm with the coll
+ ege.\nMerit Dates: https://meritdates.github.io/colleges/ucsc
+URL:https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-infor
+ mation/undergraduate-admission/admission-procedure#:~:text=Applications%20
+ for%20the%20fall%20quarter%20must%20be%20submitted%20during%20the%20filing
+ %20period%20of%20Oct.1%20through%20Nov.%2030
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5145@20270122.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Music Department's Prospective/Incoming Student Scholarship applica
+ tion and recording of two solo pieces (Performers\, regardless of intended
+  major)\, University of California\, Santa Cruz
+DESCRIPTION:Performers\, regardless of intended major\nWhy it matters\, in 
+ the college's words: “Award offers can range anywhere from $650-$6\,000.
+ ”\nThe college's words: “27-28 Prospective Student Scholarship Deadlin
+ e: January 22nd\, 2027.”\nRead it on the college's page: https://music.u
+ csc.edu/academics/undergraduate_studies/scholarships/#:~:text=27%2D28%20Pr
+ ospective%20Student%20Scholarship%20Deadline%3A%20January%2022nd%2C%202027
+ .\nChecked December 27\, 2026. Date 5145.\nThis is a copy from Merit Dates
+  and doesn't change by itself. Always confirm with the college.\nMerit Dat
+ es: https://meritdates.github.io/colleges/ucsc
+URL:https://music.ucsc.edu/academics/undergraduate_studies/scholarships/#:~
+ :text=27%2D28%20Prospective%20Student%20Scholarship%20Deadline%3A%20Januar
+ y%2022nd%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5157@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA for scholarships (priority) (Caldwell Access Scholarship)\, U
+ niversity of California\, Santa Cruz
+DESCRIPTION:Domestic non-California\, financial need\nFor: Caldwell Access 
+ Scholarship\nWhy it matters\, in the college's words: “Awards range from
+  $5\,000 to $50\,000 per year\, with the highest awards covering the full 
+ cost to attend after other grants and scholarships.”\nThe college's word
+ s: “Newly admitted domestic non-California first-year and transfer stude
+ nts are automatically considered after submitting the FAFSA by the March 2
+  priority deadline. No separate scholarship application is required.”\nR
+ ead it on the college's page: https://financialaid.ucsc.edu/types-of-aid/s
+ cholarships/#:~:text=Newly%20admitted%20domestic%20non%2DCalifornia%20firs
+ t%2Dyear%20and%20transfer%20students%20are%20automatically%20considered%20
+ after%20submitting%20the%20FAFSA%20by%20the%20March%202%20priority%20deadl
+ ine.%20No%20separate%20scholarship%20application%20is%20required.\nChecked
+  December 27\, 2026. Date 5157.\nThis is a copy from Merit Dates and doesn
+ 't change by itself. Always confirm with the college.\nMerit Dates: https:
+ //meritdates.github.io/colleges/ucsc
+URL:https://financialaid.ucsc.edu/types-of-aid/scholarships/#:~:text=Newly%
+ 20admitted%20domestic%20non%2DCalifornia%20first%2Dyear%20and%20transfer%2
+ 0students%20are%20automatically%20considered%20after%20submitting%20the%20
+ FAFSA%20by%20the%20March%202%20priority%20deadline.%20No%20separate%20scho
+ larship%20application%20is%20required.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6252@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of California\, Santa Cruz
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “If you’re a California resident and a new Cal Grant applicant\, you m
+ ust also submit a GPA Verification Form to the California Student Aid Comm
+ ission by March 2.”\nRead it on the college's page: https://financialaid
+ .ucsc.edu/managing-aid/financial-aid-timeline/#:~:text=If%20you%E2%80%99re
+ %20a%20California%20resident%20and%20a%20new%20Cal%20Grant%20applicant%2C%
+ 20you%20must%20also%20submit%20a%20GPA%20Verification%20Form%20to%20the%20
+ California%20Student%20Aid%20Commission%20by%20March%202.\nChecked Decembe
+ r 28\, 2026. Date 6252.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/ucsc
+URL:https://financialaid.ucsc.edu/managing-aid/financial-aid-timeline/#:~:t
+ ext=If%20you%E2%80%99re%20a%20California%20resident%20and%20a%20new%20Cal%
+ 20Grant%20applicant%2C%20you%20must%20also%20submit%20a%20GPA%20Verificati
+ on%20Form%20to%20the%20California%20Student%20Aid%20Commission%20by%20Marc
+ h%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5086@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, University of California\, Santa Cruz
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Meeting this deadline ensures full consideration for all types of ai
+ d offered at UC Santa Cruz.”\nThe college's words: “Submit your FAFSA 
+ or Dream Application for the next academic year by March 2\, the priority 
+ deadline for undergraduates.”\nRead it on the college's page: https://fi
+ nancialaid.ucsc.edu/managing-aid/financial-aid-timeline/#:~:text=Submit%20
+ your%20FAFSA%20or%20Dream%20Application%20for%20the%20next%20academic%20ye
+ ar%20by%20March%202%2C%20the%20priority%20deadline%20for%20undergraduates.
+ \nChecked December 28\, 2026. Date 5086.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/ucsc
+URL:https://financialaid.ucsc.edu/managing-aid/financial-aid-timeline/#:~:t
+ ext=Submit%20your%20FAFSA%20or%20Dream%20Application%20for%20the%20next%20
+ academic%20year%20by%20March%202%2C%20the%20priority%20deadline%20for%20un
+ dergraduates.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5087@20270501-2359.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, University of California\, Santa Cruz\, until 11:59:59 p.
+ m. Pacific time
+DESCRIPTION:All first-year students\nThe college's words: “May 1\, 2027 -
+  First-year admission acceptance due online on the MyUCSC Student Portal a
+ nd pay required fees and deposits”\nRead it on the college's page: https
+ ://admissions.ucsc.edu/posts/dates-deadlines#:~:text=May%201%2C%202027%20%
+ 2D%20First%2Dyear%20admission%20acceptance%20due%20online%20on%20the%20MyU
+ CSC%20Student%20Portal%20and%20pay%20required%20fees%20and%20deposits\nChe
+ cked December 27\, 2026. Date 5087.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/ucsc
+URL:https://admissions.ucsc.edu/posts/dates-deadlines#:~:text=May%201%2C%20
+ 2027%20%2D%20First%2Dyear%20admission%20acceptance%20due%20online%20on%20t
+ he%20MyUCSC%20Student%20Portal%20and%20pay%20required%20fees%20and%20depos
+ its
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

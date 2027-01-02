@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: California State University\, Chico
+NAME:Merit Dates: California State University\, Chico
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5412@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Admission application\, California State University\, Chico
+DESCRIPTION:All first-year students\nNotice from the college: “The applic
+ ation deadline is subject to change.”\nThe college's words: “Fall 2027
+  application period: August 1\, 2026—January 31\, 2027.”\nRead it on t
+ he college's page: https://www.csuchico.edu/admissions/resources/undergrad
+ uate-deadlines.shtml#:~:text=Fall%202027%20application%20period%3A%20Augus
+ t%201%2C%202026%E2%80%94January%2031%2C%202027.\nChecked December 28\, 202
+ 6. Date 5412.\nThis is a copy from Merit Dates and doesn't change by itsel
+ f. Always confirm with the college.\nMerit Dates: https://meritdates.githu
+ b.io/colleges/csuchico
+URL:https://www.csuchico.edu/admissions/resources/undergraduate-deadlines.s
+ html#:~:text=Fall%202027%20application%20period%3A%20August%201%2C%202026%
+ E2%80%94January%2031%2C%202027.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5422@20270131.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:No year given: Letters of recommendation (Educational Opportunity P
+ rogram)\, California State University\, Chico
+DESCRIPTION:Low-income\, first-gen\, CA or AB 540\nFor: Educational Opportu
+ nity Program\nThe college's words: “All applicants are required to submi
+ t two recommendation forms by January 31st.”\nRead it on the college's p
+ age: https://www.csuchico.edu/eop/admissions/apply.shtml#:~:text=All%20app
+ licants%20are%20required%20to%20submit%20two%20recommendation%20forms%20by
+ %20January%2031st.\nChecked December 27\, 2026. Date 5422.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/csuchico
+URL:https://www.csuchico.edu/eop/admissions/apply.shtml#:~:text=All%20appli
+ cants%20are%20required%20to%20submit%20two%20recommendation%20forms%20by%2
+ 0January%2031st.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5414@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Scholarship application (Wildcat Scholarships and 1 more)\, Califor
+ nia State University\, Chico
+DESCRIPTION:All first-year students\nFor: Wildcat Scholarships\, Alumni Ass
+ ociation Scholarships\nThe college's words: “January 2–February 15\, 2
+ 027: Apply for Wildcat Scholarships”\nRead it on the college's page: htt
+ ps://www.csuchico.edu/admissions/resources/undergraduate-deadlines.shtml#:
+ ~:text=January%202%E2%80%93February%2015%2C%202027%3A%20Apply%20for%20Wild
+ cat%20Scholarships\nChecked December 28\, 2026. Date 5414.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/csuchico
+URL:https://www.csuchico.edu/admissions/resources/undergraduate-deadlines.s
+ html#:~:text=January%202%E2%80%93February%2015%2C%202027%3A%20Apply%20for%
+ 20Wildcat%20Scholarships
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5417@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (prior
+ ity)\, California State University\, Chico
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Also\, be sure to file your FAFSA or CADAA by March 2 to be eligible
+  for need-based Wildcat Scholarships”\nThe college's words: “March 2\,
+  2027: Priority filing deadline for the FAFSA and CADAA financial aid appl
+ ications.”\nRead it on the college's page: https://www.csuchico.edu/admi
+ ssions/resources/undergraduate-deadlines.shtml#:~:text=March%202%2C%202027
+ %3A%20Priority%20filing%20deadline%20for%20the%20FAFSA%20and%20CADAA%20fin
+ ancial%20aid%20applications.\nChecked December 28\, 2026. Date 5417.\nThis
+  is a copy from Merit Dates and doesn't change by itself. Always confirm w
+ ith the college.\nMerit Dates: https://meritdates.github.io/colleges/csuch
+ ico
+URL:https://www.csuchico.edu/admissions/resources/undergraduate-deadlines.s
+ html#:~:text=March%202%2C%202027%3A%20Priority%20filing%20deadline%20for%2
+ 0the%20FAFSA%20and%20CADAA%20financial%20aid%20applications.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5420@20270416.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:No year given: Deposit (Priority lottery for on-campus housing)\, C
+ alifornia State University\, Chico
+DESCRIPTION:Domestic students\nFor: Priority lottery for on-campus housing
+ \nNotice from the college: “Students who accept on April 16 or later can
+  still apply to be placed in on-campus Housing on a first-come\, first-ser
+ ved basis.”\nWhy it matters\, in the college's words: “by April 16 to 
+ enter the priority lottery for on-campus housing.”\nThe college's words:
+  “Accept Your Admissions Offer by April 16 to enter the priority lottery
+  for on-campus housing.”\nRead it on the college's page: https://www.csu
+ chico.edu/admissions/resources/undergraduate-deadlines.shtml#:~:text=Accep
+ t%20Your%20Admissions%20Offer%20by%20April%2016%20to%20enter%20the%20prior
+ ity%20lottery%20for%20on%2Dcampus%20housing.\nChecked December 28\, 2026. 
+ Date 5420.\nThis is a copy from Merit Dates and doesn't change by itself. 
+ Always confirm with the college.\nMerit Dates: https://meritdates.github.i
+ o/colleges/csuchico
+URL:https://www.csuchico.edu/admissions/resources/undergraduate-deadlines.s
+ html#:~:text=Accept%20Your%20Admissions%20Offer%20by%20April%2016%20to%20e
+ nter%20the%20priority%20lottery%20for%20on%2Dcampus%20housing.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5418@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deposit\, California State University\, Chico
+DESCRIPTION:All first-year students\nNotice from the college: “Students a
+ dmitted within the two weeks before the deadline or after the deadline wil
+ l have two weeks from their admit date to accept their offer of admission.
+ ”\nThe college's words: “Make sure to accept your offer by November 15
+  for spring or May 1 for fall.”\nRead it on the college's page: https://
+ www.csuchico.edu/admissions/first-time/accepted.shtml#:~:text=Make%20sure%
+ 20to%20accept%20your%20offer%20by%20November%2015%20for%20spring%20or%20Ma
+ y%201%20for%20fall.\nChecked December 28\, 2026. Date 5418.\nThis is a cop
+ y from Merit Dates and doesn't change by itself. Always confirm with the c
+ ollege.\nMerit Dates: https://meritdates.github.io/colleges/csuchico
+URL:https://www.csuchico.edu/admissions/first-time/accepted.shtml#:~:text=M
+ ake%20sure%20to%20accept%20your%20offer%20by%20November%2015%20for%20sprin
+ g%20or%20May%201%20for%20fall.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

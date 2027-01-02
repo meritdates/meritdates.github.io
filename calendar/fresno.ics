@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Fresno Pacific University
+NAME:Merit Dates: Fresno Pacific University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5486@20270102.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Paragon Scholarship application and scholarship materials (Admitted
+ \, with President's Scholarship)\, Fresno Pacific University
+DESCRIPTION:Admitted\, with President's Scholarship\nThe college's words: 
+ “Applications due by January 2.”\nRead it on the college's page: https
+ ://www.fresno.edu/departments/student-financial-services/types-aid/institu
+ tional-aid#:~:text=Applications%20due%20by%20January%202.\nChecked Decembe
+ r 28\, 2026. Date 5486.\nThis is a copy from Merit Dates and doesn't chang
+ e by itself. Always confirm with the college.\nMerit Dates: https://meritd
+ ates.github.io/colleges/fresno
+URL:https://www.fresno.edu/departments/student-financial-services/types-aid
+ /institutional-aid#:~:text=Applications%20due%20by%20January%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5491@20270102.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:FAFSA for financial aid (Paragon Scholarship)\, Fresno Pacific Univ
+ ersity
+DESCRIPTION:Paragon Scholarship applicants\nFor: Paragon Scholarship\nThe c
+ ollege's words: “Applications due by January 2.”\nRead it on the colle
+ ge's page: https://www.fresno.edu/departments/student-financial-services/t
+ ypes-aid/institutional-aid#:~:text=Applications%20due%20by%20January%202.
+ \nChecked December 28\, 2026. Date 5491.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/fresno
+URL:https://www.fresno.edu/departments/student-financial-services/types-aid
+ /institutional-aid#:~:text=Applications%20due%20by%20January%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5487@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Admission application and scholarship application fo
+ r scholarships\, Fresno Pacific University
+DESCRIPTION:All first-year students\nThe college's words: “completion of 
+ the scholarship portion of the application at the time of admission and pr
+ ior to the February 1 deadline.”\nRead it on the college's page: https:/
+ /www.fresno.edu/departments/student-financial-services/applying-financial-
+ aid#:~:text=completion%20of%20the%20scholarship%20portion%20of%20the%20app
+ lication%20at%20the%20time%20of%20admission%20and%20prior%20to%20the%20Feb
+ ruary%201%20deadline.\nChecked December 28\, 2026. Date 5487.\nThis is a c
+ opy from Merit Dates and doesn't change by itself. Always confirm with the
+  college.\nMerit Dates: https://meritdates.github.io/colleges/fresno
+URL:https://www.fresno.edu/departments/student-financial-services/applying-
+ financial-aid#:~:text=completion%20of%20the%20scholarship%20portion%20of%2
+ 0the%20application%20at%20the%20time%20of%20admission%20and%20prior%20to%2
+ 0the%20February%201%20deadline.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5484@20270301.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:No year given: Admission application (priority 2)\, Fresno Pacific 
+ University
+DESCRIPTION:All first-year students\nThe college's words: “Priority Appli
+ cation Deadline 2: March 1”\nRead it on the college's page: https://www.
+ fresno.edu/sites/default/files/documents/undergraduate-admission/tug-admis
+ sion-application-2026-2027-2026-07-17-accessible.pdf#:~:text=Priority%20Ap
+ plication%20Deadline%202%3A%20March%201\nChecked December 28\, 2026. Date 
+ 5484.\nThis is a copy from Merit Dates and doesn't change by itself. Alway
+ s confirm with the college.\nMerit Dates: https://meritdates.github.io/col
+ leges/fresno
+URL:https://www.fresno.edu/sites/default/files/documents/undergraduate-admi
+ ssion/tug-admission-application-2026-2027-2026-07-17-accessible.pdf#:~:tex
+ t=Priority%20Application%20Deadline%202%3A%20March%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5492@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority) (Cal Grant and 1 more)\, Fresno Pacific University
+DESCRIPTION:All first-year students\nFor: Cal Grant\, State and Institution
+ al funds\nWhy it matters\, in the college's words: “Applications receive
+ d after the priority deadline will still be eligible for federal aid such 
+ as the Pell Grant and Direct Loans.”\nThe college's words: “You (and y
+ our parents if applicable) may estimate your income information as accurat
+ ely as possible in order to complete the form and submit it by the Fresno 
+ Pacific University priority deadline of March 2.”\nRead it on the colleg
+ e's page: https://www.fresno.edu/departments/student-financial-services/ap
+ plying-financial-aid#:~:text=You%20(and%20your%20parents%20if%20applicable
+ )%20may%20estimate%20your%20income%20information%20as%20accurately%20as%20
+ possible%20in%20order%20to%20complete%20the%20form%20and%20submit%20it%20b
+ y%20the%20Fresno%20Pacific%20University%20priority%20deadline%20of%20March
+ %202.\nChecked December 27\, 2026. Date 5492.\nThis is a copy from Merit D
+ ates and doesn't change by itself. Always confirm with the college.\nMerit
+  Dates: https://meritdates.github.io/colleges/fresno
+URL:https://www.fresno.edu/departments/student-financial-services/applying-
+ financial-aid#:~:text=You%20(and%20your%20parents%20if%20applicable)%20may
+ %20estimate%20your%20income%20information%20as%20accurately%20as%20possibl
+ e%20in%20order%20to%20complete%20the%20form%20and%20submit%20it%20by%20the
+ %20Fresno%20Pacific%20University%20priority%20deadline%20of%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5493@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Fresno Pacific University
+DESCRIPTION:All first-year students\nThe college's words: “FPU adheres to
+  the National Candidate Reply date of May 1 for admission and financial ai
+ d purposes.”\nRead it on the college's page: https://www.fresno.edu/unde
+ rgraduate/admission/accepted-students/new-student-enrollment#:~:text=FPU%2
+ 0adheres%20to%20the%20National%20Candidate%20Reply%20date%20of%20May%201%2
+ 0for%20admission%20and%20financial%20aid%20purposes.\nChecked December 28
+ \, 2026. Date 5493.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/fresno
+URL:https://www.fresno.edu/undergraduate/admission/accepted-students/new-st
+ udent-enrollment#:~:text=FPU%20adheres%20to%20the%20National%20Candidate%2
+ 0Reply%20date%20of%20May%201%20for%20admission%20and%20financial%20aid%20p
+ urposes.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5489@20270701.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:No year given: Mennonite Brethren Scholarship application (full-tim
+ e students at an MB church)\, Fresno Pacific University
+DESCRIPTION:Full-time students at an MB church\nThe college's words: “A s
+ eparate verification form will need to be submitted for this scholarship b
+ y July 1.”\nRead it on the college's page: https://www.fresno.edu/sites/
+ default/files/documents/undergraduate-admission/tug-admission-application-
+ 2026-2027-2026-07-17-accessible.pdf#:~:text=A%20separate%20verification%20
+ form%20will%20need%20to%20be%20submitted%20for%20this%20scholarship%20by%2
+ 0July%201.\nChecked December 28\, 2026. Date 5489.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/fresno
+URL:https://www.fresno.edu/sites/default/files/documents/undergraduate-admi
+ ssion/tug-admission-application-2026-2027-2026-07-17-accessible.pdf#:~:tex
+ t=A%20separate%20verification%20form%20will%20need%20to%20be%20submitted%2
+ 0for%20this%20scholarship%20by%20July%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5485@20270801.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:No year given: Admission application (regular)\, Fresno Pacific Uni
+ versity
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Applications received after the regular application deadline may Fal
+ l term be deferred to the next term of enrollment.”\nThe college's words
+ : “Regular Application Deadline: August 1”\nRead it on the college's p
+ age: https://www.fresno.edu/sites/default/files/documents/undergraduate-ad
+ mission/tug-admission-application-2026-2027-2026-07-17-accessible.pdf#:~:t
+ ext=Regular%20Application%20Deadline%3A%20August%201\nChecked December 28
+ \, 2026. Date 5485.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/fresno
+URL:https://www.fresno.edu/sites/default/files/documents/undergraduate-admi
+ ssion/tug-admission-application-2026-2027-2026-07-17-accessible.pdf#:~:tex
+ t=Regular%20Application%20Deadline%3A%20August%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

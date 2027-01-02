@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Point Loma Nazarene University
+NAME:Merit Dates: Point Loma Nazarene University
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6170@20261115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:No year given: Admission application (early action)\, Point Loma Na
+ zarene University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “Students are required to apply for Early Action (November 15 deadlin
+ e) to be considered for nursing.”\nThe college's words: “Early Action 
+ Deadline: November 15”\nRead it on the college's page: https://www.point
+ loma.edu/undergraduate/admissions/checklists-deadlines#:~:text=Early%20Act
+ ion%20Deadline%3A%20November%2015\nChecked December 28\, 2026. Date 6170.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /pointloma
+URL:https://www.pointloma.edu/undergraduate/admissions/checklists-deadlines
+ #:~:text=Early%20Action%20Deadline%3A%20November%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6172@20270201.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:No year given: Admission application and admission materials for sc
+ holarships (University Honors Scholarship)\, Point Loma Nazarene Universit
+ y
+DESCRIPTION:President's Scholarship qualifiers\nFor: University Honors Scho
+ larship\nWhy it matters\, in the college's words: “All students who qual
+ ity for President’s Scholarships by February 1 will be considered for th
+ e University Honors Scholarship.”\nThe college's words: “All students 
+ who quality for President’s Scholarships by February 1 will be considere
+ d for the University Honors Scholarship.”\nRead it on the college's page
+ : https://www.pointloma.edu/offices/student-financial-services/undergradua
+ te-student-financial-services/types-aid/scholarships#:~:text=All%20student
+ s%20who%20quality%20for%20President%E2%80%99s%20Scholarships%20by%20Februa
+ ry%201%20will%20be%20considered%20for%20the%20University%20Honors%20Schola
+ rship.\nChecked December 28\, 2026. Date 6172.\nThis is a copy from Merit 
+ Dates and doesn't change by itself. Always confirm with the college.\nMeri
+ t Dates: https://meritdates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/offices/student-financial-services/undergradu
+ ate-student-financial-services/types-aid/scholarships#:~:text=All%20studen
+ ts%20who%20quality%20for%20President%E2%80%99s%20Scholarships%20by%20Febru
+ ary%201%20will%20be%20considered%20for%20the%20University%20Honors%20Schol
+ arship.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6176@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: Honors Program application (invited students in elig
+ ible majors)\, Point Loma Nazarene University
+DESCRIPTION:Invited students in eligible majors\nThe college's words: “Th
+ e application opens early January and is due by February 15th.”\nRead it
+  on the college's page: https://www.pointloma.edu/undergraduate/programs/h
+ onors-programs#:~:text=The%20application%20opens%20early%20January%20and%2
+ 0is%20due%20by%20February%2015th.\nChecked December 28\, 2026. Date 6176.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /pointloma
+URL:https://www.pointloma.edu/undergraduate/programs/honors-programs#:~:tex
+ t=The%20application%20opens%20early%20January%20and%20is%20due%20by%20Febr
+ uary%2015th.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6171@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: Admission application (general admission) (All major
+ s except Nursing)\, Point Loma Nazarene University
+DESCRIPTION:All majors except Nursing\nThe college's words: “Fall General
+  Admissions Deadline: February 15”\nRead it on the college's page: https
+ ://www.pointloma.edu/undergraduate/admissions/checklists-deadlines#:~:text
+ =Fall%20General%20Admissions%20Deadline%3A%20February%2015\nChecked Decemb
+ er 28\, 2026. Date 6171.\nThis is a copy from Merit Dates and doesn't chan
+ ge by itself. Always confirm with the college.\nMerit Dates: https://merit
+ dates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/undergraduate/admissions/checklists-deadlines
+ #:~:text=Fall%20General%20Admissions%20Deadline%3A%20February%2015
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6178@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, Point Loma Nazarene University
+DESCRIPTION:California residents and AB 540 students\nThe college's words: 
+ “The GPA Verification Form must be submitted by March 2.”\nRead it on 
+ the college's page: https://www.pointloma.edu/offices/student-financial-se
+ rvices/undergraduate-student-financial-services/applying-aid#:~:text=The%2
+ 0GPA%20Verification%20Form%20must%20be%20submitted%20by%20March%202.\nChec
+ ked December 28\, 2026. Date 6178.\nThis is a copy from Merit Dates and do
+ esn't change by itself. Always confirm with the college.\nMerit Dates: htt
+ ps://meritdates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/offices/student-financial-services/undergradu
+ ate-student-financial-services/applying-aid#:~:text=The%20GPA%20Verificati
+ on%20Form%20must%20be%20submitted%20by%20March%202.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6177@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA and California Dream Act Application for finan
+ cial aid (priority)\, Point Loma Nazarene University
+DESCRIPTION:All first-year students\nWhy it matters\, in the college's word
+ s: “to be eligible for the most state\, federal\, and institutional aid 
+ available”\nThe college's words: “Although March 2 is our priority dea
+ dline”\nRead it on the college's page: https://www.pointloma.edu/offices
+ /student-financial-services/undergraduate-student-financial-services/apply
+ ing-aid#:~:text=Although%20March%202%20is%20our%20priority%20deadline\nChe
+ cked December 28\, 2026. Date 6177.\nThis is a copy from Merit Dates and d
+ oesn't change by itself. Always confirm with the college.\nMerit Dates: ht
+ tps://meritdates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/offices/student-financial-services/undergradu
+ ate-student-financial-services/applying-aid#:~:text=Although%20March%202%2
+ 0is%20our%20priority%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6179@20270410.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:No year given: Deposit (Nursing)\, Point Loma Nazarene University
+DESCRIPTION:Nursing majors\nFor: Nursing\nWhy it matters\, in the college's
+  words: “if an admitted nursing student submits a deposit after April 10
+ \, they're required to change their major and will not have the opportunit
+ y to join the nursing waitlist”\nThe college's words: “Fall\, nursing:
+  April 10”\nRead it on the college's page: https://www.pointloma.edu/und
+ ergraduate/admissions/checklists-deadlines#:~:text=Fall%2C%20nursing%3A%20
+ April%2010\nChecked December 28\, 2026. Date 6179.\nThis is a copy from Me
+ rit Dates and doesn't change by itself. Always confirm with the college.\n
+ Merit Dates: https://meritdates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/undergraduate/admissions/checklists-deadlines
+ #:~:text=Fall%2C%20nursing%3A%20April%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6180@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit (All majors except Nursing)\, Point Loma Naz
+ arene University
+DESCRIPTION:All majors except Nursing\nThe college's words: “Fall\, non-n
+ ursing: May 1”\nRead it on the college's page: https://www.pointloma.edu
+ /undergraduate/admissions/checklists-deadlines#:~:text=Fall%2C%20non%2Dnur
+ sing%3A%20May%201\nChecked December 28\, 2026. Date 6180.\nThis is a copy 
+ from Merit Dates and doesn't change by itself. Always confirm with the col
+ lege.\nMerit Dates: https://meritdates.github.io/colleges/pointloma
+URL:https://www.pointloma.edu/undergraduate/admissions/checklists-deadlines
+ #:~:text=Fall%2C%20non%2Dnursing%3A%20May%201
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

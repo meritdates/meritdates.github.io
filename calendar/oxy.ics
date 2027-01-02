@@ -1,0 +1,247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: Occidental College
+NAME:Merit Dates: Occidental College
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-5975@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application\, admission materials and opti
+ onal arts supplement for scholarships (early decision II) (Occidental Comm
+ itment Scholarship)\, Occidental College
+DESCRIPTION:All first-year students\nFor: Occidental Commitment Scholarship
+ \nWhy it matters\, in the college's words: “All students admitted throug
+ h Early Decision I or Early Decision II will receive the Occidental Commit
+ ment Scholarship—a guaranteed minimum $20\,000 annual scholarship\, rene
+ wable for a total of four years ($80\,000 total).”\nThe college's words:
+  “Early Decision II | January 10”\nRead it on the college's page: http
+ s://www.oxy.edu/admission-aid/affordability/scholarship#:~:text=Early%20De
+ cision%20II\nChecked December 28\, 2026. Date 5975.\nThis is a copy from M
+ erit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/oxy
+URL:https://www.oxy.edu/admission-aid/affordability/scholarship#:~:text=Ear
+ ly%20Decision%20II
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5984@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (e
+ arly decision II) (Occidental's Cal Grant Promise)\, Occidental College
+DESCRIPTION:California residents and AB 540 students\nFor: Occidental's Cal
+  Grant Promise\nWhy it matters\, in the college's words: “you must apply
+  for financial aid by Occidental’s deadline to be considered for full tu
+ ition coverage through the Cal Grant Promise.”\nThe college's words: “
+ Early Decision II by January 10”\nRead it on the college's page: https:/
+ /www.oxy.edu/financial-aid#:~:text=Early%20Decision%20II%20by%20January%20
+ 10\nChecked December 28\, 2026. Date 5984.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/oxy
+URL:https://www.oxy.edu/financial-aid#:~:text=Early%20Decision%20II%20by%20
+ January%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5985@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (r
+ egular decision) (Occidental's Cal Grant Promise)\, Occidental College
+DESCRIPTION:California residents and AB 540 students\nFor: Occidental's Cal
+  Grant Promise\nWhy it matters\, in the college's words: “you must apply
+  for financial aid by Occidental’s deadline to be considered for full tu
+ ition coverage through the Cal Grant Promise.”\nThe college's words: “
+ Regular Decision by January 10”\nRead it on the college's page: https://
+ www.oxy.edu/financial-aid#:~:text=Regular%20Decision%20by%20January%2010\n
+ Checked December 28\, 2026. Date 5985.\nThis is a copy from Merit Dates an
+ d doesn't change by itself. Always confirm with the college.\nMerit Dates:
+  https://meritdates.github.io/colleges/oxy
+URL:https://www.oxy.edu/financial-aid#:~:text=Regular%20Decision%20by%20Jan
+ uary%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5980@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: FAFSA\, California Dream Act Application\, CSS Profi
+ le and tax papers for financial aid (early decision II) (need-based financ
+ ial aid and 1 more)\, Occidental College
+DESCRIPTION:All first-year students\nFor: need-based financial aid\, Occide
+ ntal's Cal Grant Promise\nNotice from the college: “Following a recent c
+ ybersecurity incident\, College Board's CSS Profile and IDOC services rema
+ in unavailable. This disruption is affecting Occidental's ability to acces
+ s previously submitted financial aid materials as well as students' abilit
+ y to submit new materials. If you have already submitted your materials\, 
+ there is no need to resubmit them at this time. If you have yet to complet
+ e your CSS Profile or upload supporting documents to IDOC\, please await f
+ urther guidance.”\nWhy it matters\, in the college's words: “Missing t
+ hese deadlines may affect the review of your application and financial aid
+  offer.”\nThe college's words: “Early Decision II by January 10”\nRe
+ ad it on the college's page: https://www.oxy.edu/financial-aid#:~:text=Ear
+ ly%20Decision%20II%20by%20January%2010\nChecked December 28\, 2026. Date 5
+ 980.\nThis is a copy from Merit Dates and doesn't change by itself. Always
+  confirm with the college.\nMerit Dates: https://meritdates.github.io/coll
+ eges/oxy
+URL:https://www.oxy.edu/financial-aid#:~:text=Early%20Decision%20II%20by%20
+ January%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5981@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: FAFSA\, California Dream Act Application\, CSS Profi
+ le and tax papers for financial aid (regular decision) (need-based financi
+ al aid and 1 more)\, Occidental College
+DESCRIPTION:All first-year students\nFor: need-based financial aid\, Occide
+ ntal's Cal Grant Promise\nNotice from the college: “Following a recent c
+ ybersecurity incident\, College Board's CSS Profile and IDOC services rema
+ in unavailable. This disruption is affecting Occidental's ability to acces
+ s previously submitted financial aid materials as well as students' abilit
+ y to submit new materials. If you have already submitted your materials\, 
+ there is no need to resubmit them at this time. If you have yet to complet
+ e your CSS Profile or upload supporting documents to IDOC\, please await f
+ urther guidance.”\nWhy it matters\, in the college's words: “Missing t
+ hese deadlines may affect the review of your application and financial aid
+  offer.”\nThe college's words: “Regular Decision by January 10”\nRea
+ d it on the college's page: https://www.oxy.edu/financial-aid#:~:text=Regu
+ lar%20Decision%20by%20January%2010\nChecked December 28\, 2026. Date 5981.
+ \nThis is a copy from Merit Dates and doesn't change by itself. Always con
+ firm with the college.\nMerit Dates: https://meritdates.github.io/colleges
+ /oxy
+URL:https://www.oxy.edu/financial-aid#:~:text=Regular%20Decision%20by%20Jan
+ uary%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5972@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application\, admission materials and opti
+ onal arts supplement (early decision II)\, Occidental College
+DESCRIPTION:All first-year students\nThe college's words: “Early Decision
+  II Deadline: January 10”\nRead it on the college's page: https://www.ox
+ y.edu/admission-aid/first-year/application-deadlines#:~:text=Early%20Decis
+ ion%20II%20Deadline%3A%20January%2010\nChecked December 28\, 2026. Date 59
+ 72.\nThis is a copy from Merit Dates and doesn't change by itself. Always 
+ confirm with the college.\nMerit Dates: https://meritdates.github.io/colle
+ ges/oxy
+URL:https://www.oxy.edu/admission-aid/first-year/application-deadlines#:~:t
+ ext=Early%20Decision%20II%20Deadline%3A%20January%2010
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5973@20270110.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No year given: Admission application\, admission materials and opti
+ onal arts supplement (regular decision)\, Occidental College
+DESCRIPTION:All first-year students\nThe college's words: “Regular Decisi
+ on | January 10”\nRead it on the college's page: https://www.oxy.edu/adm
+ ission-aid/first-year/application-deadlines#:~:text=Regular%20Decision\nCh
+ ecked December 28\, 2026. Date 5973.\nThis is a copy from Merit Dates and 
+ doesn't change by itself. Always confirm with the college.\nMerit Dates: h
+ ttps://meritdates.github.io/colleges/oxy
+URL:https://www.oxy.edu/admission-aid/first-year/application-deadlines#:~:t
+ ext=Regular%20Decision
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5987@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: Cal Grant GPA Verification Form for financial aid (C
+ alifornia residents and AB 540 students)\, Occidental College
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “by March 2 in order to be considered for a Cal Gran
+ t.”\nThe college's words: “You must file the FAFSA and submit the GPA 
+ Verification form to the California Student Aid Commission (CSAC) by March
+  2 in order to be considered for a Cal Grant.”\nRead it on the college's
+  page: https://www.oxy.edu/financial-aid/apply#:~:text=You%20must%20file%2
+ 0the%20FAFSA%20and%20submit%20the%20GPA%20Verification%20form%20to%20the%2
+ 0California%20Student%20Aid%20Commission%20(CSAC)%20by%20March%202%20in%20
+ order%20to%20be%20considered%20for%20a%20Cal%20Grant.\nChecked December 28
+ \, 2026. Date 5987.\nThis is a copy from Merit Dates and doesn't change by
+  itself. Always confirm with the college.\nMerit Dates: https://meritdates
+ .github.io/colleges/oxy
+URL:https://www.oxy.edu/financial-aid/apply#:~:text=You%20must%20file%20the
+ %20FAFSA%20and%20submit%20the%20GPA%20Verification%20form%20to%20the%20Cal
+ ifornia%20Student%20Aid%20Commission%20(CSAC)%20by%20March%202%20in%20orde
+ r%20to%20be%20considered%20for%20a%20Cal%20Grant.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5986@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:No year given: FAFSA for financial aid (Cal Grant)\, Occidental Col
+ lege
+DESCRIPTION:California residents\nFor: Cal Grant\nWhy it matters\, in the c
+ ollege's words: “by March 2 in order to be considered for a Cal Grant.
+ ”\nThe college's words: “You must file the FAFSA and submit the GPA Ve
+ rification form to the California Student Aid Commission (CSAC) by March 2
+  in order to be considered for a Cal Grant.”\nRead it on the college's p
+ age: https://www.oxy.edu/financial-aid/apply#:~:text=You%20must%20file%20t
+ he%20FAFSA%20and%20submit%20the%20GPA%20Verification%20form%20to%20the%20C
+ alifornia%20Student%20Aid%20Commission%20(CSAC)%20by%20March%202%20in%20or
+ der%20to%20be%20considered%20for%20a%20Cal%20Grant.\nChecked December 28\,
+  2026. Date 5986.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/oxy
+URL:https://www.oxy.edu/financial-aid/apply#:~:text=You%20must%20file%20the
+ %20FAFSA%20and%20submit%20the%20GPA%20Verification%20form%20to%20the%20Cal
+ ifornia%20Student%20Aid%20Commission%20(CSAC)%20by%20March%202%20in%20orde
+ r%20to%20be%20considered%20for%20a%20Cal%20Grant.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-5988@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, Occidental College
+DESCRIPTION:Admitted first-year students\nWhy it matters\, in the college's
+  words: “Be sure to submit the reply form by the deadline to secure your
+  spot in the class.”\nThe college's words: “For first-year admits\, th
+ e deadline to submit your reply form and enrollment deposit to Occidental 
+ College is May 1.”\nRead it on the college's page: https://www.oxy.edu/a
+ dmission-aid/admitted-students#:~:text=For%20first%2Dyear%20admits%2C%20th
+ e%20deadline%20to%20submit%20your%20reply%20form%20and%20enrollment%20depo
+ sit%20to%20Occidental%20College%20is%20May%201.\nChecked December 28\, 202
+ 6. Date 5988.\nThis is a copy from Merit Dates and doesn't change by itsel
+ f. Always confirm with the college.\nMerit Dates: https://meritdates.githu
+ b.io/colleges/oxy
+URL:https://www.oxy.edu/admission-aid/admitted-students#:~:text=For%20first
+ %2Dyear%20admits%2C%20the%20deadline%20to%20submit%20your%20reply%20form%2
+ 0and%20enrollment%20deposit%20to%20Occidental%20College%20is%20May%201.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

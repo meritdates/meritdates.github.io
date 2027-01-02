@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merit Dates//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merit Dates: University of the Pacific
+NAME:Merit Dates: University of the Pacific
+X-WR-CALDESC:Deadlines from the colleges’ own pages\, as we last checked 
+ them. Always confirm with the college.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:date-6010@20261115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:No year given: Admission application (early action) (Pre-Pharmacy A
+ dvantage Program and 1 more)\, University of the Pacific
+DESCRIPTION:Strong students\, Pre-Pharmacy/Pre-Dental\nFor: Pre-Pharmacy Ad
+ vantage Program\, Pre-Dentistry Advantage Program\nThe college's words: 
+ “November 15 … Early Action application deadline for fall admission”
+ \nRead it on the college's page: https://www.pacific.edu/admission/undergr
+ aduate#:~:text=Early%20Action%20application%20deadline%20for%20fall%20admi
+ ssion\nChecked December 28\, 2026. Date 6010.\nThis is a copy from Merit D
+ ates and doesn't change by itself. Always confirm with the college.\nMerit
+  Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Early%20Action%
+ 20application%20deadline%20for%20fall%20admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6011@20261215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Admission application and pre-screening video (BM musical theater)
+ \, University of the Pacific
+DESCRIPTION:Musical theater majors\nFor: BM musical theater\nNotice from th
+ e college: “extended BM musical theater application and pre-screening de
+ adline”\nThe college's words: “December 15\, 2026 - extended BM musica
+ l theater application and pre-screening deadline”\nRead it on the colleg
+ e's page: https://www.pacific.edu/music/admission#:~:text=December%2015%2C
+ %202026%20%2D%20extended%20BM%20musical%20theater%20application%20and%20pr
+ e%2Dscreening%20deadline\nChecked December 28\, 2026. Date 6011.\nThis is 
+ a copy from Merit Dates and doesn't change by itself. Always confirm with 
+ the college.\nMerit Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/music/admission#:~:text=December%2015%2C%202026
+ %20%2D%20extended%20BM%20musical%20theater%20application%20and%20pre%2Dscr
+ eening%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6015@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application for scholarships (regular deci
+ sion) (Community Involvement Program\, CIP)\, University of the Pacific
+DESCRIPTION:First-generation Stockton Pell students\nFor: Community Involve
+ ment Program (CIP)\nWhy it matters\, in the college's words: “applicatio
+ ns received after this deadline will be considered on a space-available ba
+ sis.”\nThe college's words: “January 15 … Regular Decision applicati
+ on deadline for fall admission”\nRead it on the college's page: https://
+ www.pacific.edu/admission/undergraduate#:~:text=Regular%20Decision%20appli
+ cation%20deadline%20for%20fall%20admission\nChecked December 28\, 2026. Da
+ te 6015.\nThis is a copy from Merit Dates and doesn't change by itself. Al
+ ways confirm with the college.\nMerit Dates: https://meritdates.github.io/
+ colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Regular%20Decis
+ ion%20application%20deadline%20for%20fall%20admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6014@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Powell Scholars Program application (final)\, Univer
+ sity of the Pacific
+DESCRIPTION:All first-year students\nThe college's words: “January 15 …
+  Final deadline for Powell Scholars Program application”\nRead it on the
+  college's page: https://www.pacific.edu/admission/undergraduate#:~:text=F
+ inal%20deadline%20for%20Powell%20Scholars%20Program%20application\nChecked
+  December 28\, 2026. Date 6014.\nThis is a copy from Merit Dates and doesn
+ 't change by itself. Always confirm with the college.\nMerit Dates: https:
+ //meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Final%20deadlin
+ e%20for%20Powell%20Scholars%20Program%20application
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6019@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No year given: Admission application for honors (final) (First-Year
+  Honors Program)\, University of the Pacific
+DESCRIPTION:Students with a GPA of 3.50 or higher\nFor: First-Year Honors P
+ rogram\nWhy it matters\, in the college's words: “applications received 
+ after this deadline will be considered until the program has reached capac
+ ity.”\nThe college's words: “January 15 … Final deadline for First-Y
+ ear Honors program”\nRead it on the college's page: https://www.pacific.
+ edu/admission/undergraduate#:~:text=Final%20deadline%20for%20First%2DYear%
+ 20Honors%20program\nChecked December 28\, 2026. Date 6019.\nThis is a copy
+  from Merit Dates and doesn't change by itself. Always confirm with the co
+ llege.\nMerit Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Final%20deadlin
+ e%20for%20First%2DYear%20Honors%20program
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6012@20270115.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission application (regular decision) (Not Pre-Pharmacy/Dental/m
+ usical theater)\, University of the Pacific
+DESCRIPTION:Not Pre-Pharmacy/Dental/musical theater\nWhy it matters\, in th
+ e college's words: “applications received after this deadline will be co
+ nsidered on a space-available basis.”\nThe college's words: “January 1
+ 5 … Regular Decision application deadline for fall admission”\nRead it
+  on the college's page: https://www.pacific.edu/admission/undergraduate#:~
+ :text=Regular%20Decision%20application%20deadline%20for%20fall%20admission
+ \nChecked December 28\, 2026. Date 6012.\nThis is a copy from Merit Dates 
+ and doesn't change by itself. Always confirm with the college.\nMerit Date
+ s: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Regular%20Decis
+ ion%20application%20deadline%20for%20fall%20admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6024@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Bishops Scholarship application (Active United Methodist Church mem
+ bers)\, University of the Pacific
+DESCRIPTION:Active United Methodist Church members\nThe college's words: 
+ “Central United Methodist Church Bishop Endowed Scholarship … Deadline
+  02/15/2027”\nRead it on the college's page: https://pacific.academicwor
+ ks.com/opportunities/26037#:~:text=Central%20United%20Methodist%20Church%2
+ 0Bishop%20Endowed%20Scholarship\nChecked December 27\, 2026. Date 6024.\nT
+ his is a copy from Merit Dates and doesn't change by itself. Always confir
+ m with the college.\nMerit Dates: https://meritdates.github.io/colleges/pa
+ cific
+URL:https://pacific.academicworks.com/opportunities/26037#:~:text=Central%2
+ 0United%20Methodist%20Church%20Bishop%20Endowed%20Scholarship
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6233@20270215.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No year given: Forensic Scholarships materials (some speech or deba
+ te experience)\, University of the Pacific
+DESCRIPTION:Some speech or debate experience\nThe college's words: “We ge
+ nerally have a deadline of Feb. 15 for receiving scholarship materials aft
+ er that but we evaluate applications as they are submitted.”\nRead it on
+  the college's page: https://www.pacific.edu/liberalarts/academics/departm
+ ents-and-programs/communication/student-experience/pacific-speech-and-deba
+ te-team#:~:text=We%20generally%20have%20a%20deadline%20of%20Feb.%2015%20fo
+ r%20receiving%20scholarship%20materials%20after%20that%20but%20we%20evalua
+ te%20applications%20as%20they%20are%20submitted.\nChecked December 27\, 20
+ 26. Date 6233.\nThis is a copy from Merit Dates and doesn't change by itse
+ lf. Always confirm with the college.\nMerit Dates: https://meritdates.gith
+ ub.io/colleges/pacific
+URL:https://www.pacific.edu/liberalarts/academics/departments-and-programs/
+ communication/student-experience/pacific-speech-and-debate-team#:~:text=We
+ %20generally%20have%20a%20deadline%20of%20Feb.%2015%20for%20receiving%20sc
+ holarship%20materials%20after%20that%20but%20we%20evaluate%20applications%
+ 20as%20they%20are%20submitted.
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6016@20270225.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:No year given: Community Involvement Program (CIP) application (fin
+ al) (First-generation Stockton Pell students)\, University of the Pacific
+DESCRIPTION:First-generation Stockton Pell students\nThe college's words: 
+ “February 25 … Final deadline for Community Involvement Program (CIP) 
+ application”\nRead it on the college's page: https://www.pacific.edu/adm
+ ission/undergraduate#:~:text=Final%20deadline%20for%20Community%20Involvem
+ ent%20Program%20(CIP)%20application\nChecked December 28\, 2026. Date 6016
+ .\nThis is a copy from Merit Dates and doesn't change by itself. Always co
+ nfirm with the college.\nMerit Dates: https://meritdates.github.io/college
+ s/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=Final%20deadlin
+ e%20for%20Community%20Involvement%20Program%20(CIP)%20application
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6020@20270225.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:No year given: FAFSA for financial aid (Community Involvement Progr
+ am\, CIP)\, University of the Pacific
+DESCRIPTION:First-generation Stockton Pell students\nFor: Community Involve
+ ment Program (CIP)\nThe college's words: “File a FAFSA no later than Feb
+ . 25”\nRead it on the college's page: https://www.pacific.edu/academics/
+ community-involvement-program#:~:text=File%20a%20FAFSA%20no%20later%20than
+ %20Feb.%2025\nChecked December 28\, 2026. Date 6020.\nThis is a copy from 
+ Merit Dates and doesn't change by itself. Always confirm with the college.
+ \nMerit Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/academics/community-involvement-program#:~:text
+ =File%20a%20FAFSA%20no%20later%20than%20Feb.%2025
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6013@20270228.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Video audition (Conservatory of Music)\, University of the Pacific
+DESCRIPTION:Music applicants who audition by video\nFor: Conservatory of Mu
+ sic\nThe college's words: “February 28\, 2027 - Audition/interview deadl
+ ine”\nRead it on the college's page: https://www.pacific.edu/music/admis
+ sion#:~:text=February%2028%2C%202027%20%2D%20Audition%2Finterview%20deadli
+ ne\nChecked December 28\, 2026. Date 6013.\nThis is a copy from Merit Date
+ s and doesn't change by itself. Always confirm with the college.\nMerit Da
+ tes: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/music/admission#:~:text=February%2028%2C%202027
+ %20%2D%20Audition%2Finterview%20deadline
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6022@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cal Grant GPA Verification Form for financial aid (California resid
+ ents and AB 540 students)\, University of the Pacific
+DESCRIPTION:California residents and AB 540 students\nWhy it matters\, in t
+ he college's words: “To be considered for Cal Grant awards at Pacific”
+ \nThe college's words: “March 2\, 2027: Cal Grant GPA Verification Form 
+ and FAFSA filing deadline (CA residents only)”\nRead it on the college's
+  page: https://www.pacific.edu/financial-aid/other-aid/fafsa-guide#:~:text
+ =March%202%2C%202027%3A%20Cal%20Grant%20GPA%20Verification%20Form%20and%20
+ FAFSA%20filing%20deadline%20(CA%20residents%20only)\nChecked December 28\,
+  2026. Date 6022.\nThis is a copy from Merit Dates and doesn't change by i
+ tself. Always confirm with the college.\nMerit Dates: https://meritdates.g
+ ithub.io/colleges/pacific
+URL:https://www.pacific.edu/financial-aid/other-aid/fafsa-guide#:~:text=Mar
+ ch%202%2C%202027%3A%20Cal%20Grant%20GPA%20Verification%20Form%20and%20FAFS
+ A%20filing%20deadline%20(CA%20residents%20only)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6021@20270302.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:FAFSA and California Dream Act Application for financial aid (Cal G
+ rant)\, University of the Pacific
+DESCRIPTION:California residents\nFor: Cal Grant\nWhy it matters\, in the c
+ ollege's words: “To be considered for Cal Grant awards at Pacific”\nTh
+ e college's words: “March 2\, 2027: Cal Grant GPA Verification Form and 
+ FAFSA filing deadline (CA residents only)”\nRead it on the college's pag
+ e: https://www.pacific.edu/financial-aid/other-aid/fafsa-guide#:~:text=Mar
+ ch%202%2C%202027%3A%20Cal%20Grant%20GPA%20Verification%20Form%20and%20FAFS
+ A%20filing%20deadline%20(CA%20residents%20only)\nChecked December 28\, 202
+ 6. Date 6021.\nThis is a copy from Merit Dates and doesn't change by itsel
+ f. Always confirm with the college.\nMerit Dates: https://meritdates.githu
+ b.io/colleges/pacific
+URL:https://www.pacific.edu/financial-aid/other-aid/fafsa-guide#:~:text=Mar
+ ch%202%2C%202027%3A%20Cal%20Grant%20GPA%20Verification%20Form%20and%20FAFS
+ A%20filing%20deadline%20(CA%20residents%20only)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6017@20270430.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:College Corps Fellowship application (final) (U.S. citizens and per
+ manent residents)\, University of the Pacific
+DESCRIPTION:U.S. citizens and permanent residents\nWhy it matters\, in the 
+ college's words: “applications received after this deadline will be cons
+ idered on a space-available basis.”\nThe college's words: “Application
+  Deadlines … April 30\, 2027”\nRead it on the college's page: https://
+ www.pacific.edu/about-pacific/community/college-corps/students#:~:text=App
+ lication%20Deadlines\nChecked December 28\, 2026. Date 6017.\nThis is a co
+ py from Merit Dates and doesn't change by itself. Always confirm with the 
+ college.\nMerit Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/about-pacific/community/college-corps/students#
+ :~:text=Application%20Deadlines
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:date-6023@20270501.meritdates.com
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:No year given: Deposit\, University of the Pacific
+DESCRIPTION:All first-year students\nThe college's words: “May 1 … Firs
+ t-year student enrollment confirmation deadline for fall admission”\nRea
+ d it on the college's page: https://www.pacific.edu/admission/undergraduat
+ e#:~:text=First%2Dyear%20student%20enrollment%20confirmation%20deadline%20
+ for%20fall%20admission\nChecked December 28\, 2026. Date 6023.\nThis is a 
+ copy from Merit Dates and doesn't change by itself. Always confirm with th
+ e college.\nMerit Dates: https://meritdates.github.io/colleges/pacific
+URL:https://www.pacific.edu/admission/undergraduate#:~:text=First%2Dyear%20
+ student%20enrollment%20confirmation%20deadline%20for%20fall%20admission
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
